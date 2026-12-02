@@ -41,3 +41,30 @@ No visible jump at either threshold. Coverage is continuous across L = 1 (centre
 **Bug found and fixed by this sweep.** The first run showed a blank hologram at L = 1.01–1.00 (change 138, then 0, then 142): the near-state quad, clamped to 0.01 radius (5 mm here), was in front of the local camera's near plane (10 mm) and clipped away; the in-state quad then jumped to 0.1 radius. Now both use a minimum distance of 1.5 × the eye camera's near plane, and meet at L = 1 (`HoloSphere.quadCamera`). The numbers above are after the fix.
 
 **Not measured here.** Texel density changes at √2: the tangent quad spans 90° from the eye, the view quad ≈ 56° (1.15 × a 50° field of view), so the frame's texels are ≈ 1.6× denser just inside the near state. It does not show at this canvas size; it may in a headset.
+
+## Texel size against eye distance
+
+`node docs/benchmarks/texel-size.mjs > docs/benchmarks/texel-size.json`, then `plot.mjs`.
+
+This is computed, not timed. The frame resolution is fixed (1024² here; the app uses 2048², which halves
+every value). The quad (`HoloSphere.quadCamera`) shrinks as the eye moves in, so each texel covers less
+of the content. Setup: display radius 0.5 m; the eye is a 50° camera looking at the centre.
+
+| L (radii) | state | texel on the quad = front surface (mm) | texel at the centre plane (mm) |
+|---|---|---|---|
+| 6 | out | 0.83 | 0.99 |
+| 3 | out | 0.69 | 1.04 |
+| 2 | out | 0.56 | 1.13 |
+| 1.42 | out | 0.41 | 1.38 |
+| 1.4 | near | 0.21 | 0.73 |
+| 1 | near | 0.016 | 0.52 |
+| 0.5 | in | 0.016 | 0.26 |
+
+- **Front surface:** outside, the tangent quad touches the sphere's front surface, so its texel is also
+  the texel on that surface.
+- **The jump at √2:** the quad switches from the tangent quad (90° from the eye) to the eye camera's
+  view (1.15 × 50° ≈ 56°), and texels halve.
+- **Inside:** the quad stays just past the camera's near plane (0.03 radius), so its own texel stays
+  constant while the content gets closer.
+
+![texel size](texel-size.svg)

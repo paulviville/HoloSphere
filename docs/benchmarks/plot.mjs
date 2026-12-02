@@ -102,3 +102,39 @@ const path = (pts) => pts.map(([x, y], i) => `${i ? "L" : "M"}${x.toFixed(1)},${
 		console.log(`| ${label} | ${maxIn(1.39, 1.44).toFixed(3)} | ${maxIn(0.98, 1.02).toFixed(3)} | ${elsewhere.toFixed(3)} | ${ms[ms.length >> 1]} / ${ms[ms.length - 1]} |`);
 	}
 }
+
+/// Texel size vs eye distance (texel-size.json, from texel-size.mjs)
+{
+	const data = JSON.parse(readFileSync(join(dir, "texel-size.json"), "utf8"));
+	const W = 900, H = 470, x0 = 78, y0 = 96, w = 780, h = 290;
+	const yMin = 0.01, yMax = 2; // mm, log scale
+	const xs = (L) => x0 + ((6 - L) / 5.5) * w, ys = (v) => y0 + h - (Math.log10(v / yMin) / Math.log10(yMax / yMin)) * h;
+	let s = frame(W, H, "Texel size as the eye moves in", `Fixed ${data.resolution}² frames; the quad shrinks as the eye moves in · radius ${data.radiusM} m · ${data.eyeFovDeg}° eye looking at the centre`);
+	const band = (a, b, label, fill) => {
+		s += `<rect x="${xs(a)}" y="${y0}" width="${xs(b) - xs(a)}" height="${h}" fill="${fill}"/>`;
+		s += `<text x="${(xs(a) + xs(b)) / 2}" y="${y0 - 8}" font-size="12" text-anchor="middle" fill="${INK.secondary}">${label}</text>`;
+	};
+	band(6, Math.SQRT2, "out (tangent quad)", "none");
+	band(Math.SQRT2, 1, "near", INK.band);
+	band(1, 0.5, "in", "none");
+	s += axes({ x0, y0, w, h, xs, ys, xTicks: [6, 5, 4, 3, 2, 1.5, 1, 0.5], yTicks: [0.01, 0.1, 1], xLabel: "eye distance to the centre L (sphere radii) — the eye moves left to right", yLabel: "texel size (mm, log scale)", yFmt: (v) => `${v} mm` });
+	for (const v of [0.02, 0.05, 0.2, 0.5, 2]) s += `<line x1="${x0}" y1="${ys(v)}" x2="${x0 + w}" y2="${ys(v)}" stroke="${INK.grid}" stroke-dasharray="2 4"/>`;
+	for (const L of [Math.SQRT2, 1]) s += `<line x1="${xs(L)}" y1="${y0}" x2="${xs(L)}" y2="${y0 + h}" stroke="${INK.muted}" stroke-dasharray="4 4"/>`;
+	const series = [["texelQuadMm", "on the quad (= the sphere's front surface, out and near)", BLUE], ["texelCentreMm", "at the sphere's centre plane", ORANGE]];
+	for (const [key, , color] of series) {
+		// break the line at the out -> near switch (the quad changes)
+		const segments = [data.rows.filter((r) => r.status === "out"), data.rows.filter((r) => r.status !== "out")];
+		for (const seg of segments) s += `<path d="${path(seg.map((r) => [xs(r.L), ys(r[key])]))}" fill="none" stroke="${color}" stroke-width="2"/>`;
+		for (const L of [6, 3, 1.42, 1.4, 1, 0.5]) {
+			const r = data.rows.find((q) => Math.abs(q.L - L) < 0.011);
+			s += `<circle cx="${xs(r.L)}" cy="${ys(r[key])}" r="3.5" fill="${color}" stroke="${INK.surface}" stroke-width="1.5"><title>L = ${r.L} (${r.status}): ${r[key]} mm</title></circle>`;
+			s += `<text x="${xs(r.L) + 6}" y="${ys(r[key]) - 7}" font-size="11" fill="${color}">${r[key] < 0.1 ? r[key].toFixed(3) : r[key].toFixed(2)}</text>`;
+		}
+	}
+	let lx = x0;
+	for (const [, label, color] of series) {
+		s += `<line x1="${lx}" y1="${H - 18}" x2="${lx + 22}" y2="${H - 18}" stroke="${color}" stroke-width="2"/><text x="${lx + 28}" y="${H - 14}" font-size="12" fill="${INK.secondary}">${esc(label)}</text>`;
+		lx += 400;
+	}
+	writeFileSync(join(dir, "texel-size.svg"), s + "</svg>\n");
+}

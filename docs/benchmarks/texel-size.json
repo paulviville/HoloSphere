@@ -1,0 +1,2216 @@
+{
+ "radiusM": 0.5,
+ "resolution": 1024,
+ "eyeFovDeg": 50,
+ "viewMargin": 1.15,
+ "rows": [
+  {
+   "L": 6,
+   "status": "out",
+   "quadSideRadii": 1.69031,
+   "quadDistanceRadii": 5,
+   "texelQuadMm": 0.8253,
+   "texelCentreMm": 0.9904
+  },
+  {
+   "L": 5.98,
+   "status": "out",
+   "quadSideRadii": 1.68934,
+   "quadDistanceRadii": 4.98,
+   "texelQuadMm": 0.8249,
+   "texelCentreMm": 0.9905
+  },
+  {
+   "L": 5.96,
+   "status": "out",
+   "quadSideRadii": 1.68836,
+   "quadDistanceRadii": 4.96,
+   "texelQuadMm": 0.8244,
+   "texelCentreMm": 0.9906
+  },
+  {
+   "L": 5.94,
+   "status": "out",
+   "quadSideRadii": 1.68738,
+   "quadDistanceRadii": 4.94,
+   "texelQuadMm": 0.8239,
+   "texelCentreMm": 0.9907
+  },
+  {
+   "L": 5.92,
+   "status": "out",
+   "quadSideRadii": 1.6864,
+   "quadDistanceRadii": 4.92,
+   "texelQuadMm": 0.8234,
+   "texelCentreMm": 0.9908
+  },
+  {
+   "L": 5.9,
+   "status": "out",
+   "quadSideRadii": 1.6854,
+   "quadDistanceRadii": 4.9,
+   "texelQuadMm": 0.823,
+   "texelCentreMm": 0.9909
+  },
+  {
+   "L": 5.88,
+   "status": "out",
+   "quadSideRadii": 1.6844,
+   "quadDistanceRadii": 4.88,
+   "texelQuadMm": 0.8225,
+   "texelCentreMm": 0.991
+  },
+  {
+   "L": 5.86,
+   "status": "out",
+   "quadSideRadii": 1.6834,
+   "quadDistanceRadii": 4.86,
+   "texelQuadMm": 0.822,
+   "texelCentreMm": 0.9911
+  },
+  {
+   "L": 5.84,
+   "status": "out",
+   "quadSideRadii": 1.68238,
+   "quadDistanceRadii": 4.84,
+   "texelQuadMm": 0.8215,
+   "texelCentreMm": 0.9912
+  },
+  {
+   "L": 5.82,
+   "status": "out",
+   "quadSideRadii": 1.68136,
+   "quadDistanceRadii": 4.82,
+   "texelQuadMm": 0.821,
+   "texelCentreMm": 0.9913
+  },
+  {
+   "L": 5.8,
+   "status": "out",
+   "quadSideRadii": 1.68034,
+   "quadDistanceRadii": 4.8,
+   "texelQuadMm": 0.8205,
+   "texelCentreMm": 0.9914
+  },
+  {
+   "L": 5.78,
+   "status": "out",
+   "quadSideRadii": 1.6793,
+   "quadDistanceRadii": 4.78,
+   "texelQuadMm": 0.82,
+   "texelCentreMm": 0.9915
+  },
+  {
+   "L": 5.76,
+   "status": "out",
+   "quadSideRadii": 1.67826,
+   "quadDistanceRadii": 4.76,
+   "texelQuadMm": 0.8195,
+   "texelCentreMm": 0.9916
+  },
+  {
+   "L": 5.74,
+   "status": "out",
+   "quadSideRadii": 1.67722,
+   "quadDistanceRadii": 4.74,
+   "texelQuadMm": 0.819,
+   "texelCentreMm": 0.9917
+  },
+  {
+   "L": 5.72,
+   "status": "out",
+   "quadSideRadii": 1.67616,
+   "quadDistanceRadii": 4.72,
+   "texelQuadMm": 0.8184,
+   "texelCentreMm": 0.9918
+  },
+  {
+   "L": 5.7,
+   "status": "out",
+   "quadSideRadii": 1.6751,
+   "quadDistanceRadii": 4.7,
+   "texelQuadMm": 0.8179,
+   "texelCentreMm": 0.9919
+  },
+  {
+   "L": 5.68,
+   "status": "out",
+   "quadSideRadii": 1.67404,
+   "quadDistanceRadii": 4.68,
+   "texelQuadMm": 0.8174,
+   "texelCentreMm": 0.9921
+  },
+  {
+   "L": 5.66,
+   "status": "out",
+   "quadSideRadii": 1.67296,
+   "quadDistanceRadii": 4.66,
+   "texelQuadMm": 0.8169,
+   "texelCentreMm": 0.9922
+  },
+  {
+   "L": 5.64,
+   "status": "out",
+   "quadSideRadii": 1.67188,
+   "quadDistanceRadii": 4.64,
+   "texelQuadMm": 0.8163,
+   "texelCentreMm": 0.9923
+  },
+  {
+   "L": 5.62,
+   "status": "out",
+   "quadSideRadii": 1.67079,
+   "quadDistanceRadii": 4.62,
+   "texelQuadMm": 0.8158,
+   "texelCentreMm": 0.9924
+  },
+  {
+   "L": 5.6,
+   "status": "out",
+   "quadSideRadii": 1.66969,
+   "quadDistanceRadii": 4.6,
+   "texelQuadMm": 0.8153,
+   "texelCentreMm": 0.9925
+  },
+  {
+   "L": 5.58,
+   "status": "out",
+   "quadSideRadii": 1.66859,
+   "quadDistanceRadii": 4.58,
+   "texelQuadMm": 0.8147,
+   "texelCentreMm": 0.9926
+  },
+  {
+   "L": 5.56,
+   "status": "out",
+   "quadSideRadii": 1.66748,
+   "quadDistanceRadii": 4.56,
+   "texelQuadMm": 0.8142,
+   "texelCentreMm": 0.9928
+  },
+  {
+   "L": 5.54,
+   "status": "out",
+   "quadSideRadii": 1.66636,
+   "quadDistanceRadii": 4.54,
+   "texelQuadMm": 0.8137,
+   "texelCentreMm": 0.9929
+  },
+  {
+   "L": 5.52,
+   "status": "out",
+   "quadSideRadii": 1.66523,
+   "quadDistanceRadii": 4.52,
+   "texelQuadMm": 0.8131,
+   "texelCentreMm": 0.993
+  },
+  {
+   "L": 5.5,
+   "status": "out",
+   "quadSideRadii": 1.6641,
+   "quadDistanceRadii": 4.5,
+   "texelQuadMm": 0.8125,
+   "texelCentreMm": 0.9931
+  },
+  {
+   "L": 5.48,
+   "status": "out",
+   "quadSideRadii": 1.66296,
+   "quadDistanceRadii": 4.48,
+   "texelQuadMm": 0.812,
+   "texelCentreMm": 0.9932
+  },
+  {
+   "L": 5.46,
+   "status": "out",
+   "quadSideRadii": 1.66181,
+   "quadDistanceRadii": 4.46,
+   "texelQuadMm": 0.8114,
+   "texelCentreMm": 0.9934
+  },
+  {
+   "L": 5.44,
+   "status": "out",
+   "quadSideRadii": 1.66065,
+   "quadDistanceRadii": 4.44,
+   "texelQuadMm": 0.8109,
+   "texelCentreMm": 0.9935
+  },
+  {
+   "L": 5.42,
+   "status": "out",
+   "quadSideRadii": 1.65949,
+   "quadDistanceRadii": 4.42,
+   "texelQuadMm": 0.8103,
+   "texelCentreMm": 0.9936
+  },
+  {
+   "L": 5.4,
+   "status": "out",
+   "quadSideRadii": 1.65831,
+   "quadDistanceRadii": 4.4,
+   "texelQuadMm": 0.8097,
+   "texelCentreMm": 0.9938
+  },
+  {
+   "L": 5.38,
+   "status": "out",
+   "quadSideRadii": 1.65713,
+   "quadDistanceRadii": 4.38,
+   "texelQuadMm": 0.8091,
+   "texelCentreMm": 0.9939
+  },
+  {
+   "L": 5.36,
+   "status": "out",
+   "quadSideRadii": 1.65594,
+   "quadDistanceRadii": 4.36,
+   "texelQuadMm": 0.8086,
+   "texelCentreMm": 0.994
+  },
+  {
+   "L": 5.34,
+   "status": "out",
+   "quadSideRadii": 1.65474,
+   "quadDistanceRadii": 4.34,
+   "texelQuadMm": 0.808,
+   "texelCentreMm": 0.9941
+  },
+  {
+   "L": 5.32,
+   "status": "out",
+   "quadSideRadii": 1.65353,
+   "quadDistanceRadii": 4.32,
+   "texelQuadMm": 0.8074,
+   "texelCentreMm": 0.9943
+  },
+  {
+   "L": 5.3,
+   "status": "out",
+   "quadSideRadii": 1.65232,
+   "quadDistanceRadii": 4.3,
+   "texelQuadMm": 0.8068,
+   "texelCentreMm": 0.9944
+  },
+  {
+   "L": 5.28,
+   "status": "out",
+   "quadSideRadii": 1.65109,
+   "quadDistanceRadii": 4.28,
+   "texelQuadMm": 0.8062,
+   "texelCentreMm": 0.9946
+  },
+  {
+   "L": 5.26,
+   "status": "out",
+   "quadSideRadii": 1.64986,
+   "quadDistanceRadii": 4.26,
+   "texelQuadMm": 0.8056,
+   "texelCentreMm": 0.9947
+  },
+  {
+   "L": 5.24,
+   "status": "out",
+   "quadSideRadii": 1.64862,
+   "quadDistanceRadii": 4.24,
+   "texelQuadMm": 0.805,
+   "texelCentreMm": 0.9948
+  },
+  {
+   "L": 5.22,
+   "status": "out",
+   "quadSideRadii": 1.64737,
+   "quadDistanceRadii": 4.22,
+   "texelQuadMm": 0.8044,
+   "texelCentreMm": 0.995
+  },
+  {
+   "L": 5.2,
+   "status": "out",
+   "quadSideRadii": 1.64611,
+   "quadDistanceRadii": 4.2,
+   "texelQuadMm": 0.8038,
+   "texelCentreMm": 0.9951
+  },
+  {
+   "L": 5.18,
+   "status": "out",
+   "quadSideRadii": 1.64484,
+   "quadDistanceRadii": 4.18,
+   "texelQuadMm": 0.8031,
+   "texelCentreMm": 0.9953
+  },
+  {
+   "L": 5.16,
+   "status": "out",
+   "quadSideRadii": 1.64356,
+   "quadDistanceRadii": 4.16,
+   "texelQuadMm": 0.8025,
+   "texelCentreMm": 0.9954
+  },
+  {
+   "L": 5.14,
+   "status": "out",
+   "quadSideRadii": 1.64228,
+   "quadDistanceRadii": 4.14,
+   "texelQuadMm": 0.8019,
+   "texelCentreMm": 0.9956
+  },
+  {
+   "L": 5.12,
+   "status": "out",
+   "quadSideRadii": 1.64098,
+   "quadDistanceRadii": 4.12,
+   "texelQuadMm": 0.8013,
+   "texelCentreMm": 0.9957
+  },
+  {
+   "L": 5.1,
+   "status": "out",
+   "quadSideRadii": 1.63967,
+   "quadDistanceRadii": 4.1,
+   "texelQuadMm": 0.8006,
+   "texelCentreMm": 0.9959
+  },
+  {
+   "L": 5.08,
+   "status": "out",
+   "quadSideRadii": 1.63836,
+   "quadDistanceRadii": 4.08,
+   "texelQuadMm": 0.8,
+   "texelCentreMm": 0.9961
+  },
+  {
+   "L": 5.06,
+   "status": "out",
+   "quadSideRadii": 1.63703,
+   "quadDistanceRadii": 4.06,
+   "texelQuadMm": 0.7993,
+   "texelCentreMm": 0.9962
+  },
+  {
+   "L": 5.04,
+   "status": "out",
+   "quadSideRadii": 1.63569,
+   "quadDistanceRadii": 4.04,
+   "texelQuadMm": 0.7987,
+   "texelCentreMm": 0.9964
+  },
+  {
+   "L": 5.02,
+   "status": "out",
+   "quadSideRadii": 1.63435,
+   "quadDistanceRadii": 4.02,
+   "texelQuadMm": 0.798,
+   "texelCentreMm": 0.9965
+  },
+  {
+   "L": 5,
+   "status": "out",
+   "quadSideRadii": 1.63299,
+   "quadDistanceRadii": 4,
+   "texelQuadMm": 0.7974,
+   "texelCentreMm": 0.9967
+  },
+  {
+   "L": 4.98,
+   "status": "out",
+   "quadSideRadii": 1.63163,
+   "quadDistanceRadii": 3.98,
+   "texelQuadMm": 0.7967,
+   "texelCentreMm": 0.9969
+  },
+  {
+   "L": 4.96,
+   "status": "out",
+   "quadSideRadii": 1.63025,
+   "quadDistanceRadii": 3.96,
+   "texelQuadMm": 0.796,
+   "texelCentreMm": 0.997
+  },
+  {
+   "L": 4.94,
+   "status": "out",
+   "quadSideRadii": 1.62886,
+   "quadDistanceRadii": 3.94,
+   "texelQuadMm": 0.7953,
+   "texelCentreMm": 0.9972
+  },
+  {
+   "L": 4.92,
+   "status": "out",
+   "quadSideRadii": 1.62747,
+   "quadDistanceRadii": 3.92,
+   "texelQuadMm": 0.7947,
+   "texelCentreMm": 0.9974
+  },
+  {
+   "L": 4.9,
+   "status": "out",
+   "quadSideRadii": 1.62606,
+   "quadDistanceRadii": 3.9,
+   "texelQuadMm": 0.794,
+   "texelCentreMm": 0.9976
+  },
+  {
+   "L": 4.88,
+   "status": "out",
+   "quadSideRadii": 1.62464,
+   "quadDistanceRadii": 3.88,
+   "texelQuadMm": 0.7933,
+   "texelCentreMm": 0.9977
+  },
+  {
+   "L": 4.86,
+   "status": "out",
+   "quadSideRadii": 1.62321,
+   "quadDistanceRadii": 3.86,
+   "texelQuadMm": 0.7926,
+   "texelCentreMm": 0.9979
+  },
+  {
+   "L": 4.84,
+   "status": "out",
+   "quadSideRadii": 1.62177,
+   "quadDistanceRadii": 3.84,
+   "texelQuadMm": 0.7919,
+   "texelCentreMm": 0.9981
+  },
+  {
+   "L": 4.82,
+   "status": "out",
+   "quadSideRadii": 1.62032,
+   "quadDistanceRadii": 3.82,
+   "texelQuadMm": 0.7912,
+   "texelCentreMm": 0.9983
+  },
+  {
+   "L": 4.8,
+   "status": "out",
+   "quadSideRadii": 1.61885,
+   "quadDistanceRadii": 3.8,
+   "texelQuadMm": 0.7905,
+   "texelCentreMm": 0.9985
+  },
+  {
+   "L": 4.78,
+   "status": "out",
+   "quadSideRadii": 1.61738,
+   "quadDistanceRadii": 3.78,
+   "texelQuadMm": 0.7897,
+   "texelCentreMm": 0.9987
+  },
+  {
+   "L": 4.76,
+   "status": "out",
+   "quadSideRadii": 1.61589,
+   "quadDistanceRadii": 3.76,
+   "texelQuadMm": 0.789,
+   "texelCentreMm": 0.9989
+  },
+  {
+   "L": 4.74,
+   "status": "out",
+   "quadSideRadii": 1.6144,
+   "quadDistanceRadii": 3.74,
+   "texelQuadMm": 0.7883,
+   "texelCentreMm": 0.999
+  },
+  {
+   "L": 4.72,
+   "status": "out",
+   "quadSideRadii": 1.61289,
+   "quadDistanceRadii": 3.72,
+   "texelQuadMm": 0.7875,
+   "texelCentreMm": 0.9992
+  },
+  {
+   "L": 4.7,
+   "status": "out",
+   "quadSideRadii": 1.61136,
+   "quadDistanceRadii": 3.7,
+   "texelQuadMm": 0.7868,
+   "texelCentreMm": 0.9994
+  },
+  {
+   "L": 4.68,
+   "status": "out",
+   "quadSideRadii": 1.60983,
+   "quadDistanceRadii": 3.68,
+   "texelQuadMm": 0.786,
+   "texelCentreMm": 0.9996
+  },
+  {
+   "L": 4.66,
+   "status": "out",
+   "quadSideRadii": 1.60828,
+   "quadDistanceRadii": 3.66,
+   "texelQuadMm": 0.7853,
+   "texelCentreMm": 0.9999
+  },
+  {
+   "L": 4.64,
+   "status": "out",
+   "quadSideRadii": 1.60672,
+   "quadDistanceRadii": 3.64,
+   "texelQuadMm": 0.7845,
+   "texelCentreMm": 1.0001
+  },
+  {
+   "L": 4.62,
+   "status": "out",
+   "quadSideRadii": 1.60515,
+   "quadDistanceRadii": 3.62,
+   "texelQuadMm": 0.7838,
+   "texelCentreMm": 1.0003
+  },
+  {
+   "L": 4.6,
+   "status": "out",
+   "quadSideRadii": 1.60357,
+   "quadDistanceRadii": 3.6,
+   "texelQuadMm": 0.783,
+   "texelCentreMm": 1.0005
+  },
+  {
+   "L": 4.58,
+   "status": "out",
+   "quadSideRadii": 1.60197,
+   "quadDistanceRadii": 3.58,
+   "texelQuadMm": 0.7822,
+   "texelCentreMm": 1.0007
+  },
+  {
+   "L": 4.56,
+   "status": "out",
+   "quadSideRadii": 1.60036,
+   "quadDistanceRadii": 3.56,
+   "texelQuadMm": 0.7814,
+   "texelCentreMm": 1.0009
+  },
+  {
+   "L": 4.54,
+   "status": "out",
+   "quadSideRadii": 1.59874,
+   "quadDistanceRadii": 3.54,
+   "texelQuadMm": 0.7806,
+   "texelCentreMm": 1.0012
+  },
+  {
+   "L": 4.52,
+   "status": "out",
+   "quadSideRadii": 1.5971,
+   "quadDistanceRadii": 3.52,
+   "texelQuadMm": 0.7798,
+   "texelCentreMm": 1.0014
+  },
+  {
+   "L": 4.5,
+   "status": "out",
+   "quadSideRadii": 1.59545,
+   "quadDistanceRadii": 3.5,
+   "texelQuadMm": 0.779,
+   "texelCentreMm": 1.0016
+  },
+  {
+   "L": 4.48,
+   "status": "out",
+   "quadSideRadii": 1.59378,
+   "quadDistanceRadii": 3.48,
+   "texelQuadMm": 0.7782,
+   "texelCentreMm": 1.0018
+  },
+  {
+   "L": 4.46,
+   "status": "out",
+   "quadSideRadii": 1.59211,
+   "quadDistanceRadii": 3.46,
+   "texelQuadMm": 0.7774,
+   "texelCentreMm": 1.0021
+  },
+  {
+   "L": 4.44,
+   "status": "out",
+   "quadSideRadii": 1.59041,
+   "quadDistanceRadii": 3.44,
+   "texelQuadMm": 0.7766,
+   "texelCentreMm": 1.0023
+  },
+  {
+   "L": 4.42,
+   "status": "out",
+   "quadSideRadii": 1.58871,
+   "quadDistanceRadii": 3.42,
+   "texelQuadMm": 0.7757,
+   "texelCentreMm": 1.0026
+  },
+  {
+   "L": 4.4,
+   "status": "out",
+   "quadSideRadii": 1.58698,
+   "quadDistanceRadii": 3.4,
+   "texelQuadMm": 0.7749,
+   "texelCentreMm": 1.0028
+  },
+  {
+   "L": 4.38,
+   "status": "out",
+   "quadSideRadii": 1.58525,
+   "quadDistanceRadii": 3.38,
+   "texelQuadMm": 0.774,
+   "texelCentreMm": 1.0031
+  },
+  {
+   "L": 4.36,
+   "status": "out",
+   "quadSideRadii": 1.5835,
+   "quadDistanceRadii": 3.36,
+   "texelQuadMm": 0.7732,
+   "texelCentreMm": 1.0033
+  },
+  {
+   "L": 4.34,
+   "status": "out",
+   "quadSideRadii": 1.58173,
+   "quadDistanceRadii": 3.34,
+   "texelQuadMm": 0.7723,
+   "texelCentreMm": 1.0036
+  },
+  {
+   "L": 4.32,
+   "status": "out",
+   "quadSideRadii": 1.57995,
+   "quadDistanceRadii": 3.32,
+   "texelQuadMm": 0.7715,
+   "texelCentreMm": 1.0038
+  },
+  {
+   "L": 4.3,
+   "status": "out",
+   "quadSideRadii": 1.57815,
+   "quadDistanceRadii": 3.3,
+   "texelQuadMm": 0.7706,
+   "texelCentreMm": 1.0041
+  },
+  {
+   "L": 4.28,
+   "status": "out",
+   "quadSideRadii": 1.57634,
+   "quadDistanceRadii": 3.28,
+   "texelQuadMm": 0.7697,
+   "texelCentreMm": 1.0044
+  },
+  {
+   "L": 4.26,
+   "status": "out",
+   "quadSideRadii": 1.57451,
+   "quadDistanceRadii": 3.26,
+   "texelQuadMm": 0.7688,
+   "texelCentreMm": 1.0046
+  },
+  {
+   "L": 4.24,
+   "status": "out",
+   "quadSideRadii": 1.57267,
+   "quadDistanceRadii": 3.24,
+   "texelQuadMm": 0.7679,
+   "texelCentreMm": 1.0049
+  },
+  {
+   "L": 4.22,
+   "status": "out",
+   "quadSideRadii": 1.57081,
+   "quadDistanceRadii": 3.22,
+   "texelQuadMm": 0.767,
+   "texelCentreMm": 1.0052
+  },
+  {
+   "L": 4.2,
+   "status": "out",
+   "quadSideRadii": 1.56893,
+   "quadDistanceRadii": 3.2,
+   "texelQuadMm": 0.7661,
+   "texelCentreMm": 1.0055
+  },
+  {
+   "L": 4.18,
+   "status": "out",
+   "quadSideRadii": 1.56703,
+   "quadDistanceRadii": 3.18,
+   "texelQuadMm": 0.7652,
+   "texelCentreMm": 1.0058
+  },
+  {
+   "L": 4.16,
+   "status": "out",
+   "quadSideRadii": 1.56512,
+   "quadDistanceRadii": 3.16,
+   "texelQuadMm": 0.7642,
+   "texelCentreMm": 1.0061
+  },
+  {
+   "L": 4.14,
+   "status": "out",
+   "quadSideRadii": 1.5632,
+   "quadDistanceRadii": 3.14,
+   "texelQuadMm": 0.7633,
+   "texelCentreMm": 1.0064
+  },
+  {
+   "L": 4.12,
+   "status": "out",
+   "quadSideRadii": 1.56125,
+   "quadDistanceRadii": 3.12,
+   "texelQuadMm": 0.7623,
+   "texelCentreMm": 1.0067
+  },
+  {
+   "L": 4.1,
+   "status": "out",
+   "quadSideRadii": 1.55929,
+   "quadDistanceRadii": 3.1,
+   "texelQuadMm": 0.7614,
+   "texelCentreMm": 1.007
+  },
+  {
+   "L": 4.08,
+   "status": "out",
+   "quadSideRadii": 1.5573,
+   "quadDistanceRadii": 3.08,
+   "texelQuadMm": 0.7604,
+   "texelCentreMm": 1.0073
+  },
+  {
+   "L": 4.06,
+   "status": "out",
+   "quadSideRadii": 1.5553,
+   "quadDistanceRadii": 3.06,
+   "texelQuadMm": 0.7594,
+   "texelCentreMm": 1.0076
+  },
+  {
+   "L": 4.04,
+   "status": "out",
+   "quadSideRadii": 1.55329,
+   "quadDistanceRadii": 3.04,
+   "texelQuadMm": 0.7584,
+   "texelCentreMm": 1.0079
+  },
+  {
+   "L": 4.02,
+   "status": "out",
+   "quadSideRadii": 1.55125,
+   "quadDistanceRadii": 3.02,
+   "texelQuadMm": 0.7574,
+   "texelCentreMm": 1.0083
+  },
+  {
+   "L": 4,
+   "status": "out",
+   "quadSideRadii": 1.54919,
+   "quadDistanceRadii": 3,
+   "texelQuadMm": 0.7564,
+   "texelCentreMm": 1.0086
+  },
+  {
+   "L": 3.98,
+   "status": "out",
+   "quadSideRadii": 1.54712,
+   "quadDistanceRadii": 2.98,
+   "texelQuadMm": 0.7554,
+   "texelCentreMm": 1.0089
+  },
+  {
+   "L": 3.96,
+   "status": "out",
+   "quadSideRadii": 1.54502,
+   "quadDistanceRadii": 2.96,
+   "texelQuadMm": 0.7544,
+   "texelCentreMm": 1.0093
+  },
+  {
+   "L": 3.94,
+   "status": "out",
+   "quadSideRadii": 1.54291,
+   "quadDistanceRadii": 2.94,
+   "texelQuadMm": 0.7534,
+   "texelCentreMm": 1.0096
+  },
+  {
+   "L": 3.92,
+   "status": "out",
+   "quadSideRadii": 1.54077,
+   "quadDistanceRadii": 2.92,
+   "texelQuadMm": 0.7523,
+   "texelCentreMm": 1.01
+  },
+  {
+   "L": 3.9,
+   "status": "out",
+   "quadSideRadii": 1.53862,
+   "quadDistanceRadii": 2.9,
+   "texelQuadMm": 0.7513,
+   "texelCentreMm": 1.0103
+  },
+  {
+   "L": 3.88,
+   "status": "out",
+   "quadSideRadii": 1.53644,
+   "quadDistanceRadii": 2.88,
+   "texelQuadMm": 0.7502,
+   "texelCentreMm": 1.0107
+  },
+  {
+   "L": 3.86,
+   "status": "out",
+   "quadSideRadii": 1.53425,
+   "quadDistanceRadii": 2.86,
+   "texelQuadMm": 0.7491,
+   "texelCentreMm": 1.0111
+  },
+  {
+   "L": 3.84,
+   "status": "out",
+   "quadSideRadii": 1.53203,
+   "quadDistanceRadii": 2.84,
+   "texelQuadMm": 0.7481,
+   "texelCentreMm": 1.0115
+  },
+  {
+   "L": 3.82,
+   "status": "out",
+   "quadSideRadii": 1.52979,
+   "quadDistanceRadii": 2.82,
+   "texelQuadMm": 0.747,
+   "texelCentreMm": 1.0118
+  },
+  {
+   "L": 3.8,
+   "status": "out",
+   "quadSideRadii": 1.52753,
+   "quadDistanceRadii": 2.8,
+   "texelQuadMm": 0.7459,
+   "texelCentreMm": 1.0122
+  },
+  {
+   "L": 3.78,
+   "status": "out",
+   "quadSideRadii": 1.52524,
+   "quadDistanceRadii": 2.78,
+   "texelQuadMm": 0.7447,
+   "texelCentreMm": 1.0126
+  },
+  {
+   "L": 3.76,
+   "status": "out",
+   "quadSideRadii": 1.52293,
+   "quadDistanceRadii": 2.76,
+   "texelQuadMm": 0.7436,
+   "texelCentreMm": 1.013
+  },
+  {
+   "L": 3.74,
+   "status": "out",
+   "quadSideRadii": 1.5206,
+   "quadDistanceRadii": 2.74,
+   "texelQuadMm": 0.7425,
+   "texelCentreMm": 1.0135
+  },
+  {
+   "L": 3.72,
+   "status": "out",
+   "quadSideRadii": 1.51825,
+   "quadDistanceRadii": 2.72,
+   "texelQuadMm": 0.7413,
+   "texelCentreMm": 1.0139
+  },
+  {
+   "L": 3.7,
+   "status": "out",
+   "quadSideRadii": 1.51587,
+   "quadDistanceRadii": 2.7,
+   "texelQuadMm": 0.7402,
+   "texelCentreMm": 1.0143
+  },
+  {
+   "L": 3.68,
+   "status": "out",
+   "quadSideRadii": 1.51347,
+   "quadDistanceRadii": 2.68,
+   "texelQuadMm": 0.739,
+   "texelCentreMm": 1.0147
+  },
+  {
+   "L": 3.66,
+   "status": "out",
+   "quadSideRadii": 1.51105,
+   "quadDistanceRadii": 2.66,
+   "texelQuadMm": 0.7378,
+   "texelCentreMm": 1.0152
+  },
+  {
+   "L": 3.64,
+   "status": "out",
+   "quadSideRadii": 1.5086,
+   "quadDistanceRadii": 2.64,
+   "texelQuadMm": 0.7366,
+   "texelCentreMm": 1.0156
+  },
+  {
+   "L": 3.62,
+   "status": "out",
+   "quadSideRadii": 1.50612,
+   "quadDistanceRadii": 2.62,
+   "texelQuadMm": 0.7354,
+   "texelCentreMm": 1.0161
+  },
+  {
+   "L": 3.6,
+   "status": "out",
+   "quadSideRadii": 1.50362,
+   "quadDistanceRadii": 2.6,
+   "texelQuadMm": 0.7342,
+   "texelCentreMm": 1.0166
+  },
+  {
+   "L": 3.58,
+   "status": "out",
+   "quadSideRadii": 1.50109,
+   "quadDistanceRadii": 2.58,
+   "texelQuadMm": 0.733,
+   "texelCentreMm": 1.017
+  },
+  {
+   "L": 3.56,
+   "status": "out",
+   "quadSideRadii": 1.49854,
+   "quadDistanceRadii": 2.56,
+   "texelQuadMm": 0.7317,
+   "texelCentreMm": 1.0175
+  },
+  {
+   "L": 3.54,
+   "status": "out",
+   "quadSideRadii": 1.49596,
+   "quadDistanceRadii": 2.54,
+   "texelQuadMm": 0.7304,
+   "texelCentreMm": 1.018
+  },
+  {
+   "L": 3.52,
+   "status": "out",
+   "quadSideRadii": 1.49335,
+   "quadDistanceRadii": 2.52,
+   "texelQuadMm": 0.7292,
+   "texelCentreMm": 1.0185
+  },
+  {
+   "L": 3.5,
+   "status": "out",
+   "quadSideRadii": 1.49071,
+   "quadDistanceRadii": 2.5,
+   "texelQuadMm": 0.7279,
+   "texelCentreMm": 1.019
+  },
+  {
+   "L": 3.48,
+   "status": "out",
+   "quadSideRadii": 1.48805,
+   "quadDistanceRadii": 2.48,
+   "texelQuadMm": 0.7266,
+   "texelCentreMm": 1.0196
+  },
+  {
+   "L": 3.46,
+   "status": "out",
+   "quadSideRadii": 1.48535,
+   "quadDistanceRadii": 2.46,
+   "texelQuadMm": 0.7253,
+   "texelCentreMm": 1.0201
+  },
+  {
+   "L": 3.44,
+   "status": "out",
+   "quadSideRadii": 1.48263,
+   "quadDistanceRadii": 2.44,
+   "texelQuadMm": 0.7239,
+   "texelCentreMm": 1.0206
+  },
+  {
+   "L": 3.42,
+   "status": "out",
+   "quadSideRadii": 1.47988,
+   "quadDistanceRadii": 2.42,
+   "texelQuadMm": 0.7226,
+   "texelCentreMm": 1.0212
+  },
+  {
+   "L": 3.4,
+   "status": "out",
+   "quadSideRadii": 1.4771,
+   "quadDistanceRadii": 2.4,
+   "texelQuadMm": 0.7212,
+   "texelCentreMm": 1.0218
+  },
+  {
+   "L": 3.38,
+   "status": "out",
+   "quadSideRadii": 1.47428,
+   "quadDistanceRadii": 2.38,
+   "texelQuadMm": 0.7199,
+   "texelCentreMm": 1.0223
+  },
+  {
+   "L": 3.36,
+   "status": "out",
+   "quadSideRadii": 1.47144,
+   "quadDistanceRadii": 2.36,
+   "texelQuadMm": 0.7185,
+   "texelCentreMm": 1.0229
+  },
+  {
+   "L": 3.34,
+   "status": "out",
+   "quadSideRadii": 1.46856,
+   "quadDistanceRadii": 2.34,
+   "texelQuadMm": 0.7171,
+   "texelCentreMm": 1.0235
+  },
+  {
+   "L": 3.32,
+   "status": "out",
+   "quadSideRadii": 1.46566,
+   "quadDistanceRadii": 2.32,
+   "texelQuadMm": 0.7157,
+   "texelCentreMm": 1.0241
+  },
+  {
+   "L": 3.3,
+   "status": "out",
+   "quadSideRadii": 1.46271,
+   "quadDistanceRadii": 2.3,
+   "texelQuadMm": 0.7142,
+   "texelCentreMm": 1.0247
+  },
+  {
+   "L": 3.28,
+   "status": "out",
+   "quadSideRadii": 1.45974,
+   "quadDistanceRadii": 2.28,
+   "texelQuadMm": 0.7128,
+   "texelCentreMm": 1.0254
+  },
+  {
+   "L": 3.26,
+   "status": "out",
+   "quadSideRadii": 1.45673,
+   "quadDistanceRadii": 2.26,
+   "texelQuadMm": 0.7113,
+   "texelCentreMm": 1.026
+  },
+  {
+   "L": 3.24,
+   "status": "out",
+   "quadSideRadii": 1.45369,
+   "quadDistanceRadii": 2.24,
+   "texelQuadMm": 0.7098,
+   "texelCentreMm": 1.0267
+  },
+  {
+   "L": 3.22,
+   "status": "out",
+   "quadSideRadii": 1.45061,
+   "quadDistanceRadii": 2.22,
+   "texelQuadMm": 0.7083,
+   "texelCentreMm": 1.0274
+  },
+  {
+   "L": 3.2,
+   "status": "out",
+   "quadSideRadii": 1.44749,
+   "quadDistanceRadii": 2.2,
+   "texelQuadMm": 0.7068,
+   "texelCentreMm": 1.028
+  },
+  {
+   "L": 3.18,
+   "status": "out",
+   "quadSideRadii": 1.44434,
+   "quadDistanceRadii": 2.18,
+   "texelQuadMm": 0.7052,
+   "texelCentreMm": 1.0288
+  },
+  {
+   "L": 3.16,
+   "status": "out",
+   "quadSideRadii": 1.44115,
+   "quadDistanceRadii": 2.16,
+   "texelQuadMm": 0.7037,
+   "texelCentreMm": 1.0295
+  },
+  {
+   "L": 3.14,
+   "status": "out",
+   "quadSideRadii": 1.43793,
+   "quadDistanceRadii": 2.14,
+   "texelQuadMm": 0.7021,
+   "texelCentreMm": 1.0302
+  },
+  {
+   "L": 3.12,
+   "status": "out",
+   "quadSideRadii": 1.43466,
+   "quadDistanceRadii": 2.12,
+   "texelQuadMm": 0.7005,
+   "texelCentreMm": 1.031
+  },
+  {
+   "L": 3.1,
+   "status": "out",
+   "quadSideRadii": 1.43136,
+   "quadDistanceRadii": 2.1,
+   "texelQuadMm": 0.6989,
+   "texelCentreMm": 1.0317
+  },
+  {
+   "L": 3.08,
+   "status": "out",
+   "quadSideRadii": 1.42801,
+   "quadDistanceRadii": 2.08,
+   "texelQuadMm": 0.6973,
+   "texelCentreMm": 1.0325
+  },
+  {
+   "L": 3.06,
+   "status": "out",
+   "quadSideRadii": 1.42463,
+   "quadDistanceRadii": 2.06,
+   "texelQuadMm": 0.6956,
+   "texelCentreMm": 1.0333
+  },
+  {
+   "L": 3.04,
+   "status": "out",
+   "quadSideRadii": 1.4212,
+   "quadDistanceRadii": 2.04,
+   "texelQuadMm": 0.6939,
+   "texelCentreMm": 1.0341
+  },
+  {
+   "L": 3.02,
+   "status": "out",
+   "quadSideRadii": 1.41773,
+   "quadDistanceRadii": 2.02,
+   "texelQuadMm": 0.6922,
+   "texelCentreMm": 1.0349
+  },
+  {
+   "L": 3,
+   "status": "out",
+   "quadSideRadii": 1.41421,
+   "quadDistanceRadii": 2,
+   "texelQuadMm": 0.6905,
+   "texelCentreMm": 1.0358
+  },
+  {
+   "L": 2.98,
+   "status": "out",
+   "quadSideRadii": 1.41066,
+   "quadDistanceRadii": 1.98,
+   "texelQuadMm": 0.6888,
+   "texelCentreMm": 1.0367
+  },
+  {
+   "L": 2.96,
+   "status": "out",
+   "quadSideRadii": 1.40705,
+   "quadDistanceRadii": 1.96,
+   "texelQuadMm": 0.687,
+   "texelCentreMm": 1.0376
+  },
+  {
+   "L": 2.94,
+   "status": "out",
+   "quadSideRadii": 1.4034,
+   "quadDistanceRadii": 1.94,
+   "texelQuadMm": 0.6853,
+   "texelCentreMm": 1.0385
+  },
+  {
+   "L": 2.92,
+   "status": "out",
+   "quadSideRadii": 1.39971,
+   "quadDistanceRadii": 1.92,
+   "texelQuadMm": 0.6835,
+   "texelCentreMm": 1.0394
+  },
+  {
+   "L": 2.9,
+   "status": "out",
+   "quadSideRadii": 1.39596,
+   "quadDistanceRadii": 1.9,
+   "texelQuadMm": 0.6816,
+   "texelCentreMm": 1.0404
+  },
+  {
+   "L": 2.88,
+   "status": "out",
+   "quadSideRadii": 1.39217,
+   "quadDistanceRadii": 1.88,
+   "texelQuadMm": 0.6798,
+   "texelCentreMm": 1.0414
+  },
+  {
+   "L": 2.86,
+   "status": "out",
+   "quadSideRadii": 1.38833,
+   "quadDistanceRadii": 1.86,
+   "texelQuadMm": 0.6779,
+   "texelCentreMm": 1.0424
+  },
+  {
+   "L": 2.84,
+   "status": "out",
+   "quadSideRadii": 1.38444,
+   "quadDistanceRadii": 1.84,
+   "texelQuadMm": 0.676,
+   "texelCentreMm": 1.0434
+  },
+  {
+   "L": 2.82,
+   "status": "out",
+   "quadSideRadii": 1.38049,
+   "quadDistanceRadii": 1.82,
+   "texelQuadMm": 0.6741,
+   "texelCentreMm": 1.0444
+  },
+  {
+   "L": 2.8,
+   "status": "out",
+   "quadSideRadii": 1.37649,
+   "quadDistanceRadii": 1.8,
+   "texelQuadMm": 0.6721,
+   "texelCentreMm": 1.0455
+  },
+  {
+   "L": 2.78,
+   "status": "out",
+   "quadSideRadii": 1.37244,
+   "quadDistanceRadii": 1.78,
+   "texelQuadMm": 0.6701,
+   "texelCentreMm": 1.0466
+  },
+  {
+   "L": 2.76,
+   "status": "out",
+   "quadSideRadii": 1.36833,
+   "quadDistanceRadii": 1.76,
+   "texelQuadMm": 0.6681,
+   "texelCentreMm": 1.0478
+  },
+  {
+   "L": 2.74,
+   "status": "out",
+   "quadSideRadii": 1.36417,
+   "quadDistanceRadii": 1.74,
+   "texelQuadMm": 0.6661,
+   "texelCentreMm": 1.0489
+  },
+  {
+   "L": 2.72,
+   "status": "out",
+   "quadSideRadii": 1.35995,
+   "quadDistanceRadii": 1.72,
+   "texelQuadMm": 0.664,
+   "texelCentreMm": 1.0501
+  },
+  {
+   "L": 2.7,
+   "status": "out",
+   "quadSideRadii": 1.35567,
+   "quadDistanceRadii": 1.7,
+   "texelQuadMm": 0.6619,
+   "texelCentreMm": 1.0513
+  },
+  {
+   "L": 2.68,
+   "status": "out",
+   "quadSideRadii": 1.35133,
+   "quadDistanceRadii": 1.68,
+   "texelQuadMm": 0.6598,
+   "texelCentreMm": 1.0526
+  },
+  {
+   "L": 2.66,
+   "status": "out",
+   "quadSideRadii": 1.34693,
+   "quadDistanceRadii": 1.66,
+   "texelQuadMm": 0.6577,
+   "texelCentreMm": 1.0539
+  },
+  {
+   "L": 2.64,
+   "status": "out",
+   "quadSideRadii": 1.34246,
+   "quadDistanceRadii": 1.64,
+   "texelQuadMm": 0.6555,
+   "texelCentreMm": 1.0552
+  },
+  {
+   "L": 2.62,
+   "status": "out",
+   "quadSideRadii": 1.33793,
+   "quadDistanceRadii": 1.62,
+   "texelQuadMm": 0.6533,
+   "texelCentreMm": 1.0565
+  },
+  {
+   "L": 2.6,
+   "status": "out",
+   "quadSideRadii": 1.33333,
+   "quadDistanceRadii": 1.6,
+   "texelQuadMm": 0.651,
+   "texelCentreMm": 1.0579
+  },
+  {
+   "L": 2.58,
+   "status": "out",
+   "quadSideRadii": 1.32867,
+   "quadDistanceRadii": 1.58,
+   "texelQuadMm": 0.6488,
+   "texelCentreMm": 1.0594
+  },
+  {
+   "L": 2.56,
+   "status": "out",
+   "quadSideRadii": 1.32394,
+   "quadDistanceRadii": 1.56,
+   "texelQuadMm": 0.6465,
+   "texelCentreMm": 1.0608
+  },
+  {
+   "L": 2.54,
+   "status": "out",
+   "quadSideRadii": 1.31913,
+   "quadDistanceRadii": 1.54,
+   "texelQuadMm": 0.6441,
+   "texelCentreMm": 1.0624
+  },
+  {
+   "L": 2.52,
+   "status": "out",
+   "quadSideRadii": 1.31426,
+   "quadDistanceRadii": 1.52,
+   "texelQuadMm": 0.6417,
+   "texelCentreMm": 1.0639
+  },
+  {
+   "L": 2.5,
+   "status": "out",
+   "quadSideRadii": 1.30931,
+   "quadDistanceRadii": 1.5,
+   "texelQuadMm": 0.6393,
+   "texelCentreMm": 1.0655
+  },
+  {
+   "L": 2.48,
+   "status": "out",
+   "quadSideRadii": 1.30428,
+   "quadDistanceRadii": 1.48,
+   "texelQuadMm": 0.6369,
+   "texelCentreMm": 1.0672
+  },
+  {
+   "L": 2.46,
+   "status": "out",
+   "quadSideRadii": 1.29918,
+   "quadDistanceRadii": 1.46,
+   "texelQuadMm": 0.6344,
+   "texelCentreMm": 1.0689
+  },
+  {
+   "L": 2.44,
+   "status": "out",
+   "quadSideRadii": 1.29399,
+   "quadDistanceRadii": 1.44,
+   "texelQuadMm": 0.6318,
+   "texelCentreMm": 1.0706
+  },
+  {
+   "L": 2.42,
+   "status": "out",
+   "quadSideRadii": 1.28873,
+   "quadDistanceRadii": 1.42,
+   "texelQuadMm": 0.6293,
+   "texelCentreMm": 1.0724
+  },
+  {
+   "L": 2.4,
+   "status": "out",
+   "quadSideRadii": 1.28338,
+   "quadDistanceRadii": 1.4,
+   "texelQuadMm": 0.6266,
+   "texelCentreMm": 1.0743
+  },
+  {
+   "L": 2.38,
+   "status": "out",
+   "quadSideRadii": 1.27794,
+   "quadDistanceRadii": 1.38,
+   "texelQuadMm": 0.624,
+   "texelCentreMm": 1.0762
+  },
+  {
+   "L": 2.36,
+   "status": "out",
+   "quadSideRadii": 1.27242,
+   "quadDistanceRadii": 1.36,
+   "texelQuadMm": 0.6213,
+   "texelCentreMm": 1.0781
+  },
+  {
+   "L": 2.34,
+   "status": "out",
+   "quadSideRadii": 1.2668,
+   "quadDistanceRadii": 1.34,
+   "texelQuadMm": 0.6186,
+   "texelCentreMm": 1.0802
+  },
+  {
+   "L": 2.32,
+   "status": "out",
+   "quadSideRadii": 1.2611,
+   "quadDistanceRadii": 1.32,
+   "texelQuadMm": 0.6158,
+   "texelCentreMm": 1.0823
+  },
+  {
+   "L": 2.3,
+   "status": "out",
+   "quadSideRadii": 1.25529,
+   "quadDistanceRadii": 1.3,
+   "texelQuadMm": 0.6129,
+   "texelCentreMm": 1.0844
+  },
+  {
+   "L": 2.28,
+   "status": "out",
+   "quadSideRadii": 1.24939,
+   "quadDistanceRadii": 1.28,
+   "texelQuadMm": 0.6101,
+   "texelCentreMm": 1.0867
+  },
+  {
+   "L": 2.26,
+   "status": "out",
+   "quadSideRadii": 1.24339,
+   "quadDistanceRadii": 1.26,
+   "texelQuadMm": 0.6071,
+   "texelCentreMm": 1.089
+  },
+  {
+   "L": 2.24,
+   "status": "out",
+   "quadSideRadii": 1.23728,
+   "quadDistanceRadii": 1.24,
+   "texelQuadMm": 0.6041,
+   "texelCentreMm": 1.0914
+  },
+  {
+   "L": 2.22,
+   "status": "out",
+   "quadSideRadii": 1.23107,
+   "quadDistanceRadii": 1.22,
+   "texelQuadMm": 0.6011,
+   "texelCentreMm": 1.0938
+  },
+  {
+   "L": 2.2,
+   "status": "out",
+   "quadSideRadii": 1.22474,
+   "quadDistanceRadii": 1.2,
+   "texelQuadMm": 0.598,
+   "texelCentreMm": 1.0964
+  },
+  {
+   "L": 2.18,
+   "status": "out",
+   "quadSideRadii": 1.21831,
+   "quadDistanceRadii": 1.18,
+   "texelQuadMm": 0.5949,
+   "texelCentreMm": 1.099
+  },
+  {
+   "L": 2.16,
+   "status": "out",
+   "quadSideRadii": 1.21176,
+   "quadDistanceRadii": 1.16,
+   "texelQuadMm": 0.5917,
+   "texelCentreMm": 1.1017
+  },
+  {
+   "L": 2.14,
+   "status": "out",
+   "quadSideRadii": 1.20508,
+   "quadDistanceRadii": 1.14,
+   "texelQuadMm": 0.5884,
+   "texelCentreMm": 1.1046
+  },
+  {
+   "L": 2.12,
+   "status": "out",
+   "quadSideRadii": 1.19829,
+   "quadDistanceRadii": 1.12,
+   "texelQuadMm": 0.5851,
+   "texelCentreMm": 1.1075
+  },
+  {
+   "L": 2.1,
+   "status": "out",
+   "quadSideRadii": 1.19137,
+   "quadDistanceRadii": 1.1,
+   "texelQuadMm": 0.5817,
+   "texelCentreMm": 1.1106
+  },
+  {
+   "L": 2.08,
+   "status": "out",
+   "quadSideRadii": 1.18431,
+   "quadDistanceRadii": 1.08,
+   "texelQuadMm": 0.5783,
+   "texelCentreMm": 1.1137
+  },
+  {
+   "L": 2.06,
+   "status": "out",
+   "quadSideRadii": 1.17712,
+   "quadDistanceRadii": 1.06,
+   "texelQuadMm": 0.5748,
+   "texelCentreMm": 1.117
+  },
+  {
+   "L": 2.04,
+   "status": "out",
+   "quadSideRadii": 1.1698,
+   "quadDistanceRadii": 1.04,
+   "texelQuadMm": 0.5712,
+   "texelCentreMm": 1.1204
+  },
+  {
+   "L": 2.02,
+   "status": "out",
+   "quadSideRadii": 1.16232,
+   "quadDistanceRadii": 1.02,
+   "texelQuadMm": 0.5675,
+   "texelCentreMm": 1.124
+  },
+  {
+   "L": 2,
+   "status": "out",
+   "quadSideRadii": 1.1547,
+   "quadDistanceRadii": 1,
+   "texelQuadMm": 0.5638,
+   "texelCentreMm": 1.1276
+  },
+  {
+   "L": 1.98,
+   "status": "out",
+   "quadSideRadii": 1.14692,
+   "quadDistanceRadii": 0.98,
+   "texelQuadMm": 0.56,
+   "texelCentreMm": 1.1315
+  },
+  {
+   "L": 1.96,
+   "status": "out",
+   "quadSideRadii": 1.13899,
+   "quadDistanceRadii": 0.96,
+   "texelQuadMm": 0.5561,
+   "texelCentreMm": 1.1355
+  },
+  {
+   "L": 1.94,
+   "status": "out",
+   "quadSideRadii": 1.13089,
+   "quadDistanceRadii": 0.94,
+   "texelQuadMm": 0.5522,
+   "texelCentreMm": 1.1396
+  },
+  {
+   "L": 1.92,
+   "status": "out",
+   "quadSideRadii": 1.12262,
+   "quadDistanceRadii": 0.92,
+   "texelQuadMm": 0.5482,
+   "texelCentreMm": 1.144
+  },
+  {
+   "L": 1.9,
+   "status": "out",
+   "quadSideRadii": 1.11417,
+   "quadDistanceRadii": 0.9,
+   "texelQuadMm": 0.544,
+   "texelCentreMm": 1.1485
+  },
+  {
+   "L": 1.88,
+   "status": "out",
+   "quadSideRadii": 1.10554,
+   "quadDistanceRadii": 0.88,
+   "texelQuadMm": 0.5398,
+   "texelCentreMm": 1.1532
+  },
+  {
+   "L": 1.86,
+   "status": "out",
+   "quadSideRadii": 1.09672,
+   "quadDistanceRadii": 0.86,
+   "texelQuadMm": 0.5355,
+   "texelCentreMm": 1.1582
+  },
+  {
+   "L": 1.84,
+   "status": "out",
+   "quadSideRadii": 1.0877,
+   "quadDistanceRadii": 0.84,
+   "texelQuadMm": 0.5311,
+   "texelCentreMm": 1.1634
+  },
+  {
+   "L": 1.82,
+   "status": "out",
+   "quadSideRadii": 1.07848,
+   "quadDistanceRadii": 0.82,
+   "texelQuadMm": 0.5266,
+   "texelCentreMm": 1.1688
+  },
+  {
+   "L": 1.8,
+   "status": "out",
+   "quadSideRadii": 1.06904,
+   "quadDistanceRadii": 0.8,
+   "texelQuadMm": 0.522,
+   "texelCentreMm": 1.1745
+  },
+  {
+   "L": 1.78,
+   "status": "out",
+   "quadSideRadii": 1.05939,
+   "quadDistanceRadii": 0.78,
+   "texelQuadMm": 0.5173,
+   "texelCentreMm": 1.1805
+  },
+  {
+   "L": 1.76,
+   "status": "out",
+   "quadSideRadii": 1.0495,
+   "quadDistanceRadii": 0.76,
+   "texelQuadMm": 0.5125,
+   "texelCentreMm": 1.1867
+  },
+  {
+   "L": 1.74,
+   "status": "out",
+   "quadSideRadii": 1.03937,
+   "quadDistanceRadii": 0.74,
+   "texelQuadMm": 0.5075,
+   "texelCentreMm": 1.1933
+  },
+  {
+   "L": 1.72,
+   "status": "out",
+   "quadSideRadii": 1.02899,
+   "quadDistanceRadii": 0.72,
+   "texelQuadMm": 0.5024,
+   "texelCentreMm": 1.2003
+  },
+  {
+   "L": 1.7,
+   "status": "out",
+   "quadSideRadii": 1.01835,
+   "quadDistanceRadii": 0.7,
+   "texelQuadMm": 0.4972,
+   "texelCentreMm": 1.2076
+  },
+  {
+   "L": 1.68,
+   "status": "out",
+   "quadSideRadii": 1.00744,
+   "quadDistanceRadii": 0.68,
+   "texelQuadMm": 0.4919,
+   "texelCentreMm": 1.2153
+  },
+  {
+   "L": 1.66,
+   "status": "out",
+   "quadSideRadii": 0.99623,
+   "quadDistanceRadii": 0.66,
+   "texelQuadMm": 0.4864,
+   "texelCentreMm": 1.2235
+  },
+  {
+   "L": 1.64,
+   "status": "out",
+   "quadSideRadii": 0.98473,
+   "quadDistanceRadii": 0.64,
+   "texelQuadMm": 0.4808,
+   "texelCentreMm": 1.2321
+  },
+  {
+   "L": 1.62,
+   "status": "out",
+   "quadSideRadii": 0.97292,
+   "quadDistanceRadii": 0.62,
+   "texelQuadMm": 0.4751,
+   "texelCentreMm": 1.2413
+  },
+  {
+   "L": 1.6,
+   "status": "out",
+   "quadSideRadii": 0.96077,
+   "quadDistanceRadii": 0.6,
+   "texelQuadMm": 0.4691,
+   "texelCentreMm": 1.251
+  },
+  {
+   "L": 1.58,
+   "status": "out",
+   "quadSideRadii": 0.94827,
+   "quadDistanceRadii": 0.58,
+   "texelQuadMm": 0.463,
+   "texelCentreMm": 1.2613
+  },
+  {
+   "L": 1.56,
+   "status": "out",
+   "quadSideRadii": 0.93541,
+   "quadDistanceRadii": 0.56,
+   "texelQuadMm": 0.4567,
+   "texelCentreMm": 1.2724
+  },
+  {
+   "L": 1.54,
+   "status": "out",
+   "quadSideRadii": 0.92217,
+   "quadDistanceRadii": 0.54,
+   "texelQuadMm": 0.4503,
+   "texelCentreMm": 1.2841
+  },
+  {
+   "L": 1.52,
+   "status": "out",
+   "quadSideRadii": 0.90851,
+   "quadDistanceRadii": 0.52,
+   "texelQuadMm": 0.4436,
+   "texelCentreMm": 1.2967
+  },
+  {
+   "L": 1.5,
+   "status": "out",
+   "quadSideRadii": 0.89443,
+   "quadDistanceRadii": 0.5,
+   "texelQuadMm": 0.4367,
+   "texelCentreMm": 1.3102
+  },
+  {
+   "L": 1.48,
+   "status": "out",
+   "quadSideRadii": 0.87988,
+   "quadDistanceRadii": 0.48,
+   "texelQuadMm": 0.4296,
+   "texelCentreMm": 1.3247
+  },
+  {
+   "L": 1.46,
+   "status": "out",
+   "quadSideRadii": 0.86485,
+   "quadDistanceRadii": 0.46,
+   "texelQuadMm": 0.4223,
+   "texelCentreMm": 1.3403
+  },
+  {
+   "L": 1.44,
+   "status": "out",
+   "quadSideRadii": 0.8493,
+   "quadDistanceRadii": 0.44,
+   "texelQuadMm": 0.4147,
+   "texelCentreMm": 1.3572
+  },
+  {
+   "L": 1.42,
+   "status": "out",
+   "quadSideRadii": 0.8332,
+   "quadDistanceRadii": 0.42,
+   "texelQuadMm": 0.4068,
+   "texelCentreMm": 1.3755
+  },
+  {
+   "L": 1.4,
+   "status": "near",
+   "quadSideRadii": 0.429,
+   "quadDistanceRadii": 0.4,
+   "texelQuadMm": 0.2095,
+   "texelCentreMm": 0.7332
+  },
+  {
+   "L": 1.38,
+   "status": "near",
+   "quadSideRadii": 0.40755,
+   "quadDistanceRadii": 0.38,
+   "texelQuadMm": 0.199,
+   "texelCentreMm": 0.7227
+  },
+  {
+   "L": 1.36,
+   "status": "near",
+   "quadSideRadii": 0.3861,
+   "quadDistanceRadii": 0.36,
+   "texelQuadMm": 0.1885,
+   "texelCentreMm": 0.7122
+  },
+  {
+   "L": 1.34,
+   "status": "near",
+   "quadSideRadii": 0.36465,
+   "quadDistanceRadii": 0.34,
+   "texelQuadMm": 0.1781,
+   "texelCentreMm": 0.7017
+  },
+  {
+   "L": 1.32,
+   "status": "near",
+   "quadSideRadii": 0.3432,
+   "quadDistanceRadii": 0.32,
+   "texelQuadMm": 0.1676,
+   "texelCentreMm": 0.6913
+  },
+  {
+   "L": 1.3,
+   "status": "near",
+   "quadSideRadii": 0.32175,
+   "quadDistanceRadii": 0.3,
+   "texelQuadMm": 0.1571,
+   "texelCentreMm": 0.6808
+  },
+  {
+   "L": 1.28,
+   "status": "near",
+   "quadSideRadii": 0.3003,
+   "quadDistanceRadii": 0.28,
+   "texelQuadMm": 0.1466,
+   "texelCentreMm": 0.6703
+  },
+  {
+   "L": 1.26,
+   "status": "near",
+   "quadSideRadii": 0.27885,
+   "quadDistanceRadii": 0.26,
+   "texelQuadMm": 0.1362,
+   "texelCentreMm": 0.6598
+  },
+  {
+   "L": 1.24,
+   "status": "near",
+   "quadSideRadii": 0.2574,
+   "quadDistanceRadii": 0.24,
+   "texelQuadMm": 0.1257,
+   "texelCentreMm": 0.6494
+  },
+  {
+   "L": 1.22,
+   "status": "near",
+   "quadSideRadii": 0.23595,
+   "quadDistanceRadii": 0.22,
+   "texelQuadMm": 0.1152,
+   "texelCentreMm": 0.6389
+  },
+  {
+   "L": 1.2,
+   "status": "near",
+   "quadSideRadii": 0.2145,
+   "quadDistanceRadii": 0.2,
+   "texelQuadMm": 0.1047,
+   "texelCentreMm": 0.6284
+  },
+  {
+   "L": 1.18,
+   "status": "near",
+   "quadSideRadii": 0.19305,
+   "quadDistanceRadii": 0.18,
+   "texelQuadMm": 0.0943,
+   "texelCentreMm": 0.6179
+  },
+  {
+   "L": 1.16,
+   "status": "near",
+   "quadSideRadii": 0.1716,
+   "quadDistanceRadii": 0.16,
+   "texelQuadMm": 0.0838,
+   "texelCentreMm": 0.6075
+  },
+  {
+   "L": 1.14,
+   "status": "near",
+   "quadSideRadii": 0.15015,
+   "quadDistanceRadii": 0.14,
+   "texelQuadMm": 0.0733,
+   "texelCentreMm": 0.597
+  },
+  {
+   "L": 1.12,
+   "status": "near",
+   "quadSideRadii": 0.1287,
+   "quadDistanceRadii": 0.12,
+   "texelQuadMm": 0.0628,
+   "texelCentreMm": 0.5865
+  },
+  {
+   "L": 1.1,
+   "status": "near",
+   "quadSideRadii": 0.10725,
+   "quadDistanceRadii": 0.1,
+   "texelQuadMm": 0.0524,
+   "texelCentreMm": 0.5761
+  },
+  {
+   "L": 1.08,
+   "status": "near",
+   "quadSideRadii": 0.0858,
+   "quadDistanceRadii": 0.08,
+   "texelQuadMm": 0.0419,
+   "texelCentreMm": 0.5656
+  },
+  {
+   "L": 1.06,
+   "status": "near",
+   "quadSideRadii": 0.06435,
+   "quadDistanceRadii": 0.06,
+   "texelQuadMm": 0.0314,
+   "texelCentreMm": 0.5551
+  },
+  {
+   "L": 1.04,
+   "status": "near",
+   "quadSideRadii": 0.0429,
+   "quadDistanceRadii": 0.04,
+   "texelQuadMm": 0.0209,
+   "texelCentreMm": 0.5446
+  },
+  {
+   "L": 1.02,
+   "status": "near",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.5342
+  },
+  {
+   "L": 1,
+   "status": "near",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.5237
+  },
+  {
+   "L": 0.98,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.5132
+  },
+  {
+   "L": 0.96,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.5027
+  },
+  {
+   "L": 0.94,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4923
+  },
+  {
+   "L": 0.92,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4818
+  },
+  {
+   "L": 0.9,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4713
+  },
+  {
+   "L": 0.88,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4608
+  },
+  {
+   "L": 0.86,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4504
+  },
+  {
+   "L": 0.84,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4399
+  },
+  {
+   "L": 0.82,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4294
+  },
+  {
+   "L": 0.8,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4189
+  },
+  {
+   "L": 0.78,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.4085
+  },
+  {
+   "L": 0.76,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.398
+  },
+  {
+   "L": 0.74,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3875
+  },
+  {
+   "L": 0.72,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3771
+  },
+  {
+   "L": 0.7,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3666
+  },
+  {
+   "L": 0.68,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3561
+  },
+  {
+   "L": 0.66,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3456
+  },
+  {
+   "L": 0.64,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3352
+  },
+  {
+   "L": 0.62,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3247
+  },
+  {
+   "L": 0.6,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3142
+  },
+  {
+   "L": 0.58,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.3037
+  },
+  {
+   "L": 0.56,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.2933
+  },
+  {
+   "L": 0.54,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.2828
+  },
+  {
+   "L": 0.52,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.2723
+  },
+  {
+   "L": 0.5,
+   "status": "in",
+   "quadSideRadii": 0.03218,
+   "quadDistanceRadii": 0.03,
+   "texelQuadMm": 0.0157,
+   "texelCentreMm": 0.2618
+  }
+ ]
+}

@@ -95,7 +95,6 @@
 				<li>Wherever the eye is, <b>one</b> <span class="quad">quad</span>, tangent to the sphere, facing the eye</li>
 				<li>Sized to the <span class="cone">tangent cone</span>: the sphere's outline</li>
 				<li>Its off-axis frustum ends at the back of the sphere</li>
-				<li>Above a pole: the quad's up axis falls back to another axis</li>
 			</ul>
 			<p class="note">Cube: 1 to 3 faces, depending on where the eye is. Sphere: always 1.</p>
 		</div>
@@ -115,7 +114,8 @@
 			<ul style="font-size:0.6em">
 				<li><span class="quad">Quad</span> tangent at the point nearest the eye, half-size <i>h</i></li>
 				<li>Its edges lie on the <span class="cone">tangent cone</span>: it sees the whole sphere, nothing wider</li>
-				<li>Off-axis camera through the quad (Kooima); far plane at the back of the sphere, <i>L</i> + 1</li>
+				<li>Off-axis camera through the quad; far plane at the back of the sphere, <i>L</i> + 1</li>
+				<li>Eye and quad corners are first <b>converted into remote space</b> (T<sub>r</sub> · T<sub>l</sub><sup>−1</sup>): the view and projection matrices are those of a camera in the remote scene, what the renderer receives</li>
 			</ul>
 		</div>
 	</div>
@@ -149,6 +149,24 @@
 		<tr><td><b>in</b></td><td>L &lt; 1</td><td>on the eye camera, just past its near plane</td><td>sphere only</td></tr>
 	</table>
 	<aside class="notes">√2 is where the tangent quad spans 90° from the eye; closer, it grows without bound. The near and in quads never come closer than 1.5 times the local camera's near plane.</aside>
+</section>
+
+<!-- ============================================================ 6b. Texel size -->
+<section>
+	<div class="kicker">Measured</div>
+	<h2>Moving in, the same pixels cover less</h2>
+	<div class="cols-wide" style="align-items:center">
+		<img class="figure" src="../docs/benchmarks/texel-size.svg" alt="Texel size against eye distance">
+		<ul style="font-size:0.62em">
+			<li>The frame resolution is <b>constant</b> (here 1024²); the <span class="quad">quad</span> shrinks as the eye moves in</li>
+			<li>On the sphere's front surface, a texel goes from <b>0.83 mm</b> (6 radii) to <b>0.41 mm</b> (√2)</li>
+			<li>At √2 the quad switches to the eye camera's view (56° instead of 90°): texels <b>halve</b> (0.21 mm)</li>
+			<li>Inside, the quad sits just past the near plane: 0.016 mm on the quad; 0.26 mm at the centre from 0.5 radius</li>
+			<li class="muted">At the centre plane, outside: 0.99 → 1.38 mm — the quad shrinks more slowly than the distance</li>
+		</ul>
+	</div>
+	<p style="font-size:0.45em" class="muted">Computed with the app's quad placement (<code>docs/benchmarks/texel-size.mjs</code>): display radius 0.5 m, 50° eye looking at the centre.</p>
+	<aside class="notes">The detail available grows as the user leans in, without asking for more pixels: a free level of detail. The app requests 2048² frames: halve every value.</aside>
 </section>
 
 <!-- ============================================================ 7. Smoothness -->
