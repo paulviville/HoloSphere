@@ -49,33 +49,41 @@ export default async function create(ctx) {
 			placeEye();
 		},
 		render(r, { width: w, height: h }) {
-			const lw = Math.round(w * 0.58), rw = w - lw;
-			eyeCamera.aspect = rw / h;
+			// Two separate framed panes: third person (left), the eye's view (right, smaller, centred).
+			const border = Math.max(1, Math.round(h / 360));
+			const gap = Math.round(w * 0.03);
+			const left = { x: border, y: border, w: Math.round(w * 0.6) - 2 * border, h: h - 2 * border };
+			const rw = w - left.w - 2 * border - gap - 2 * border, rh = Math.round(h * 0.78);
+			const right = { x: w - rw - border, y: Math.round((h - rh) / 2), w: rw, h: rh };
+
+			eyeCamera.aspect = right.w / right.h;
 			eyeCamera.updateProjectionMatrix();
 			view.requestFrame(r, eyeCamera);
 			if (readout) readout.textContent = `L = ${L.toFixed(2)} · ${view.status}`;
 
-			r.setScissor(0, 0, w, h); r.setViewport(0, 0, w, h);
-			r.setClearColor(COLORS.surface, 1); r.clear();
 			const autoClear = r.autoClear; r.autoClear = false;
+			const clearColor = r.getClearColor(new THREE.Color()), clearAlpha = r.getClearAlpha();
+			const fill = (x, y, ww, hh, color) => { r.setScissor(x, y, ww, hh); r.setViewport(x, y, ww, hh); r.setClearColor(color, 1); r.clear(); };
+			fill(0, 0, w, h, COLORS.surface);
+			for (const p of [left, right]) fill(p.x - border, p.y - border, p.w + 2 * border, p.h + 2 * border, 0xd6d4cf); // frames
+			const pane = (p) => { fill(p.x, p.y, p.w, p.h, COLORS.background); };
 
 			// Left: third person, helpers on.
-			third.aspect = lw / h; third.updateProjectionMatrix();
+			third.aspect = left.w / left.h; third.updateProjectionMatrix();
 			display.helpers.visible = true;
 			display.update(third.position);
 			frustum.update(holoSphere, view.frame);
 			frustum.group.visible = eyeMarker.visible = true;
-			r.setViewport(0, 0, lw, h); r.setScissor(0, 0, lw, h);
-			r.clear();
+			pane(left);
 			r.render(scene, third);
 
 			// Right: the eye's view.
 			display.helpers.visible = false;
 			frustum.group.visible = eyeMarker.visible = false;
 			display.update(eyeCamera.position);
-			r.setViewport(lw, 0, rw, h); r.setScissor(lw, 0, rw, h);
-			r.clear();
+			pane(right);
 			r.render(scene, eyeCamera);
+			r.setClearColor(clearColor, clearAlpha);
 			r.autoClear = autoClear;
 			r.setScissor(0, 0, w, h); r.setViewport(0, 0, w, h);
 		},
