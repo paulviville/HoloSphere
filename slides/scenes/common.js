@@ -309,7 +309,8 @@ export class SphereView {
 
 /**
  * RemoteView — the remote scene plus an overlay: viewport sphere (Tr), the quad camera of every
- * local view of the group (one colour per user), the annotations in remote space.
+ * local view of the group (one colour per user), the stored annotation positions (remote space).
+ * The overlay is a diagram only: the remote renderer never draws annotations.
  */
 export class RemoteView {
 	constructor(ctx, options = {}) {

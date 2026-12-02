@@ -276,7 +276,7 @@
 		<div>
 			<canvas id="collabRemote" class="tall" data-three="./scenes/remote-view.js" data-three-dispose
 				data-three-options='{"group":"collab","camera":{"position":[3.3,1.7,0.6],"target":[0,0.1,0],"fov":42}}'></canvas>
-			<div class="caption"><span class="remote">Remote scene</span> · one viewport, both users' quad cameras</div>
+			<div class="caption"><span class="remote">Remote scene</span> · one viewport, both users' quad cameras (overlay: stored annotation positions)</div>
 		</div>
 		<div>
 			<canvas id="collabB" class="tall" data-three="./scenes/local-view.js" data-three-dispose
@@ -287,7 +287,7 @@
 	<ul style="font-size:0.6em;margin-top:0.5em">
 		<li><b>One frame per user per eye</b>, whatever the angle (HoloCube: up to three)</li>
 		<li>Inside the sphere, everyone sees the same content; <b>each gap is different</b></li>
-		<li class="fragment" data-three-target="collabA" data-three-on-show="annotations" data-three-on-show-data='[[0.364,0.1,0.1],[0.37,-0.3,0],[0.271,0.5,0.15]]' data-three-on-hide="annotations" data-three-on-hide-data='[]'>Annotations are in remote space, so they are <b>shared as they are</b></li>
+		<li class="fragment" data-three-target="collabA" data-three-on-show="annotations" data-three-on-show-data='[[0.364,0.1,0.1],[0.37,-0.3,0],[0.271,0.5,0.15]]' data-three-on-hide="annotations" data-three-on-hide-data='[]'>Annotations are <b>stored as remote-space positions</b>, so they are shared as they are; each display draws them locally</li>
 	</ul>
 	<aside class="notes">Synchronize the viewport transform and the annotation list; each user keeps their own display placement.</aside>
 </section>
