@@ -76,6 +76,33 @@
 	<aside class="notes">Drag to orbit. Same mask, same renderer as the app; the quad is invisible here because only the content inside the sphere survives the filter.</aside>
 </section>
 
+<!-- ============================================================ 3b. Quad follows the eye -->
+<section>
+	<div class="kicker">Geometry</div>
+	<h2>The quad follows the eye</h2>
+	<div class="cols-wide">
+		<div>
+			<canvas id="followCanvas" data-three="./scenes/quad-follow.js" data-three-dispose
+				data-three-options='{"readout":"followReadout"}'></canvas>
+			<div class="controls-row">
+				<label>eye distance <input type="range" min="0.6" max="4" step="0.01" value="2.6" data-three-input="distance" data-three-key="value"></label>
+				<label>eye height <input type="range" min="-1.5" max="1.5" step="0.01" value="0.6" data-three-input="height" data-three-key="value"></label>
+				<span class="readout" id="followReadout">–</span>
+			</div>
+		</div>
+		<div>
+			<ul style="font-size:0.72em">
+				<li>Wherever the eye is, <b>one</b> <span class="quad">quad</span>, tangent to the sphere, facing the eye</li>
+				<li>Sized to the <span class="cone">tangent cone</span>: the sphere's outline</li>
+				<li>Its off-axis frustum ends at the back of the sphere</li>
+				<li>Above a pole: the quad's up axis falls back to another axis</li>
+			</ul>
+			<p class="note">Cube: 1 to 3 faces, depending on where the eye is. Sphere: always 1.</p>
+		</div>
+	</div>
+	<aside class="notes">Bring the eye close: below √2 radii the quad leaves the sphere and sticks to the eye camera (next slides).</aside>
+</section>
+
 <!-- ============================================================ 4. Tangent quad -->
 <section>
 	<div class="kicker">Geometry</div>
@@ -195,11 +222,11 @@
 	<h2>Same pipeline as HoloCube</h2>
 	<div class="cols-wide" style="align-items:center">
 		<canvas id="stagesCanvas" data-three="./scenes/holosphere-live.js" data-three-dispose
-			data-three-options='{"autoOrbit":0.12,"stage":"raw","probe":{"position":[0.22,0.62,0.3],"radius":0.07},"camera":{"position":[0.8,1.1,2.0],"target":[0,0.8,0],"fov":40}}'></canvas>
+			data-three-options='{"autoOrbit":0.08,"stage":"raw","probes":[{"position":[0.28,0.6,0.38],"radius":0.08,"motion":[0.1,0,0.06],"speed":0.7},{"position":[-0.3,0.5,0.78],"radius":0.06,"motion":[0,0.08,0],"speed":0.9},{"position":[0.1,0.95,0.0],"radius":0.065,"motion":[0,0,0.3],"speed":0.6}],"camera":{"position":[0.8,1.1,2.0],"target":[0,0.8,0],"fov":40}}'></canvas>
 		<ol class="steps">
 			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"raw"' data-three-on-hide="stage" data-three-on-hide-data='"raw"'>Raw frame on the quad</li>
 			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"filtered"' data-three-on-hide="stage" data-three-on-hide-data='"raw"'>Spherical filter</li>
-			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"embedded"' data-three-on-hide="stage" data-three-on-hide-data='"filtered"'>Depth embedding: occlusion with the local sphere</li>
+			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"embedded"' data-three-on-hide="stage" data-three-on-hide-data='"filtered"'>Depth embedding: correct occlusion with the local spheres</li>
 			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"positions"' data-three-on-hide="stage" data-three-on-hide-data='"embedded"'>Reconstructed model positions</li>
 		</ol>
 	</div>
@@ -215,6 +242,84 @@
 		<div><img class="figure" src="../figures/out/fig-latency-stale.png" alt="Frame for a viewpoint 35° away" style="max-height:400px"><div class="caption">Frame rendered for a viewpoint <b>35° away</b>: right depth, right filter, older perspective</div></div>
 	</div>
 	<aside class="notes">Unlike a cube face, the quad of a late frame is not the one the current eye would use: part of the outline can be uncovered until the next frame.</aside>
+</section>
+
+<!-- ============================================================ 12b. Annotations -->
+<section>
+	<div class="kicker">Interacting</div>
+	<h2>Annotations live in the remote scene</h2>
+	<div class="cols-wide">
+		<canvas id="annotCanvas" data-three="./scenes/local-view.js" data-three-dispose
+			data-three-options='{"group":"annot","autoOrbit":0.08,"camera":{"position":[1.75,1.2,0.9],"target":[0,0.78,0],"fov":40},"annotations":[[0.364,0.1,0.1],[0.37,-0.3,0],[0.271,0.5,0.15],[0.15,0.1,0.5],[-0.1,0.85,0.028]]}'></canvas>
+		<div>
+			<ol class="steps">
+				<li>Picked on the reconstructed surface, stored in <span class="remote">remote</span> coordinates</li>
+				<li class="fragment" data-three-on-show="zoomTo" data-three-on-show-data='{"zoom":2}' data-three-on-hide="zoomTo" data-three-on-hide-data='{"zoom":1}'>Zoom the viewport ×2: markers stay on the data</li>
+				<li class="fragment">Outside the <b>sphere</b>: hidden, even in the gap</li>
+			</ol>
+			<p class="note">The gap depends on each viewer's eye: a marker shown there would float without its content for another user.</p>
+		</div>
+	</div>
+	<aside class="notes">Same chain as the texels: remote → model (inside the unit sphere?) → local.</aside>
+</section>
+
+<!-- ============================================================ 12c. Collaboration -->
+<section>
+	<div class="kicker">Interacting</div>
+	<h2>Collaboration: one viewport, many users</h2>
+	<div class="cols-3">
+		<div>
+			<canvas id="collabA" class="tall" data-three="./scenes/local-view.js" data-three-dispose
+				data-three-options='{"group":"collab","autoOrbit":0.1,"frameSize":512,"camera":{"position":[1.8,1.25,0.7],"target":[0,0.78,0],"fov":42}}'></canvas>
+			<div class="caption"><span class="local">User A</span> · own view, own quad</div>
+		</div>
+		<div>
+			<canvas id="collabRemote" class="tall" data-three="./scenes/remote-view.js" data-three-dispose
+				data-three-options='{"group":"collab","camera":{"position":[3.3,1.7,0.6],"target":[0,0.1,0],"fov":42}}'></canvas>
+			<div class="caption"><span class="remote">Remote scene</span> · one viewport, both users' quad cameras</div>
+		</div>
+		<div>
+			<canvas id="collabB" class="tall" data-three="./scenes/local-view.js" data-three-dispose
+				data-three-options='{"group":"collab","autoOrbit":-0.08,"frameSize":512,"color":7358696,"camera":{"position":[1.4,1.5,-1.3],"target":[0,0.78,0],"fov":42}}'></canvas>
+			<div class="caption"><span style="color:#7048e8;font-weight:600">User B</span> · same content, other angle</div>
+		</div>
+	</div>
+	<ul style="font-size:0.6em;margin-top:0.5em">
+		<li><b>One frame per user per eye</b>, whatever the angle (HoloCube: up to three)</li>
+		<li>Inside the sphere, everyone sees the same content; <b>each gap is different</b></li>
+		<li class="fragment" data-three-target="collabA" data-three-on-show="annotations" data-three-on-show-data='[[0.364,0.1,0.1],[0.37,-0.3,0],[0.271,0.5,0.15]]' data-three-on-hide="annotations" data-three-on-hide-data='[]'>Annotations are in remote space, so they are <b>shared as they are</b></li>
+	</ul>
+	<aside class="notes">Synchronize the viewport transform and the annotation list; each user keeps their own display placement.</aside>
+</section>
+
+<!-- ============================================================ 12d. Live demo -->
+<section>
+	<div class="kicker">Live demo</div>
+	<h2 style="margin-bottom:0.3em">Live: local scene and remote scene</h2>
+	<div class="cols">
+		<div>
+			<canvas id="demoLocal" data-three="./scenes/local-view.js" data-three-dispose
+				data-three-options='{"group":"demo","interactive":true,"picking":true,"autoOrbit":0,"camera":{"position":[1.75,1.2,0.9],"target":[0,0.78,0],"fov":42}}'></canvas>
+			<div class="caption"><span class="local">Local</span> · drag to look around, walk in with the wheel · <b>Shift+click</b> to annotate</div>
+		</div>
+		<div>
+			<canvas id="demoRemote" data-three="./scenes/remote-view.js" data-three-dispose
+				data-three-options='{"group":"demo","interactive":true,"camera":{"position":[3.2,1.6,1.2],"target":[0,0.1,0],"fov":42}}'></canvas>
+			<div class="caption"><span class="remote">Remote</span> · viewport, the user's quad camera, annotations</div>
+		</div>
+	</div>
+	<div class="controls-row">
+		<label>display radius <input type="range" min="0.2" max="0.8" step="0.01" value="0.5" data-three-target="demoLocal" data-three-input="size" data-three-key="value"></label>
+		<label>zoom <input type="range" min="0.5" max="4" step="0.01" value="1" data-three-target="demoLocal" data-three-input="zoom" data-three-key="value"></label>
+		<label>pan <input type="range" min="-0.6" max="0.6" step="0.01" value="0" data-three-target="demoLocal" data-three-input="pan" data-three-key="value"></label>
+		<label>stage <select data-three-target="demoLocal" data-three-input="stage">
+			<option value="raw">raw frame</option><option value="filtered">filtered</option>
+			<option value="positions">positions</option><option value="gap">gap</option><option value="embedded" selected>depth-embedded</option>
+		</select></label>
+		<button data-three-target="demoLocal" data-three-click="clearAnnotations">clear annotations</button>
+		<button data-three-target="demoLocal" data-three-click="resetView">reset</button>
+	</div>
+	<aside class="notes">Both canvases run in this browser: the remote side is rendered locally here, with the same pipeline as the WebRTC renderer.</aside>
 </section>
 
 <!-- ============================================================ 13. Remote -->

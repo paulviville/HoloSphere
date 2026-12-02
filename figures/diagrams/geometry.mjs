@@ -106,12 +106,13 @@ function eyeSetup(L, yaw = 0) {
 	return { E, d, quad: [add2(c, p, -dist * viewTan), add2(c, p, dist * viewTan)], tan: viewTan, far: L + 1, dist, state: L >= 1 ? "near" : "in" };
 }
 
-function drawFrustum(pn, eye, { color = PURPLE } = {}) {
+function drawFrustum(pn, eye, { color = PURPLE, fill = true, lines = true } = {}) {
 	const { E, d, tan, far } = eye;
 	const p = perp(d);
 	const farC = add2(E, d, far);
 	const f1 = add2(farC, p, -far * tan), f2 = add2(farC, p, far * tan);
-	pn.poly([eye.quad[0], eye.quad[1], f2, f1], { fill: color, opacity: 0.06 });
+	if (fill) pn.poly([eye.quad[0], eye.quad[1], f2, f1], { fill: color, opacity: 0.06 });
+	if (!lines) return { f1, f2 };
 	pn.line(E, f1, { color, width: 1, opacity: 0.45, dash: "4 4" });
 	pn.line(E, f2, { color, width: 1, opacity: 0.45, dash: "4 4" });
 	pn.line(f1, f2, { color, width: 1.2, opacity: 0.7, dash: "6 4" });
@@ -328,7 +329,7 @@ function drawFrustum(pn, eye, { color = PURPLE } = {}) {
 		const ox = x0 + pw / 2 + ((cs.L - 1) / 2) * scale * 0.85;
 		const pn = panel(s, ox, 260, scale);
 		const eye = eyeSetup(cs.L, cs.yaw);
-		drawFrustum(pn, eye, { color: PURPLE });
+		drawFrustum(pn, eye, { color: PURPLE, lines: false });
 		if (cs.L > 1) {
 			// Region in the cone, in front of the tangent plane, beyond the quad (near plane).
 			const { H: Hc, plane } = cone(cs.L);
@@ -343,6 +344,7 @@ function drawFrustum(pn, eye, { color = PURPLE } = {}) {
 		pn.sphere({ fill: BLUE, stroke: BLUE });
 		s.add(`<circle cx="${pn.X(0)}" cy="${pn.Y(0)}" r="${scale}" fill="${SURFACE}" fill-opacity="0.72"/>`); // lighten the fill
 		pn.sphere({ fill: "none", stroke: BLUE });
+		drawFrustum(pn, eye, { color: PURPLE, fill: false });
 		pn.line(eye.quad[0], eye.quad[1], { color: PURPLE, width: 3.5 });
 		pn.dot(eye.E, 6);
 		if (i === 0) {
