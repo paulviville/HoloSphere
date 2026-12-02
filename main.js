@@ -54,7 +54,7 @@ const holoSphere = new HoloSphere();
 const remote = await createRemoteScene("./");
 const frameSources = {
 	local: new LocalFrameSource(renderer, remote.scene, { width: 2048, height: 2048 }),
-	remote: new RemoteFrameSource(),
+	remote: new RemoteFrameSource({ displayType: 1 }), // protocol DISPLAY_TYPES: sphere
 };
 
 const EYES = ["left", "right"];
