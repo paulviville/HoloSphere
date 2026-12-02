@@ -50,7 +50,7 @@ d_min = 1.5 × the eye camera's near plane (in sphere radii): closer, the local 
 ```
 scene
 ├─ GridHelper, HemisphereLight, pedestal (fixed decor)
-├─ displays.left.sphere   (translucent sphere, equator, helpers)
+├─ displays.left.sphere   (translucent sphere, helpers)
 ├─ displays.left.faces    (the quad; layer 0 on desktop, 1 in XR)
 ├─ displays.right.faces   (added on sessionstart; layer 2)
 ├─ pointer, annotations.group

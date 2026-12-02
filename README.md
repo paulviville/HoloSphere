@@ -5,6 +5,6 @@ A sphere embedded in a local (immersive) scene that acts as a head-tracked windo
 - three.js r169 (vendored in `three/`, with the Draco decoder), WebGL2, WebXR, no build step.
 - Run: any static server from this folder, e.g. `node ../tools/serve.mjs . 8100` then http://localhost:8100, or VS Code Live Server.
 - Remote rendering: run `node RemoteRenderer/server.mjs` (signaling), open the renderer page, then `?source=remote` here — steps and troubleshooting in [docs/REMOTE.md](docs/REMOTE.md).
-- Docs: [architecture](docs/ARCHITECTURE.md) · [controls](docs/CONTROLS.md) · [notation](docs/paper/notation.md) · [draft → rework](docs/paper/discrepancies.md) · [remote](docs/REMOTE.md) · [benchmarks](docs/benchmarks/README.md).
+- Docs: [architecture](docs/ARCHITECTURE.md) · [controls](docs/CONTROLS.md) · [article draft](docs/paper/holosphere.md) · [notation](docs/paper/notation.md) · [draft → rework](docs/paper/discrepancies.md) · [remote](docs/REMOTE.md) · [benchmarks](docs/benchmarks/README.md).
 
 Reworked from the `Test-HoloSphere` draft (point-cloud prototypes left out on purpose).
