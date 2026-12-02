@@ -1,0 +1,1947 @@
+{
+ "rows": [
+  {
+   "L": 1.05,
+   "gap": 0.001216257318462954,
+   "closedForm": 0.0012162573184629495,
+   "gapPercentOfSphere": 0.029036004645760904,
+   "thickness": 0.04761904761904767,
+   "monteCarlo": 0.0012332380952380965
+  },
+  {
+   "L": 1.1,
+   "gap": 0.004533322732452806,
+   "closedForm": 0.004533322732452812,
+   "gapPercentOfSphere": 0.10822510822510828,
+   "thickness": 0.09090909090909094,
+   "monteCarlo": 0.004530909090909092
+  },
+  {
+   "L": 1.2,
+   "gap": 0.015866629563584783,
+   "closedForm": 0.015866629563584804,
+   "gapPercentOfSphere": 0.37878787878787806,
+   "thickness": 0.16666666666666663,
+   "monteCarlo": 0.01579733333333333
+  },
+  {
+   "L": 1.3,
+   "gap": 0.031520996524312284,
+   "closedForm": 0.03152099652431231,
+   "gapPercentOfSphere": 0.7525083612040129,
+   "thickness": 0.23076923076923084,
+   "monteCarlo": 0.03147876923076924
+  },
+  {
+   "L": 1.4142,
+   "gap": 0.0526243281315614,
+   "closedForm": 0.05262432813156147,
+   "gapPercentOfSphere": 1.2563132923541824,
+   "thickness": 0.29289321881345254,
+   "monteCarlo": 0.05261006574970997
+  },
+  {
+   "L": 1.5,
+   "gap": 0.06981317007977322,
+   "closedForm": 0.06981317007977318,
+   "gapPercentOfSphere": 1.6666666666666679,
+   "thickness": 0.33333333333333337,
+   "monteCarlo": 0.06973266666666667
+  },
+  {
+   "L": 1.75,
+   "gap": 0.12239971377622566,
+   "closedForm": 0.1223997137762257,
+   "gapPercentOfSphere": 2.9220779220779214,
+   "thickness": 0.4285714285714286,
+   "monteCarlo": 0.12264857142857144
+  },
+  {
+   "L": 2,
+   "gap": 0.17453292519943286,
+   "closedForm": 0.17453292519943295,
+   "gapPercentOfSphere": 4.166666666666665,
+   "thickness": 0.5,
+   "monteCarlo": 0.174622
+  },
+  {
+   "L": 2.5,
+   "gap": 0.26927937030769666,
+   "closedForm": 0.26927937030769655,
+   "gapPercentOfSphere": 6.4285714285714315,
+   "thickness": 0.6,
+   "monteCarlo": 0.269502
+  },
+  {
+   "L": 3,
+   "gap": 0.3490658503988653,
+   "closedForm": 0.3490658503988659,
+   "gapPercentOfSphere": 8.33333333333332,
+   "thickness": 0.6666666666666667,
+   "monteCarlo": 0.34880800000000006
+  },
+  {
+   "L": 4,
+   "gap": 0.47123889803846897,
+   "closedForm": 0.47123889803846897,
+   "gapPercentOfSphere": 11.25,
+   "thickness": 0.75,
+   "monteCarlo": 0.4708755
+  },
+  {
+   "L": 5,
+   "gap": 0.5585053606381842,
+   "closedForm": 0.5585053606381855,
+   "gapPercentOfSphere": 13.333333333333306,
+   "thickness": 0.8,
+   "monteCarlo": 0.5582784000000001
+  },
+  {
+   "L": 6,
+   "gap": 0.6233318757122601,
+   "closedForm": 0.6233318757122606,
+   "gapPercentOfSphere": 14.880952380952372,
+   "thickness": 0.8333333333333334,
+   "monteCarlo": 0.622975
+  },
+  {
+   "L": 8,
+   "gap": 0.712676111231018,
+   "closedForm": 0.7126761112310178,
+   "gapPercentOfSphere": 17.013888888888893,
+   "thickness": 0.875,
+   "monteCarlo": 0.71191925
+  },
+  {
+   "L": 10,
+   "gap": 0.7711181967902228,
+   "closedForm": 0.7711181967902219,
+   "gapPercentOfSphere": 18.40909090909093,
+   "thickness": 0.9,
+   "monteCarlo": 0.7707132000000001
+  },
+  {
+   "L": 20,
+   "gap": 0.9000912285285023,
+   "closedForm": 0.9000912285285041,
+   "gapPercentOfSphere": 21.48809523809519,
+   "thickness": 0.95,
+   "monteCarlo": 0.8994885
+  },
+  {
+   "L": 50,
+   "gap": 0.9860083609502008,
+   "closedForm": 0.9860083609502083,
+   "gapPercentOfSphere": 23.539215686274336,
+   "thickness": 0.98,
+   "monteCarlo": 0.98499212
+  }
+ ],
+ "curve": [
+  {
+   "L": 1,
+   "gapPercentOfSphere": 0
+  },
+  {
+   "L": 1.02,
+   "gapPercentOfSphere": 0.004853426519122541
+  },
+  {
+   "L": 1.04,
+   "gapPercentOfSphere": 0.018853695324283517
+  },
+  {
+   "L": 1.06,
+   "gapPercentOfSphere": 0.04121633998900899
+  },
+  {
+   "L": 1.08,
+   "gapPercentOfSphere": 0.07122507122507146
+  },
+  {
+   "L": 1.1,
+   "gapPercentOfSphere": 0.10822510822510828
+  },
+  {
+   "L": 1.12,
+   "gapPercentOfSphere": 0.15161725067385506
+  },
+  {
+   "L": 1.14,
+   "gapPercentOfSphere": 0.20085259878668632
+  },
+  {
+   "L": 1.16,
+   "gapPercentOfSphere": 0.2554278416347383
+  },
+  {
+   "L": 1.18,
+   "gapPercentOfSphere": 0.31488104493857977
+  },
+  {
+   "L": 1.2,
+   "gapPercentOfSphere": 0.37878787878788006
+  },
+  {
+   "L": 1.22,
+   "gapPercentOfSphere": 0.44675823364348083
+  },
+  {
+   "L": 1.24,
+   "gapPercentOfSphere": 0.5184331797235037
+  },
+  {
+   "L": 1.26,
+   "gapPercentOfSphere": 0.5934822306503734
+  },
+  {
+   "L": 1.28,
+   "gapPercentOfSphere": 0.6716008771929822
+  },
+  {
+   "L": 1.3,
+   "gapPercentOfSphere": 0.7525083612040135
+  },
+  {
+   "L": 1.32,
+   "gapPercentOfSphere": 0.8359456635318715
+  },
+  {
+   "L": 1.34,
+   "gapPercentOfSphere": 0.9216736828677147
+  },
+  {
+   "L": 1.36,
+   "gapPercentOfSphere": 1.0094715852442695
+  },
+  {
+   "L": 1.38,
+   "gapPercentOfSphere": 1.0991353062964329
+  },
+  {
+   "L": 1.4,
+   "gapPercentOfSphere": 1.1904761904761894
+  },
+  {
+   "L": 1.42,
+   "gapPercentOfSphere": 1.2833197532301257
+  },
+  {
+   "L": 1.44,
+   "gapPercentOfSphere": 1.3775045537340622
+  },
+  {
+   "L": 1.46,
+   "gapPercentOfSphere": 1.4728811671678395
+  },
+  {
+   "L": 1.48,
+   "gapPercentOfSphere": 1.5693112467306045
+  },
+  {
+   "L": 1.5,
+   "gapPercentOfSphere": 1.6666666666666705
+  },
+  {
+   "L": 1.52,
+   "gapPercentOfSphere": 1.7648287385129477
+  },
+  {
+   "L": 1.54,
+   "gapPercentOfSphere": 1.8636874936087586
+  },
+  {
+   "L": 1.56,
+   "gapPercentOfSphere": 1.963141025641028
+  },
+  {
+   "L": 1.58,
+   "gapPercentOfSphere": 2.063094887645966
+  },
+  {
+   "L": 1.6,
+   "gapPercentOfSphere": 2.163461538461539
+  },
+  {
+   "L": 1.62,
+   "gapPercentOfSphere": 2.264159834134399
+  },
+  {
+   "L": 1.64,
+   "gapPercentOfSphere": 2.3651145602365204
+  },
+  {
+   "L": 1.66,
+   "gapPercentOfSphere": 2.4662560014493984
+  },
+  {
+   "L": 1.68,
+   "gapPercentOfSphere": 2.5675195451314914
+  },
+  {
+   "L": 1.7,
+   "gapPercentOfSphere": 2.6688453159041505
+  },
+  {
+   "L": 1.72,
+   "gapPercentOfSphere": 2.7701778385773004
+  },
+  {
+   "L": 1.74,
+   "gapPercentOfSphere": 2.871465726990521
+  },
+  {
+   "L": 1.76,
+   "gapPercentOfSphere": 2.9726613965744506
+  },
+  {
+   "L": 1.78,
+   "gapPercentOfSphere": 3.073720798641989
+  },
+  {
+   "L": 1.8,
+   "gapPercentOfSphere": 3.1746031746031793
+  },
+  {
+   "L": 1.82,
+   "gapPercentOfSphere": 3.275270828462328
+  },
+  {
+   "L": 1.84,
+   "gapPercentOfSphere": 3.3756889161053305
+  },
+  {
+   "L": 1.86,
+   "gapPercentOfSphere": 3.4758252500188034
+  },
+  {
+   "L": 1.88,
+   "gapPercentOfSphere": 3.575650118203321
+  },
+  {
+   "L": 1.9,
+   "gapPercentOfSphere": 3.6751361161524496
+  },
+  {
+   "L": 1.92,
+   "gapPercentOfSphere": 3.7742579908675906
+  },
+  {
+   "L": 1.94,
+   "gapPercentOfSphere": 3.872992495967461
+  },
+  {
+   "L": 1.96,
+   "gapPercentOfSphere": 3.971318257032538
+  },
+  {
+   "L": 1.98,
+   "gapPercentOfSphere": 4.069215646396864
+  },
+  {
+   "L": 2,
+   "gapPercentOfSphere": 4.166666666666672
+  },
+  {
+   "L": 2.02,
+   "gapPercentOfSphere": 4.263654842305432
+  },
+  {
+   "L": 2.04,
+   "gapPercentOfSphere": 4.360165118679062
+  },
+  {
+   "L": 2.06,
+   "gapPercentOfSphere": 4.456183768005588
+  },
+  {
+   "L": 2.08,
+   "gapPercentOfSphere": 4.551698301698307
+  },
+  {
+   "L": 2.1,
+   "gapPercentOfSphere": 4.646697388632889
+  },
+  {
+   "L": 2.12,
+   "gapPercentOfSphere": 4.741170778906643
+  },
+  {
+   "L": 2.14,
+   "gapPercentOfSphere": 4.835109232692421
+  },
+  {
+   "L": 2.16,
+   "gapPercentOfSphere": 4.928504453820916
+  },
+  {
+   "L": 2.18,
+   "gapPercentOfSphere": 5.021349027753739
+  },
+  {
+   "L": 2.2,
+   "gapPercentOfSphere": 5.113636363636371
+  },
+  {
+   "L": 2.22,
+   "gapPercentOfSphere": 5.205360640143252
+  },
+  {
+   "L": 2.24,
+   "gapPercentOfSphere": 5.296516754850093
+  },
+  {
+   "L": 2.26,
+   "gapPercentOfSphere": 5.387100276888007
+  },
+  {
+   "L": 2.28,
+   "gapPercentOfSphere": 5.477107402652977
+  },
+  {
+   "L": 2.3,
+   "gapPercentOfSphere": 5.566534914361007
+  },
+  {
+   "L": 2.32,
+   "gapPercentOfSphere": 5.6553801412546765
+  },
+  {
+   "L": 2.34,
+   "gapPercentOfSphere": 5.743640923281645
+  },
+  {
+   "L": 2.36,
+   "gapPercentOfSphere": 5.8313155770783
+  },
+  {
+   "L": 2.38,
+   "gapPercentOfSphere": 5.918402864104228
+  },
+  {
+   "L": 2.4,
+   "gapPercentOfSphere": 6.004901960784317
+  },
+  {
+   "L": 2.42,
+   "gapPercentOfSphere": 6.090812430525334
+  },
+  {
+   "L": 2.44,
+   "gapPercentOfSphere": 6.176134197483814
+  },
+  {
+   "L": 2.46,
+   "gapPercentOfSphere": 6.260867521970023
+  },
+  {
+   "L": 2.48,
+   "gapPercentOfSphere": 6.345012977382293
+  },
+  {
+   "L": 2.5,
+   "gapPercentOfSphere": 6.4285714285714235
+  },
+  {
+   "L": 2.52,
+   "gapPercentOfSphere": 6.5115440115440135
+  },
+  {
+   "L": 2.54,
+   "gapPercentOfSphere": 6.593932114417899
+  },
+  {
+   "L": 2.56,
+   "gapPercentOfSphere": 6.675737359550556
+  },
+  {
+   "L": 2.58,
+   "gapPercentOfSphere": 6.756961586765409
+  },
+  {
+   "L": 2.6,
+   "gapPercentOfSphere": 6.837606837606834
+  },
+  {
+   "L": 2.62,
+   "gapPercentOfSphere": 6.917675340559229
+  },
+  {
+   "L": 2.64,
+   "gapPercentOfSphere": 6.997169497169508
+  },
+  {
+   "L": 2.66,
+   "gapPercentOfSphere": 7.0760918690168255
+  },
+  {
+   "L": 2.68,
+   "gapPercentOfSphere": 7.154445165476957
+  },
+  {
+   "L": 2.7,
+   "gapPercentOfSphere": 7.232232232232235
+  },
+  {
+   "L": 2.72,
+   "gapPercentOfSphere": 7.30945604048073
+  },
+  {
+   "L": 2.74,
+   "gapPercentOfSphere": 7.386119676802384
+  },
+  {
+   "L": 2.76,
+   "gapPercentOfSphere": 7.462226333641688
+  },
+  {
+   "L": 2.78,
+   "gapPercentOfSphere": 7.537779300369222
+  },
+  {
+   "L": 2.8,
+   "gapPercentOfSphere": 7.612781954887248
+  },
+  {
+   "L": 2.82,
+   "gapPercentOfSphere": 7.687237755746181
+  },
+  {
+   "L": 2.84,
+   "gapPercentOfSphere": 7.761150234741782
+  },
+  {
+   "L": 2.86,
+   "gapPercentOfSphere": 7.834522989963406
+  },
+  {
+   "L": 2.88,
+   "gapPercentOfSphere": 7.907359679266914
+  },
+  {
+   "L": 2.9,
+   "gapPercentOfSphere": 7.979664014146786
+  },
+  {
+   "L": 2.92,
+   "gapPercentOfSphere": 8.051439753983775
+  },
+  {
+   "L": 2.94,
+   "gapPercentOfSphere": 8.122690700645741
+  },
+  {
+   "L": 2.96,
+   "gapPercentOfSphere": 8.193420693420698
+  },
+  {
+   "L": 2.98,
+   "gapPercentOfSphere": 8.263633604262933
+  },
+  {
+   "L": 3,
+   "gapPercentOfSphere": 8.333333333333352
+  },
+  {
+   "L": 3.02,
+   "gapPercentOfSphere": 8.40252380481697
+  },
+  {
+   "L": 3.04,
+   "gapPercentOfSphere": 8.471208963001597
+  },
+  {
+   "L": 3.06,
+   "gapPercentOfSphere": 8.539392768601699
+  },
+  {
+   "L": 3.08,
+   "gapPercentOfSphere": 8.607079195314492
+  },
+  {
+   "L": 3.1,
+   "gapPercentOfSphere": 8.674272226593242
+  },
+  {
+   "L": 3.12,
+   "gapPercentOfSphere": 8.74097585262634
+  },
+  {
+   "L": 3.14,
+   "gapPercentOfSphere": 8.807194067509768
+  },
+  {
+   "L": 3.16,
+   "gapPercentOfSphere": 8.872930866601752
+  },
+  {
+   "L": 3.18,
+   "gapPercentOfSphere": 8.93819024404923
+  },
+  {
+   "L": 3.2,
+   "gapPercentOfSphere": 9.00297619047617
+  },
+  {
+   "L": 3.22,
+   "gapPercentOfSphere": 9.067292690824527
+  },
+  {
+   "L": 3.24,
+   "gapPercentOfSphere": 9.13114372233872
+  },
+  {
+   "L": 3.26,
+   "gapPercentOfSphere": 9.194533252685867
+  },
+  {
+   "L": 3.28,
+   "gapPercentOfSphere": 9.257465238203803
+  },
+  {
+   "L": 3.3,
+   "gapPercentOfSphere": 9.319943622269216
+  },
+  {
+   "L": 3.32,
+   "gapPercentOfSphere": 9.381972333779569
+  },
+  {
+   "L": 3.34,
+   "gapPercentOfSphere": 9.443555285741885
+  },
+  {
+   "L": 3.36,
+   "gapPercentOfSphere": 9.504696373962435
+  },
+  {
+   "L": 3.38,
+   "gapPercentOfSphere": 9.565399475831512
+  },
+  {
+   "L": 3.4,
+   "gapPercentOfSphere": 9.625668449197876
+  },
+  {
+   "L": 3.42,
+   "gapPercentOfSphere": 9.68550713132758
+  },
+  {
+   "L": 3.44,
+   "gapPercentOfSphere": 9.744919337942626
+  },
+  {
+   "L": 3.46,
+   "gapPercentOfSphere": 9.803908862334428
+  },
+  {
+   "L": 3.48,
+   "gapPercentOfSphere": 9.862479474548447
+  },
+  {
+   "L": 3.5,
+   "gapPercentOfSphere": 9.920634920634933
+  },
+  {
+   "L": 3.52,
+   "gapPercentOfSphere": 9.978378921963015
+  },
+  {
+   "L": 3.54,
+   "gapPercentOfSphere": 10.035715174593703
+  },
+  {
+   "L": 3.56,
+   "gapPercentOfSphere": 10.092647348708846
+  },
+  {
+   "L": 3.58,
+   "gapPercentOfSphere": 10.14917908809251
+  },
+  {
+   "L": 3.6,
+   "gapPercentOfSphere": 10.205314009661851
+  },
+  {
+   "L": 3.62,
+   "gapPercentOfSphere": 10.261055703044649
+  },
+  {
+   "L": 3.64,
+   "gapPercentOfSphere": 10.316407730200838
+  },
+  {
+   "L": 3.66,
+   "gapPercentOfSphere": 10.371373625085026
+  },
+  {
+   "L": 3.68,
+   "gapPercentOfSphere": 10.42595689334823
+  },
+  {
+   "L": 3.7,
+   "gapPercentOfSphere": 10.480161012075921
+  },
+  {
+   "L": 3.72,
+   "gapPercentOfSphere": 10.533989429560794
+  },
+  {
+   "L": 3.74,
+   "gapPercentOfSphere": 10.587445565107535
+  },
+  {
+   "L": 3.76,
+   "gapPercentOfSphere": 10.640532808868237
+  },
+  {
+   "L": 3.78,
+   "gapPercentOfSphere": 10.693254521706429
+  },
+  {
+   "L": 3.8,
+   "gapPercentOfSphere": 10.74561403508771
+  },
+  {
+   "L": 3.82,
+   "gapPercentOfSphere": 10.797614650996083
+  },
+  {
+   "L": 3.84,
+   "gapPercentOfSphere": 10.849259641873289
+  },
+  {
+   "L": 3.86,
+   "gapPercentOfSphere": 10.900552250581057
+  },
+  {
+   "L": 3.88,
+   "gapPercentOfSphere": 10.951495690383629
+  },
+  {
+   "L": 3.9,
+   "gapPercentOfSphere": 11.002093144950269
+  },
+  {
+   "L": 3.92,
+   "gapPercentOfSphere": 11.052347768375668
+  },
+  {
+   "L": 3.94,
+   "gapPercentOfSphere": 11.102262685217553
+  },
+  {
+   "L": 3.96,
+   "gapPercentOfSphere": 11.15184099055066
+  },
+  {
+   "L": 3.98,
+   "gapPercentOfSphere": 11.201085750035315
+  },
+  {
+   "L": 4,
+   "gapPercentOfSphere": 11.249999999999984
+  },
+  {
+   "L": 4.02,
+   "gapPercentOfSphere": 11.298586747537207
+  },
+  {
+   "L": 4.04,
+   "gapPercentOfSphere": 11.346848970611347
+  },
+  {
+   "L": 4.06,
+   "gapPercentOfSphere": 11.394789618177933
+  },
+  {
+   "L": 4.08,
+   "gapPercentOfSphere": 11.442411610313416
+  },
+  {
+   "L": 4.1,
+   "gapPercentOfSphere": 11.489717838354867
+  },
+  {
+   "L": 4.12,
+   "gapPercentOfSphere": 11.536711165048548
+  },
+  {
+   "L": 4.14,
+   "gapPercentOfSphere": 11.583394424707217
+  },
+  {
+   "L": 4.16,
+   "gapPercentOfSphere": 11.629770423375062
+  },
+  {
+   "L": 4.18,
+   "gapPercentOfSphere": 11.675841938999826
+  },
+  {
+   "L": 4.2,
+   "gapPercentOfSphere": 11.72161172161171
+  },
+  {
+   "L": 4.22,
+   "gapPercentOfSphere": 11.767082493508394
+  },
+  {
+   "L": 4.24,
+   "gapPercentOfSphere": 11.812256949445464
+  },
+  {
+   "L": 4.26,
+   "gapPercentOfSphere": 11.857137756832504
+  },
+  {
+   "L": 4.28,
+   "gapPercentOfSphere": 11.901727555933117
+  },
+  {
+   "L": 4.3,
+   "gapPercentOfSphere": 11.946028960070192
+  },
+  {
+   "L": 4.32,
+   "gapPercentOfSphere": 11.990044555834022
+  },
+  {
+   "L": 4.34,
+   "gapPercentOfSphere": 12.033776903294806
+  },
+  {
+   "L": 4.36,
+   "gapPercentOfSphere": 12.077228536217994
+  },
+  {
+   "L": 4.38,
+   "gapPercentOfSphere": 12.120401962282065
+  },
+  {
+   "L": 4.4,
+   "gapPercentOfSphere": 12.16329966329965
+  },
+  {
+   "L": 4.42,
+   "gapPercentOfSphere": 12.205924095440052
+  },
+  {
+   "L": 4.44,
+   "gapPercentOfSphere": 12.248277689454168
+  },
+  {
+   "L": 4.46,
+   "gapPercentOfSphere": 12.290362850900962
+  },
+  {
+   "L": 4.48,
+   "gapPercentOfSphere": 12.332181960375351
+  },
+  {
+   "L": 4.5,
+   "gapPercentOfSphere": 12.37373737373737
+  },
+  {
+   "L": 4.52,
+   "gapPercentOfSphere": 12.4150314223419
+  },
+  {
+   "L": 4.54,
+   "gapPercentOfSphere": 12.4560664132699
+  },
+  {
+   "L": 4.56,
+   "gapPercentOfSphere": 12.496844629559531
+  },
+  {
+   "L": 4.58,
+   "gapPercentOfSphere": 12.537368330437772
+  },
+  {
+   "L": 4.6,
+   "gapPercentOfSphere": 12.577639751552793
+  },
+  {
+   "L": 4.62,
+   "gapPercentOfSphere": 12.617661105205576
+  },
+  {
+   "L": 4.64,
+   "gapPercentOfSphere": 12.657434580582043
+  },
+  {
+   "L": 4.66,
+   "gapPercentOfSphere": 12.696962343984582
+  },
+  {
+   "L": 4.68,
+   "gapPercentOfSphere": 12.736246539063448
+  },
+  {
+   "L": 4.7,
+   "gapPercentOfSphere": 12.775289287047386
+  },
+  {
+   "L": 4.72,
+   "gapPercentOfSphere": 12.814092686974005
+  },
+  {
+   "L": 4.74,
+   "gapPercentOfSphere": 12.852658815919046
+  },
+  {
+   "L": 4.76,
+   "gapPercentOfSphere": 12.890989729225042
+  },
+  {
+   "L": 4.78,
+   "gapPercentOfSphere": 12.929087460728814
+  },
+  {
+   "L": 4.8,
+   "gapPercentOfSphere": 12.966954022988487
+  },
+  {
+   "L": 4.82,
+   "gapPercentOfSphere": 13.004591407508746
+  },
+  {
+   "L": 4.84,
+   "gapPercentOfSphere": 13.042001584965416
+  },
+  {
+   "L": 4.86,
+   "gapPercentOfSphere": 13.079186505428408
+  },
+  {
+   "L": 4.88,
+   "gapPercentOfSphere": 13.116148098583647
+  },
+  {
+   "L": 4.9,
+   "gapPercentOfSphere": 13.152888273953609
+  },
+  {
+   "L": 4.92,
+   "gapPercentOfSphere": 13.189408921116184
+  },
+  {
+   "L": 4.94,
+   "gapPercentOfSphere": 13.225711909922438
+  },
+  {
+   "L": 4.96,
+   "gapPercentOfSphere": 13.261799090712259
+  },
+  {
+   "L": 4.98,
+   "gapPercentOfSphere": 13.29767229452925
+  },
+  {
+   "L": 5,
+   "gapPercentOfSphere": 13.333333333333274
+  },
+  {
+   "L": 5.02,
+   "gapPercentOfSphere": 13.368784000211726
+  },
+  {
+   "L": 5.04,
+   "gapPercentOfSphere": 13.404026069588932
+  },
+  {
+   "L": 5.06,
+   "gapPercentOfSphere": 13.439061297434083
+  },
+  {
+   "L": 5.08,
+   "gapPercentOfSphere": 13.473891421467043
+  },
+  {
+   "L": 5.1,
+   "gapPercentOfSphere": 13.508518161362844
+  },
+  {
+   "L": 5.12,
+   "gapPercentOfSphere": 13.542943218954202
+  },
+  {
+   "L": 5.14,
+   "gapPercentOfSphere": 13.577168278431868
+  },
+  {
+   "L": 5.16,
+   "gapPercentOfSphere": 13.611195006543781
+  },
+  {
+   "L": 5.18,
+   "gapPercentOfSphere": 13.645025052792008
+  },
+  {
+   "L": 5.2,
+   "gapPercentOfSphere": 13.678660049627721
+  },
+  {
+   "L": 5.22,
+   "gapPercentOfSphere": 13.712101612644886
+  },
+  {
+   "L": 5.24,
+   "gapPercentOfSphere": 13.745351340771165
+  },
+  {
+   "L": 5.26,
+   "gapPercentOfSphere": 13.77841081645786
+  },
+  {
+   "L": 5.28,
+   "gapPercentOfSphere": 13.811281605867562
+  },
+  {
+   "L": 5.3,
+   "gapPercentOfSphere": 13.84396525905952
+  },
+  {
+   "L": 5.32,
+   "gapPercentOfSphere": 13.876463310174113
+  },
+  {
+   "L": 5.34,
+   "gapPercentOfSphere": 13.908777277614293
+  },
+  {
+   "L": 5.36,
+   "gapPercentOfSphere": 13.940908664226013
+  },
+  {
+   "L": 5.38,
+   "gapPercentOfSphere": 13.97285895747625
+  },
+  {
+   "L": 5.4,
+   "gapPercentOfSphere": 14.004629629629584
+  },
+  {
+   "L": 5.42,
+   "gapPercentOfSphere": 14.036222137922298
+  },
+  {
+   "L": 5.44,
+   "gapPercentOfSphere": 14.0676379247351
+  },
+  {
+   "L": 5.46,
+   "gapPercentOfSphere": 14.098878417763803
+  },
+  {
+   "L": 5.48,
+   "gapPercentOfSphere": 14.129945030188294
+  },
+  {
+   "L": 5.5,
+   "gapPercentOfSphere": 14.160839160839139
+  },
+  {
+   "L": 5.52,
+   "gapPercentOfSphere": 14.191562194362897
+  },
+  {
+   "L": 5.54,
+   "gapPercentOfSphere": 14.222115501385494
+  },
+  {
+   "L": 5.56,
+   "gapPercentOfSphere": 14.252500438673419
+  },
+  {
+   "L": 5.58,
+   "gapPercentOfSphere": 14.282718349293463
+  },
+  {
+   "L": 5.6,
+   "gapPercentOfSphere": 14.312770562770503
+  },
+  {
+   "L": 5.62,
+   "gapPercentOfSphere": 14.34265839524347
+  },
+  {
+   "L": 5.64,
+   "gapPercentOfSphere": 14.372383149619697
+  },
+  {
+   "L": 5.66,
+   "gapPercentOfSphere": 14.401946115726957
+  },
+  {
+   "L": 5.68,
+   "gapPercentOfSphere": 14.431348570464667
+  },
+  {
+   "L": 5.7,
+   "gapPercentOfSphere": 14.460591777952265
+  },
+  {
+   "L": 5.72,
+   "gapPercentOfSphere": 14.48967698967692
+  },
+  {
+   "L": 5.74,
+   "gapPercentOfSphere": 14.518605444638569
+  },
+  {
+   "L": 5.76,
+   "gapPercentOfSphere": 14.547378369493691
+  },
+  {
+   "L": 5.78,
+   "gapPercentOfSphere": 14.575996978697711
+  },
+  {
+   "L": 5.8,
+   "gapPercentOfSphere": 14.604462474644988
+  },
+  {
+   "L": 5.82,
+   "gapPercentOfSphere": 14.63277604780758
+  },
+  {
+   "L": 5.84,
+   "gapPercentOfSphere": 14.660938876872489
+  },
+  {
+   "L": 5.86,
+   "gapPercentOfSphere": 14.688952128876851
+  },
+  {
+   "L": 5.88,
+   "gapPercentOfSphere": 14.71681695934182
+  },
+  {
+   "L": 5.9,
+   "gapPercentOfSphere": 14.744534512404734
+  },
+  {
+   "L": 5.92,
+   "gapPercentOfSphere": 14.77210592094978
+  },
+  {
+   "L": 5.94,
+   "gapPercentOfSphere": 14.79953230673686
+  },
+  {
+   "L": 5.96,
+   "gapPercentOfSphere": 14.826814780529181
+  },
+  {
+   "L": 5.98,
+   "gapPercentOfSphere": 14.853954442218987
+  },
+  {
+   "L": 6,
+   "gapPercentOfSphere": 14.880952380952312
+  },
+  {
+   "L": 6.02,
+   "gapPercentOfSphere": 14.907809675251462
+  },
+  {
+   "L": 6.04,
+   "gapPercentOfSphere": 14.934527393136594
+  },
+  {
+   "L": 6.06,
+   "gapPercentOfSphere": 14.961106592245564
+  },
+  {
+   "L": 6.08,
+   "gapPercentOfSphere": 14.987548319952355
+  },
+  {
+   "L": 6.1,
+   "gapPercentOfSphere": 15.013853613484093
+  },
+  {
+   "L": 6.12,
+   "gapPercentOfSphere": 15.040023500036641
+  },
+  {
+   "L": 6.14,
+   "gapPercentOfSphere": 15.066058996888616
+  },
+  {
+   "L": 6.16,
+   "gapPercentOfSphere": 15.09196111151411
+  },
+  {
+   "L": 6.18,
+   "gapPercentOfSphere": 15.11773084169431
+  },
+  {
+   "L": 6.2,
+   "gapPercentOfSphere": 15.143369175627214
+  },
+  {
+   "L": 6.22,
+   "gapPercentOfSphere": 15.168877092036169
+  },
+  {
+   "L": 6.24,
+   "gapPercentOfSphere": 15.194255560277625
+  },
+  {
+   "L": 6.26,
+   "gapPercentOfSphere": 15.219505540446539
+  },
+  {
+   "L": 6.28,
+   "gapPercentOfSphere": 15.244627983481433
+  },
+  {
+   "L": 6.3,
+   "gapPercentOfSphere": 15.269623831267614
+  },
+  {
+   "L": 6.32,
+   "gapPercentOfSphere": 15.294494016739266
+  },
+  {
+   "L": 6.34,
+   "gapPercentOfSphere": 15.31923946398024
+  },
+  {
+   "L": 6.36,
+   "gapPercentOfSphere": 15.343861088323687
+  },
+  {
+   "L": 6.38,
+   "gapPercentOfSphere": 15.368359796450543
+  },
+  {
+   "L": 6.4,
+   "gapPercentOfSphere": 15.392736486486434
+  },
+  {
+   "L": 6.42,
+   "gapPercentOfSphere": 15.41699204809758
+  },
+  {
+   "L": 6.44,
+   "gapPercentOfSphere": 15.441127362585934
+  },
+  {
+   "L": 6.46,
+   "gapPercentOfSphere": 15.465143302982229
+  },
+  {
+   "L": 6.48,
+   "gapPercentOfSphere": 15.489040734138714
+  },
+  {
+   "L": 6.5,
+   "gapPercentOfSphere": 15.512820512820467
+  },
+  {
+   "L": 6.52,
+   "gapPercentOfSphere": 15.536483487795262
+  },
+  {
+   "L": 6.54,
+   "gapPercentOfSphere": 15.560030499922856
+  },
+  {
+   "L": 6.56,
+   "gapPercentOfSphere": 15.58346238224285
+  },
+  {
+   "L": 6.58,
+   "gapPercentOfSphere": 15.606779960061203
+  },
+  {
+   "L": 6.6,
+   "gapPercentOfSphere": 15.629984051036592
+  },
+  {
+   "L": 6.62,
+   "gapPercentOfSphere": 15.653075465264651
+  },
+  {
+   "L": 6.64,
+   "gapPercentOfSphere": 15.67605500536174
+  },
+  {
+   "L": 6.66,
+   "gapPercentOfSphere": 15.698923466547487
+  },
+  {
+   "L": 6.68,
+   "gapPercentOfSphere": 15.721681636726487
+  },
+  {
+   "L": 6.7,
+   "gapPercentOfSphere": 15.744330296569062
+  },
+  {
+   "L": 6.72,
+   "gapPercentOfSphere": 15.766870219590416
+  },
+  {
+   "L": 6.74,
+   "gapPercentOfSphere": 15.789302172229476
+  },
+  {
+   "L": 6.76,
+   "gapPercentOfSphere": 15.811626913926618
+  },
+  {
+   "L": 6.78,
+   "gapPercentOfSphere": 15.833845197200253
+  },
+  {
+   "L": 6.8,
+   "gapPercentOfSphere": 15.855957767722394
+  },
+  {
+   "L": 6.82,
+   "gapPercentOfSphere": 15.877965364393798
+  },
+  {
+   "L": 6.84,
+   "gapPercentOfSphere": 15.899868719417503
+  },
+  {
+   "L": 6.86,
+   "gapPercentOfSphere": 15.921668558372025
+  },
+  {
+   "L": 6.88,
+   "gapPercentOfSphere": 15.94336560028323
+  },
+  {
+   "L": 6.9,
+   "gapPercentOfSphere": 15.964960557695745
+  },
+  {
+   "L": 6.92,
+   "gapPercentOfSphere": 15.98645413674309
+  },
+  {
+   "L": 6.94,
+   "gapPercentOfSphere": 16.007847037217108
+  },
+  {
+   "L": 6.96,
+   "gapPercentOfSphere": 16.029139952636704
+  },
+  {
+   "L": 6.98,
+   "gapPercentOfSphere": 16.050333570315445
+  },
+  {
+   "L": 7,
+   "gapPercentOfSphere": 16.071428571428502
+  },
+  {
+   "L": 7.02,
+   "gapPercentOfSphere": 16.09242563107893
+  },
+  {
+   "L": 7.04,
+   "gapPercentOfSphere": 16.113325418362663
+  },
+  {
+   "L": 7.06,
+   "gapPercentOfSphere": 16.13412859643321
+  },
+  {
+   "L": 7.08,
+   "gapPercentOfSphere": 16.154835822565293
+  },
+  {
+   "L": 7.1,
+   "gapPercentOfSphere": 16.175447748217607
+  },
+  {
+   "L": 7.12,
+   "gapPercentOfSphere": 16.195965019095556
+  },
+  {
+   "L": 7.14,
+   "gapPercentOfSphere": 16.21638827521174
+  },
+  {
+   "L": 7.16,
+   "gapPercentOfSphere": 16.236718150947482
+  },
+  {
+   "L": 7.18,
+   "gapPercentOfSphere": 16.25695527511212
+  },
+  {
+   "L": 7.2,
+   "gapPercentOfSphere": 16.277100271002645
+  },
+  {
+   "L": 7.22,
+   "gapPercentOfSphere": 16.2971537564618
+  },
+  {
+   "L": 7.24,
+   "gapPercentOfSphere": 16.31711634393603
+  },
+  {
+   "L": 7.26,
+   "gapPercentOfSphere": 16.336988640532496
+  },
+  {
+   "L": 7.28,
+   "gapPercentOfSphere": 16.356771248075553
+  },
+  {
+   "L": 7.3,
+   "gapPercentOfSphere": 16.376464763162137
+  },
+  {
+   "L": 7.32,
+   "gapPercentOfSphere": 16.396069777217242
+  },
+  {
+   "L": 7.34,
+   "gapPercentOfSphere": 16.415586876547724
+  },
+  {
+   "L": 7.36,
+   "gapPercentOfSphere": 16.435016642396448
+  },
+  {
+   "L": 7.38,
+   "gapPercentOfSphere": 16.45435965099502
+  },
+  {
+   "L": 7.4,
+   "gapPercentOfSphere": 16.473616473616435
+  },
+  {
+   "L": 7.42,
+   "gapPercentOfSphere": 16.49278767662659
+  },
+  {
+   "L": 7.44,
+   "gapPercentOfSphere": 16.511873821535875
+  },
+  {
+   "L": 7.46,
+   "gapPercentOfSphere": 16.530875465049164
+  },
+  {
+   "L": 7.48,
+   "gapPercentOfSphere": 16.549793159116092
+  },
+  {
+   "L": 7.5,
+   "gapPercentOfSphere": 16.568627450980323
+  },
+  {
+   "L": 7.52,
+   "gapPercentOfSphere": 16.587378883228357
+  },
+  {
+   "L": 7.54,
+   "gapPercentOfSphere": 16.606047993837684
+  },
+  {
+   "L": 7.56,
+   "gapPercentOfSphere": 16.624635316223998
+  },
+  {
+   "L": 7.58,
+   "gapPercentOfSphere": 16.643141379289037
+  },
+  {
+   "L": 7.6,
+   "gapPercentOfSphere": 16.66156670746629
+  },
+  {
+   "L": 7.62,
+   "gapPercentOfSphere": 16.679911820767103
+  },
+  {
+   "L": 7.64,
+   "gapPercentOfSphere": 16.698177234826378
+  },
+  {
+   "L": 7.66,
+   "gapPercentOfSphere": 16.71636346094704
+  },
+  {
+   "L": 7.68,
+   "gapPercentOfSphere": 16.7344710061443
+  },
+  {
+   "L": 7.7,
+   "gapPercentOfSphere": 16.752500373189967
+  },
+  {
+   "L": 7.72,
+   "gapPercentOfSphere": 16.770452060654968
+  },
+  {
+   "L": 7.74,
+   "gapPercentOfSphere": 16.788326562952626
+  },
+  {
+   "L": 7.76,
+   "gapPercentOfSphere": 16.806124370380775
+  },
+  {
+   "L": 7.78,
+   "gapPercentOfSphere": 16.823845969163326
+  },
+  {
+   "L": 7.8,
+   "gapPercentOfSphere": 16.841491841491766
+  },
+  {
+   "L": 7.82,
+   "gapPercentOfSphere": 16.85906246556588
+  },
+  {
+   "L": 7.84,
+   "gapPercentOfSphere": 16.876558315633893
+  },
+  {
+   "L": 7.86,
+   "gapPercentOfSphere": 16.89397986203247
+  },
+  {
+   "L": 7.88,
+   "gapPercentOfSphere": 16.91132757122599
+  },
+  {
+   "L": 7.9,
+   "gapPercentOfSphere": 16.92860190584545
+  },
+  {
+   "L": 7.92,
+   "gapPercentOfSphere": 16.94580332472706
+  },
+  {
+   "L": 7.94,
+   "gapPercentOfSphere": 16.962932282949833
+  },
+  {
+   "L": 7.96,
+   "gapPercentOfSphere": 16.97998923187359
+  },
+  {
+   "L": 7.98,
+   "gapPercentOfSphere": 16.996974619175912
+  },
+  {
+   "L": 8,
+   "gapPercentOfSphere": 17.013888888888864
+  },
+  {
+   "L": 8.02,
+   "gapPercentOfSphere": 17.030732481434928
+  },
+  {
+   "L": 8.04,
+   "gapPercentOfSphere": 17.047505833663465
+  },
+  {
+   "L": 8.06,
+   "gapPercentOfSphere": 17.064209378885657
+  },
+  {
+   "L": 8.08,
+   "gapPercentOfSphere": 17.08084354690966
+  },
+  {
+   "L": 8.1,
+   "gapPercentOfSphere": 17.097408764075368
+  },
+  {
+   "L": 8.12,
+   "gapPercentOfSphere": 17.113905453288353
+  },
+  {
+   "L": 8.14,
+   "gapPercentOfSphere": 17.130334034053874
+  },
+  {
+   "L": 8.16,
+   "gapPercentOfSphere": 17.146694922510473
+  },
+  {
+   "L": 8.18,
+   "gapPercentOfSphere": 17.162988531462467
+  },
+  {
+   "L": 8.2,
+   "gapPercentOfSphere": 17.179215270413525
+  },
+  {
+   "L": 8.22,
+   "gapPercentOfSphere": 17.195375545597916
+  },
+  {
+   "L": 8.24,
+   "gapPercentOfSphere": 17.21146976001336
+  },
+  {
+   "L": 8.26,
+   "gapPercentOfSphere": 17.227498313452028
+  },
+  {
+   "L": 8.28,
+   "gapPercentOfSphere": 17.243461602531994
+  },
+  {
+   "L": 8.3,
+   "gapPercentOfSphere": 17.259360020728003
+  },
+  {
+   "L": 8.32,
+   "gapPercentOfSphere": 17.275193958402095
+  },
+  {
+   "L": 8.34,
+   "gapPercentOfSphere": 17.290963802833474
+  },
+  {
+   "L": 8.36,
+   "gapPercentOfSphere": 17.306669938248806
+  },
+  {
+   "L": 8.38,
+   "gapPercentOfSphere": 17.322312745851363
+  },
+  {
+   "L": 8.4,
+   "gapPercentOfSphere": 17.33789260384999
+  },
+  {
+   "L": 8.42,
+   "gapPercentOfSphere": 17.353409887488535
+  },
+  {
+   "L": 8.44,
+   "gapPercentOfSphere": 17.368864969073815
+  },
+  {
+   "L": 8.46,
+   "gapPercentOfSphere": 17.38425821800383
+  },
+  {
+   "L": 8.48,
+   "gapPercentOfSphere": 17.399590000796064
+  },
+  {
+   "L": 8.5,
+   "gapPercentOfSphere": 17.414860681114465
+  },
+  {
+   "L": 8.52,
+   "gapPercentOfSphere": 17.430070619797196
+  },
+  {
+   "L": 8.54,
+   "gapPercentOfSphere": 17.445220174882998
+  },
+  {
+   "L": 8.56,
+   "gapPercentOfSphere": 17.460309701638373
+  },
+  {
+   "L": 8.58,
+   "gapPercentOfSphere": 17.475339552583794
+  },
+  {
+   "L": 8.6,
+   "gapPercentOfSphere": 17.490310077519258
+  },
+  {
+   "L": 8.62,
+   "gapPercentOfSphere": 17.505221623551048
+  },
+  {
+   "L": 8.64,
+   "gapPercentOfSphere": 17.52007453511592
+  },
+  {
+   "L": 8.66,
+   "gapPercentOfSphere": 17.534869154007524
+  },
+  {
+   "L": 8.68,
+   "gapPercentOfSphere": 17.549605819400433
+  },
+  {
+   "L": 8.7,
+   "gapPercentOfSphere": 17.5642848678752
+  },
+  {
+   "L": 8.72,
+   "gapPercentOfSphere": 17.578906633442784
+  },
+  {
+   "L": 8.74,
+   "gapPercentOfSphere": 17.593471447568025
+  },
+  {
+   "L": 8.76,
+   "gapPercentOfSphere": 17.607979639194465
+  },
+  {
+   "L": 8.78,
+   "gapPercentOfSphere": 17.62243153476707
+  },
+  {
+   "L": 8.8,
+   "gapPercentOfSphere": 17.636827458255933
+  },
+  {
+   "L": 8.82,
+   "gapPercentOfSphere": 17.651167731179342
+  },
+  {
+   "L": 8.84,
+   "gapPercentOfSphere": 17.665452672626177
+  },
+  {
+   "L": 8.86,
+   "gapPercentOfSphere": 17.67968259927928
+  },
+  {
+   "L": 8.88,
+   "gapPercentOfSphere": 17.69385782543671
+  },
+  {
+   "L": 8.9,
+   "gapPercentOfSphere": 17.707978663034815
+  },
+  {
+   "L": 8.92,
+   "gapPercentOfSphere": 17.722045421669243
+  },
+  {
+   "L": 8.94,
+   "gapPercentOfSphere": 17.73605840861714
+  },
+  {
+   "L": 8.96,
+   "gapPercentOfSphere": 17.750017928858217
+  },
+  {
+   "L": 8.98,
+   "gapPercentOfSphere": 17.763924285095715
+  },
+  {
+   "L": 9,
+   "gapPercentOfSphere": 17.777777777777693
+  },
+  {
+   "L": 9.02,
+   "gapPercentOfSphere": 17.79157870511748
+  },
+  {
+   "L": 9.04,
+   "gapPercentOfSphere": 17.805327363113793
+  },
+  {
+   "L": 9.06,
+   "gapPercentOfSphere": 17.819024045572007
+  },
+  {
+   "L": 9.08,
+   "gapPercentOfSphere": 17.83266904412275
+  },
+  {
+   "L": 9.1,
+   "gapPercentOfSphere": 17.846262648242753
+  },
+  {
+   "L": 9.12,
+   "gapPercentOfSphere": 17.859805145274176
+  },
+  {
+   "L": 9.14,
+   "gapPercentOfSphere": 17.87329682044365
+  },
+  {
+   "L": 9.16,
+   "gapPercentOfSphere": 17.88673795688201
+  },
+  {
+   "L": 9.18,
+   "gapPercentOfSphere": 17.90012883564253
+  },
+  {
+   "L": 9.2,
+   "gapPercentOfSphere": 17.91346973572036
+  },
+  {
+   "L": 9.22,
+   "gapPercentOfSphere": 17.926760934070746
+  },
+  {
+   "L": 9.24,
+   "gapPercentOfSphere": 17.94000270562762
+  },
+  {
+   "L": 9.26,
+   "gapPercentOfSphere": 17.953195323321406
+  },
+  {
+   "L": 9.28,
+   "gapPercentOfSphere": 17.96633905809733
+  },
+  {
+   "L": 9.3,
+   "gapPercentOfSphere": 17.97943417893298
+  },
+  {
+   "L": 9.32,
+   "gapPercentOfSphere": 17.992480952856152
+  },
+  {
+   "L": 9.34,
+   "gapPercentOfSphere": 18.00547964496197
+  },
+  {
+   "L": 9.36,
+   "gapPercentOfSphere": 18.01843051843042
+  },
+  {
+   "L": 9.38,
+   "gapPercentOfSphere": 18.03133383454317
+  },
+  {
+   "L": 9.4,
+   "gapPercentOfSphere": 18.044189852700345
+  },
+  {
+   "L": 9.42,
+   "gapPercentOfSphere": 18.0569988304379
+  },
+  {
+   "L": 9.44,
+   "gapPercentOfSphere": 18.06976102344296
+  },
+  {
+   "L": 9.46,
+   "gapPercentOfSphere": 18.082476685571443
+  },
+  {
+   "L": 9.48,
+   "gapPercentOfSphere": 18.09514606886328
+  },
+  {
+   "L": 9.5,
+   "gapPercentOfSphere": 18.107769423558818
+  },
+  {
+   "L": 9.52,
+   "gapPercentOfSphere": 18.120346998114762
+  },
+  {
+   "L": 9.54,
+   "gapPercentOfSphere": 18.132879039219606
+  },
+  {
+   "L": 9.56,
+   "gapPercentOfSphere": 18.145365791809283
+  },
+  {
+   "L": 9.58,
+   "gapPercentOfSphere": 18.157807499082377
+  },
+  {
+   "L": 9.6,
+   "gapPercentOfSphere": 18.17020440251564
+  },
+  {
+   "L": 9.62,
+   "gapPercentOfSphere": 18.182556741878727
+  },
+  {
+   "L": 9.64,
+   "gapPercentOfSphere": 18.194864755249068
+  },
+  {
+   "L": 9.66,
+   "gapPercentOfSphere": 18.207128679026827
+  },
+  {
+   "L": 9.68,
+   "gapPercentOfSphere": 18.219348747949287
+  },
+  {
+   "L": 9.7,
+   "gapPercentOfSphere": 18.231525195105426
+  },
+  {
+   "L": 9.72,
+   "gapPercentOfSphere": 18.243658251950087
+  },
+  {
+   "L": 9.74,
+   "gapPercentOfSphere": 18.255748148318048
+  },
+  {
+   "L": 9.76,
+   "gapPercentOfSphere": 18.267795112438193
+  },
+  {
+   "L": 9.78,
+   "gapPercentOfSphere": 18.279799370947433
+  },
+  {
+   "L": 9.8,
+   "gapPercentOfSphere": 18.29176114890391
+  },
+  {
+   "L": 9.82,
+   "gapPercentOfSphere": 18.303680669801317
+  },
+  {
+   "L": 9.84,
+   "gapPercentOfSphere": 18.315558155581442
+  },
+  {
+   "L": 9.86,
+   "gapPercentOfSphere": 18.32739382664854
+  },
+  {
+   "L": 9.88,
+   "gapPercentOfSphere": 18.33918790188132
+  },
+  {
+   "L": 9.9,
+   "gapPercentOfSphere": 18.35094059864697
+  },
+  {
+   "L": 9.92,
+   "gapPercentOfSphere": 18.3626521328134
+  },
+  {
+   "L": 9.94,
+   "gapPercentOfSphere": 18.37432271876218
+  },
+  {
+   "L": 9.96,
+   "gapPercentOfSphere": 18.385952569401596
+  },
+  {
+   "L": 9.98,
+   "gapPercentOfSphere": 18.39754189617844
+  },
+  {
+   "L": 10,
+   "gapPercentOfSphere": 18.409090909090825
+  }
+ ],
+ "limitPercent": 25
+}

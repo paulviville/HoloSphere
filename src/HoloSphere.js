@@ -72,8 +72,14 @@ export default class HoloSphere {
 
 	/** Quad size relative to the eye camera's field of view in the near / in states. */
 	viewMargin = 1.15;
-	/** Quad distance in the in state, in model units (sphere radii). */
-	insideQuadDistance = 0.1;
+	/**
+	 * Quad distance in the in state, in model units (sphere radii). 0 = as close as the eye camera's
+	 * near plane allows, which is also where the near-state quad ends up when the eye reaches the
+	 * surface: the quad does not jump at L = 1 (the draft used 0.1).
+	 */
+	insideQuadDistance = 0;
+	/** The view quad stays at least this factor beyond the eye camera's near plane (else it is clipped). */
+	nearPlaneMargin = 1.5;
 
 	constructor() { this.#update(); }
 
@@ -144,7 +150,14 @@ export default class HoloSphere {
 		const e = this.localToModel(eyeLocal.clone());
 		const L = e.length();
 		const status = HoloSphere.status(e);
-		const corners = status === "out" ? this.#tangentQuad(e, L) : this.#viewQuad(eyeCamera, status === "near" ? Math.max(L - 1, 0.01) : this.insideQuadDistance);
+		// View quad (near / in): at the sphere's surface (near) or as close as allowed (in), but never
+		// in front of the eye camera's near plane, where the local render would clip it away.
+		const p = eyeCamera.projectionMatrix.elements;
+		const cameraNear = p[14] / (p[10] - 1);                                   // local units
+		const minDistance = (cameraNear * this.nearPlaneMargin) / this.#display.radius; // model units
+		const corners = status === "out"
+			? this.#tangentQuad(e, L)
+			: this.#viewQuad(eyeCamera, Math.max(status === "near" ? L - 1 : this.insideQuadDistance, minDistance));
 
 		const eyeRemote = this.modelToRemote(e.clone());
 		const remoteCorners = corners.slice(0, 3).map((c) => this.modelToRemote(c.clone()));

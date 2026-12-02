@@ -14,5 +14,6 @@ Status: **decided** (with the author), **fixed**, **changed**, **open**.
 | 8 | Filter and depth used the current matrices / eye | Quad placed and texels unprojected with the frame's own camera; cone from the frame's eye | fixed (late frames stay consistent) |
 | 9 | Point-cloud prototypes (`pointMaterial`, `createPointsView`, saved clouds) | Left out | decided (future work) |
 | 10 | No WebXR | WebXR: one quad per eye (layers), controller ray, thumbstick radii, squeeze pan | changed |
-| 11 | Near-state quad at the distance of the sphere surface along the camera axis | Same, clamped to ≥ 0.01 radius (depth precision when L → 1). Off-axis views can still cut a sliver of the sphere in front of the quad | open — acceptable? |
+| 11 | Near-state quad at the distance of the sphere surface along the camera axis | Same, but never closer than 1.5 × the eye camera's near plane (the 0.01-radius clamp put the quad in front of the near plane: blank hologram at L ≈ 1, found by the smoothness sweep). Off-axis views can still cut a sliver of the sphere in front of the quad | fixed (clipping); sliver open — acceptable? |
 | 12 | Torus knot and 10 m box in the remote scene | Mask only | decided |
+| 13 | In-state quad at 0.1 radius from the eye (jump from the near state's ~0 at L = 1) | At the near-plane minimum, like the near quad at L = 1: no jump | fixed |

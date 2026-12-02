@@ -38,8 +38,10 @@ XR is disabled while rendering frames and picking; the XR framebuffer is restore
 | State | When | Quad | Camera far plane | Filter |
 |---|---|---|---|---|
 | out | L ≥ √2 | tangent at the point nearest the eye, half-size h = H(L−1)/(L−1/L), H = √(1−1/L²) | back of the sphere (L + 1) | sphere ∪ tangent cone in front of the tangent plane |
-| near | 1 ≤ L < √2 | eye camera's view × 1.15, at distance max(L − 1, 0.01) | L + 1 | same, cone recomputed for the eye |
-| in | L < 1 | eye camera's view × 1.15, at 0.1 | L + 1 | sphere only |
+| near | 1 ≤ L < √2 | eye camera's view × 1.15, at distance max(L − 1, d_min) | L + 1 | same, cone recomputed for the eye |
+| in | L < 1 | eye camera's view × 1.15, at d_min | L + 1 | sphere only |
+
+d_min = 1.5 × the eye camera's near plane (in sphere radii): closer, the local render would clip the quad. The near and in quads meet at L = 1, so the transition is continuous ([benchmarks](benchmarks/README.md)).
 
 √2 is where the tangent quad spans 90° seen from the eye (the draft's "near" test in closed form). The quad's up vector follows world up, with a fallback axis when the eye is above or below a pole.
 
