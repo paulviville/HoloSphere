@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HoloSphere — slides</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reset.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.css">
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/theme/white.css">
+	<link rel="stylesheet" href="theme.css">
+	<style>
+		.reveal table { font-size: 0.55em; border-collapse: collapse; margin: 0; }
+		.reveal table th, .reveal table td { padding: 6px 12px; border-bottom: 1px solid var(--line); text-align: left; }
+		.reveal table th { color: var(--ink-2); font-weight: 600; }
+		.reveal .eq { font-size: 0.7em; background: var(--panel); border-radius: 10px; padding: 12px 18px; font-family: "Cambria Math", "STIX Two Math", Georgia, serif; }
+		.reveal .quad { color: #7048e8; font-weight: 600; }
+		.reveal .cone { color: #d9480f; font-weight: 600; }
+	</style>
+</head>
+<body>
+<div class="reveal"><div class="slides">
+
+<!-- ============================================================ 1. Title -->
+<section>
+	<div class="cols-wide" style="align-items:center">
+		<div>
+			<div class="kicker">Remote rendering · Immersive analytics</div>
+			<h1 style="margin-bottom:0.2em">HoloSphere</h1>
+			<p style="font-size:0.85em;color:var(--ink-2);margin-top:0">A spherical holographic viewport for remote rendering you can walk into</p>
+			<p style="font-size:0.62em;margin-top:1.6em"><b>[Author 1]</b>, [Author 2]<br><span class="muted">[Affiliation] · [Event, date]</span></p>
+			<div class="placeholder" style="width:180px;height:64px;margin-top:0.8em">[logo]</div>
+		</div>
+		<canvas id="titleCanvas" class="square" data-three="./scenes/holosphere-live.js" data-three-preload
+			data-three-options='{"autoOrbit":0.22,"camera":{"position":[1.2,1.25,1.5],"target":[0,0.8,0],"fov":42}}'></canvas>
+	</div>
+	<aside class="notes">A sphere in the local scene that shows a remotely rendered scene. Everything on screen is rendered live in the browser with the real implementation.</aside>
+</section>
+
+<!-- ============================================================ 2. HoloCube recap -->
+<section>
+	<div class="kicker">Starting point</div>
+	<h2>HoloCube: a box-shaped window into a remote scene</h2>
+	<div class="cols">
+		<ul style="font-size:0.8em">
+			<li>A <span class="local">display</span> box in the local scene shows a <span class="remote">viewport</span> box of the remote scene</li>
+			<li>One off-axis RGB-D frame per <b>visible face</b>, per eye</li>
+			<li>Depth: clip to the box, composite with correct occlusion, pick, annotate</li>
+			<li>Late frames stay clipped and at the right depth</li>
+		</ul>
+		<div class="card">
+			<h3>Three costs of the box</h3>
+			<ul>
+				<li><b>Up to 3 frames per eye</b>: one per visible face</li>
+				<li>The outline, and the number of frames, change with the viewing direction</li>
+				<li><b>No inside view</b>: up to 6 faces, no clean transition</li>
+			</ul>
+		</div>
+	</div>
+	<aside class="notes">HoloCube is the earlier work; see its own deck for the pipeline. HoloSphere keeps the pipeline and changes the shape.</aside>
+</section>
+
+<!-- ============================================================ 3. Idea -->
+<section>
+	<div class="kicker">Idea</div>
+	<h2>A sphere looks the same from everywhere</h2>
+	<div class="cols-wide" style="align-items:center">
+		<canvas data-three="./scenes/holosphere-live.js" data-three-dispose
+			data-three-options='{"autoOrbit":0.3,"interactive":true,"camera":{"position":[1.5,1.3,1.9],"target":[0,0.78,0],"fov":40}}'></canvas>
+		<ul style="font-size:0.72em">
+			<li>Its outline is a <b>circle</b> from any eye</li>
+			<li>One <span class="quad">quad</span>, tangent to the sphere, frames it: <b>one frame per eye</b></li>
+			<li>The texture goes on the quad; the sphere is <b>only the filtering volume</b></li>
+			<li>Streaming, depth embedding, picking: as HoloCube</li>
+		</ul>
+	</div>
+	<aside class="notes">Drag to orbit. Same mask, same renderer as the app; the quad is invisible here because only the content inside the sphere survives the filter.</aside>
+</section>
+
+<!-- ============================================================ 4. Tangent quad -->
+<section>
+	<div class="kicker">Geometry</div>
+	<h2>The tangent quad</h2>
+	<div class="cols-wide" style="align-items:center">
+		<img class="figure" src="../figures/out/fig-tangent-quad.svg" alt="Tangent quad cross-section">
+		<div>
+			<p style="font-size:0.62em">Model space: unit sphere, eye at distance <i>L</i>.</p>
+			<div class="eq">sin α = 1/L<br>H = cos α = √(1 − 1/L²)<br>h = (L − 1) tan α</div>
+			<ul style="font-size:0.6em">
+				<li><span class="quad">Quad</span> tangent at the point nearest the eye, half-size <i>h</i></li>
+				<li>Its edges lie on the <span class="cone">tangent cone</span>: it sees the whole sphere, nothing wider</li>
+				<li>Off-axis camera through the quad (Kooima); far plane at the back of the sphere, <i>L</i> + 1</li>
+			</ul>
+		</div>
+	</div>
+	<aside class="notes">Same off-axis construction as a HoloCube face. The request to the renderer is unchanged: view and projection in remote space.</aside>
+</section>
+
+<!-- ============================================================ 5. Walking in -->
+<section>
+	<div class="kicker">Geometry</div>
+	<h2>Walking into the sphere</h2>
+	<canvas id="statesCanvas" class="wide" data-three="./scenes/states.js" data-three-dispose
+		data-three-options='{"readout":"statesReadout"}'></canvas>
+	<div class="controls-row">
+		<label>eye distance <input type="range" min="0.5" max="3.4" step="0.01" value="3" data-three-input="distance"></label>
+		<span class="readout" id="statesReadout">L = 3.00 · out</span>
+		<button data-three-click="play">play / pause</button>
+		<span>left: <span class="cone">cone</span>, <span class="quad">quad and frustum</span> · right: what the eye sees</span>
+	</div>
+	<aside class="notes">The eye moves towards the centre. Out: the quad sticks to the sphere. Below √2 it sticks to the eye camera instead, at the distance of the surface, then just in front of the eye once inside.</aside>
+</section>
+
+<!-- ============================================================ 6. States -->
+<section>
+	<div class="kicker">Geometry</div>
+	<h2>Three states, closed-form thresholds</h2>
+	<img class="figure full" src="../figures/out/fig-states.svg" alt="Out, threshold, near and in states">
+	<table style="margin-top:0.6em">
+		<tr><th>State</th><th>Eye distance</th><th>Quad</th><th>Filter</th></tr>
+		<tr><td><b>out</b></td><td>L ≥ √2</td><td>tangent quad</td><td>sphere + tangent cone</td></tr>
+		<tr><td><b>near</b></td><td>1 ≤ L &lt; √2</td><td>on the eye camera (1.15 × its view), at L − 1</td><td>same, cone recomputed</td></tr>
+		<tr><td><b>in</b></td><td>L &lt; 1</td><td>on the eye camera, just past its near plane</td><td>sphere only</td></tr>
+	</table>
+	<aside class="notes">√2 is where the tangent quad spans 90° from the eye; closer, it grows without bound. The near and in quads never come closer than 1.5 times the local camera's near plane.</aside>
+</section>
+
+<!-- ============================================================ 7. Smoothness -->
+<section>
+	<div class="kicker">Measured</div>
+	<h2>No jump at the thresholds</h2>
+	<div class="cols-wide" style="align-items:center">
+		<img class="figure" src="../docs/benchmarks/smoothness.svg" alt="Frame change along the approach">
+		<div>
+			<p style="font-size:0.58em">Eye moving in, 0.01 radius per step, 261 frames. Jump index = change at a step / median of its neighbours.</p>
+			<table>
+				<tr><th></th><th>at √2</th><th>at 1</th></tr>
+				<tr><td>centre</td><td>1.008</td><td>1.005</td></tr>
+				<tr><td>25° off</td><td>1.024</td><td>1.009</td></tr>
+			</table>
+			<p style="font-size:0.55em" class="muted">The first run found a blank display at L ≈ 1 (quad in front of the camera's near plane): fixed.</p>
+		</div>
+	</div>
+	<aside class="notes">Frame time about 10.5 ms median. Not captured: texels become about 1.6 times denser crossing √2; not visible at this canvas size, to check in a headset.</aside>
+</section>
+
+<!-- ============================================================ 8. Filter -->
+<section>
+	<div class="kicker">Filtering</div>
+	<h2>The filter cannot match the sphere exactly</h2>
+	<img class="figure full" src="../figures/out/fig-kept-region.svg" alt="Region kept by the filter">
+	<p style="font-size:0.6em;margin-top:0.5em">Between the quad and the sphere lies a <b>gap</b>. Discarding content there would open <b>holes</b>: one depth per texel, so what it hides is not in the frame. It is kept: sphere, or tangent cone in front of the tangent plane.</p>
+	<aside class="notes">For the cube the filter was exactly the box. Here a texel is kept if it is in the sphere, or in the cone and in front of the tangent circle's plane. Inside the sphere, the test is the sphere only.</aside>
+</section>
+
+<!-- ============================================================ 9. Gap volume -->
+<section>
+	<div class="kicker">Measured</div>
+	<h2>How big is the gap?</h2>
+	<div class="cols-wide" style="align-items:center">
+		<img class="figure" src="../docs/benchmarks/gap-volume.svg" alt="Gap volume against eye distance">
+		<div>
+			<div class="eq">V<sub>gap</sub> = π (L − 1)² / (3 L (L + 1)) r³<br>= (L − 1)² / (4 L (L + 1)) of the sphere</div>
+			<ul style="font-size:0.6em">
+				<li>0 at the surface, → <b>25 %</b> far away</li>
+				<li>2 to 5 radii away: <b>4–13 %</b></li>
+				<li>A ring near the outline; depth at the rim 1 − 1/L</li>
+			</ul>
+			<p style="font-size:0.5em" class="muted">Monte Carlo with the shader's test: within 0.03 %.</p>
+		</div>
+	</div>
+</section>
+
+<!-- ============================================================ 10. Gap content + collaboration -->
+<section>
+	<div class="kicker">Filtering</div>
+	<h2>The trade-off: collaboration</h2>
+	<div class="cols" style="align-items:center">
+		<img class="figure" src="../figures/out/fig-gap-content.png" alt="Content kept in the gap, tinted orange" style="max-height:470px">
+		<div>
+			<ul style="font-size:0.66em">
+				<li><span class="remote">Orange</span>: content outside the sphere, kept in the gap</li>
+				<li>The gap depends on <b>each viewer's eye</b>: two users may not see the same content at the border</li>
+				<li>HoloCube: everyone sees exactly the same box</li>
+				<li><b>Annotations</b> are shared: shown only inside the sphere, never floating without their content for another user</li>
+			</ul>
+			<div class="card"><p>Accepted for the gain: at equal frame rate and resolution, <b>1 image per eye instead of up to 3</b>.</p></div>
+		</div>
+	</div>
+	<aside class="notes">Debug stage: eye at L = 3, viewport radius reduced to 0.8 so the mask extends beyond it.</aside>
+</section>
+
+<!-- ============================================================ 11. Pipeline stages -->
+<section>
+	<div class="kicker">Display</div>
+	<h2>Same pipeline as HoloCube</h2>
+	<div class="cols-wide" style="align-items:center">
+		<canvas id="stagesCanvas" data-three="./scenes/holosphere-live.js" data-three-dispose
+			data-three-options='{"autoOrbit":0.12,"stage":"raw","probe":{"position":[0.22,0.62,0.3],"radius":0.07},"camera":{"position":[0.8,1.1,2.0],"target":[0,0.8,0],"fov":40}}'></canvas>
+		<ol class="steps">
+			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"raw"' data-three-on-hide="stage" data-three-on-hide-data='"raw"'>Raw frame on the quad</li>
+			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"filtered"' data-three-on-hide="stage" data-three-on-hide-data='"raw"'>Spherical filter</li>
+			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"embedded"' data-three-on-hide="stage" data-three-on-hide-data='"filtered"'>Depth embedding: occlusion with the local sphere</li>
+			<li class="fragment" data-three-on-show="stage" data-three-on-show-data='"positions"' data-three-on-hide="stage" data-three-on-hide-data='"embedded"'>Reconstructed model positions</li>
+		</ol>
+	</div>
+	<aside class="notes">Each frame is reconstructed with the camera it was rendered with, and the quad is placed from that camera: a late frame stays on its own quad, filtered with its own cone.</aside>
+</section>
+
+<!-- ============================================================ 12. Late frames -->
+<section>
+	<div class="kicker">Latency</div>
+	<h2>Late frames stay on their own quad</h2>
+	<div class="cols">
+		<div><img class="figure" src="../figures/out/fig-latency-reference.png" alt="Up-to-date frame" style="max-height:400px"><div class="caption">Frame rendered for this viewpoint</div></div>
+		<div><img class="figure" src="../figures/out/fig-latency-stale.png" alt="Frame for a viewpoint 35° away" style="max-height:400px"><div class="caption">Frame rendered for a viewpoint <b>35° away</b>: right depth, right filter, older perspective</div></div>
+	</div>
+	<aside class="notes">Unlike a cube face, the quad of a late frame is not the one the current eye would use: part of the outline can be uncovered until the next frame.</aside>
+</section>
+
+<!-- ============================================================ 13. Remote -->
+<section>
+	<div class="kicker">Remote rendering</div>
+	<h2>One request, one frame, per eye</h2>
+	<div class="chain" style="margin:0.6em 0 1em">
+		<div class="step local"><b>eye</b>tracked</div><div class="arrow">→</div>
+		<div class="step"><b>quad camera</b>view + projection<br>(remote space)</div><div class="arrow">→</div>
+		<div class="step remote"><b>renderer</b>three.js page</div><div class="arrow">→</div>
+		<div class="step"><b>RGB-D frame</b>+ its camera</div><div class="arrow">→</div>
+		<div class="step local"><b>quad</b>filter, embed</div>
+	</div>
+	<ul style="font-size:0.66em">
+		<li>Same WebRTC transport, encodings and renderer as HoloCube; a <b>display type</b> field tells spheres from cubes</li>
+		<li>The quad moves continuously: a video encoder never sees a full image change</li>
+	</ul>
+	<p style="font-size:0.55em" class="muted">Measured once (same machine, 1024² JPEG, 12-bit depth, Venice mask): ~25 frames/s, round trip ~80–90 ms, ~276 kB per frame. Not a benchmark.</p>
+</section>
+
+<!-- ============================================================ 14. Comparison -->
+<section>
+	<div class="kicker">Summary</div>
+	<h2>HoloCube and HoloSphere</h2>
+	<table style="font-size:0.62em">
+		<tr><th></th><th>HoloCube</th><th>HoloSphere</th></tr>
+		<tr><td>Frames per eye</td><td>1 to 3</td><td><b>1</b></td></tr>
+		<tr><td>Outline</td><td>depends on the direction</td><td>circle from everywhere</td></tr>
+		<tr><td>Inside view</td><td>no</td><td><b>yes</b> (near, in)</td></tr>
+		<tr><td>Filter</td><td><b>exact</b>: the box</td><td>sphere + gap (0 to 25 %)</td></tr>
+		<tr><td>Same volume for all users</td><td><b>yes</b></td><td>inside the sphere only</td></tr>
+		<tr><td>Display transform</td><td>position, rotation, scale</td><td>position, radius</td></tr>
+		<tr><td>Viewport transform</td><td>position, rotation, scale</td><td>position, rotation, radius</td></tr>
+	</table>
+</section>
+
+<!-- ============================================================ 15. Limitations / future -->
+<section>
+	<div class="kicker">Next</div>
+	<h2>Limitations and future work</h2>
+	<div class="cols">
+		<div class="card">
+			<h3>Limitations</h3>
+			<ul>
+				<li>Content in the gap is shown</li>
+				<li>Near the surface, looking away from the centre: the quad can cut a thin slice of the sphere</li>
+				<li>Texel density changes at √2</li>
+				<li>No remote depth, no filter</li>
+			</ul>
+		</div>
+		<div class="card">
+			<h3>Future work</h3>
+			<ul>
+				<li><b>Point clouds</b>: accumulate reconstructed texels across frames</li>
+				<li>Reduce the gap with previous frames' depth</li>
+				<li>Bandwidth and render cost against the cube, headsets, networks</li>
+				<li>User study of the collaboration trade-off</li>
+			</ul>
+		</div>
+	</div>
+</section>
+
+<!-- ============================================================ 16. End -->
+<section>
+	<div class="cols-wide" style="align-items:center">
+		<div>
+			<h2 style="border:none">Thank you</h2>
+			<p style="font-size:0.55em;color:var(--ink-2)">Code · paper draft · slides: [repository link]</p>
+			<p style="font-size:0.55em" class="muted">[Author contact] · [Acknowledgements / funding]</p>
+		</div>
+		<canvas id="endCanvas" class="square" data-three="./scenes/holosphere-live.js" data-three-dispose
+			data-three-options='{"autoOrbit":0.22,"camera":{"position":[1.2,1.25,1.5],"target":[0,0.8,0],"fov":42}}'></canvas>
+	</div>
+</section>
+
+</div></div>
+
+<script type="module">
+	import Reveal from "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/dist/reveal.esm.js";
+	import Notes from "https://cdn.jsdelivr.net/npm/reveal.js@5.1.0/plugin/notes/notes.esm.js";
+	import * as THREE from "../three/three.module.js";
+	import RevealThree from "./reveal-three.js";
+
+	const deck = new Reveal({
+		hash: true,
+		width: 1280,
+		height: 720,
+		margin: 0.04,
+		transition: "fade",
+		transitionSpeed: "fast",
+		center: false,
+		plugins: [Notes, RevealThree],
+		three: { THREE, maxPixelRatio: 2 },
+	});
+	await deck.initialize();
+	window.deck = deck;
+</script>
+</body>
+</html>

@@ -6,7 +6,7 @@
 
 ## Abstract
 
-HoloCube embeds a remotely rendered scene in a local immersive environment through a box-shaped display: off-axis frames are requested for each visible face of the box, and their depth is used to clip the remote content to the box, composite it with correct occlusion, and support picking and annotations. We present HoloSphere, a spherical variant. The display is a sphere; a single quad per eye, tangent to the sphere and sized to its outline as seen from the eye, carries one off-axis RGB-D frame. The sphere is not textured: it only defines the filtering volume. Compared with the cube, the sphere needs one frame per eye instead of up to three, its outline does not depend on the viewing direction, and the user can walk into it: the quad follows the sphere from outside, then the eye camera when close to or inside the sphere, with three states (out, near, in) separated by closed-form thresholds on the eye distance. The price is filtering: the filter keeps, besides the sphere, a region between the quad and the sphere, whose volume we give in closed form (up to 25 % of the sphere's volume far away). We describe the geometry, the filter, a browser implementation reusing the HoloCube pipeline (WebGL, WebXR, WebRTC), and measurements of the gap volume and of the smoothness of the state transitions. [CHECK: bandwidth gain versus the cube argued from the frame count, not measured at equal quality.]
+HoloCube embeds a remotely rendered scene in a local immersive environment through a box-shaped display: off-axis frames are requested for each visible face of the box, and their depth is used to clip the remote content to the box, composite it with correct occlusion, and support picking and annotations. We present HoloSphere, a spherical variant. The display is a sphere; a single quad per eye, tangent to the sphere and sized to its outline as seen from the eye, carries one off-axis RGB-D frame. The sphere is not textured: it only defines the filtering volume. Compared with the cube, the sphere needs one frame per eye instead of up to three, its outline does not depend on the viewing direction, and the user can walk into it: the quad follows the sphere from outside, then the eye camera when close to or inside the sphere, with three states (out, near, in) separated by closed-form thresholds on the eye distance. The price is filtering: the filter keeps, besides the sphere, a region between the quad and the sphere, whose volume we give in closed form (up to 25 % of the sphere's volume far away). We describe the geometry, the filter, a browser implementation reusing the HoloCube pipeline (WebGL, WebXR, WebRTC), and measurements of the gap volume and of the smoothness of the state transitions. At equal frame rate and frame resolution, the sphere needs one image per eye where the cube needs up to three, hence up to three times less data and rendering.
 
 ## 1 Introduction
 
@@ -94,7 +94,103 @@ which separates three **states** (Figure 3):
 | near | $`1 \le L < \sqrt2`$ | view quad at distance $`\max(L - 1, d_{\min})`$ | same, cone recomputed for the eye |
 | in | $`L < 1`$ | view quad at distance $`d_{\min}`$ | sphere only |
 
-In the near and in states, the quad is a **view quad** attached to the eye camera: its corners are those of the eye camera's view, enlarged by a margin $`k`$ ($`k = 1.15`$ in our implementation) [CHECK: rationale for the margin], at a distance $`d`$ along the camera's axis. With $`P_{\text{cam}}`$ the eye camera's projection and $`M_{\text{cam}}`$ its pose, each corner is the point at depth $`d`$ on the ray through the normalized device coordinates $`(\pm k, \pm k)`$:
+In the near and in states, the quad is a **view quad** attached to the eye camera: its corners are those of the eye camera's view, enlarged by a margin $`k`$ (# HoloSphere: a Spherical Holographic Viewport for Remote Rendering You Can Walk Into
+
+*Paul Viville, Erwan Duhamel [CHECK: author list]*
+
+> **Draft status.** Companion to the HoloCube article (HoloCube `docs/paper/holocube.md`, cited below as [HoloCube]); shared material is summarized and referenced rather than repeated. Built from the author's draft (`Test-HoloSphere`) and explanations, the reworked implementation in this repository and measurements taken with it. `[CITE: …]` marks a reference to find; `[CHECK]` marks a statement that depends on something not verified yet. Notation: [notation.md](notation.md); draft → rework: [discrepancies.md](discrepancies.md); measurements: [benchmarks](../benchmarks/README.md); figures: [figures/README.md](../../figures/README.md). Section numbers are provisional.
+
+## Abstract
+
+HoloCube embeds a remotely rendered scene in a local immersive environment through a box-shaped display: off-axis frames are requested for each visible face of the box, and their depth is used to clip the remote content to the box, composite it with correct occlusion, and support picking and annotations. We present HoloSphere, a spherical variant. The display is a sphere; a single quad per eye, tangent to the sphere and sized to its outline as seen from the eye, carries one off-axis RGB-D frame. The sphere is not textured: it only defines the filtering volume. Compared with the cube, the sphere needs one frame per eye instead of up to three, its outline does not depend on the viewing direction, and the user can walk into it: the quad follows the sphere from outside, then the eye camera when close to or inside the sphere, with three states (out, near, in) separated by closed-form thresholds on the eye distance. The price is filtering: the filter keeps, besides the sphere, a region between the quad and the sphere, whose volume we give in closed form (up to 25 % of the sphere's volume far away). We describe the geometry, the filter, a browser implementation reusing the HoloCube pipeline (WebGL, WebXR, WebRTC), and measurements of the gap volume and of the smoothness of the state transitions. At equal frame rate and frame resolution, the sphere needs one image per eye where the cube needs up to three, hence up to three times less data and rendering.
+
+## 1 Introduction
+
+Remote rendering lets lightweight immersive devices show large or expensive scenes, but streaming a full immersive view is fragile: the display needs high frame rates and low motion-to-photon latency, while network and rendering delays are variable [HoloCube; CITE: remote rendering for VR, cybersickness and latency]. HoloCube [HoloCube] confines the remote content to a bounded object, a box placed in a locally rendered scene, so that a slow or late stream only affects the content of the box while head tracking, local geometry and tools stay local.
+
+HoloCube's box has three consequences that motivate a spherical display.
+
+- **Frames.** Up to three faces of a box are visible from outside, each needing its own off-axis frame per eye: up to six frames per stereo frame.
+- **Outline.** The silhouette of the box, hence the shape and the number of the frames, changes with the viewing direction.
+- **Inside.** A box seen from inside would need up to six faces; HoloCube is only viewed from outside, and no satisfactory transition between outside and inside views was found [HoloCube §8].
+
+A sphere looks the same from every direction: its outline from an eye is a circle, which a single planar quad tangent to the sphere can frame. One frame per eye covers the whole display, and the same quad can be attached to the eye camera when the eye approaches or enters the sphere. HoloSphere was listed as future work of HoloCube [HoloCube §10]; this article describes it.
+
+The display, the remote transport, the depth embedding, picking and annotations are those of HoloCube. What changes is the geometry of the quad (§3), and the filter, which can no longer match the volume exactly (§4).
+
+**Contributions.**
+- A spherical holographic viewport in which one tangent quad per eye carries the remote frame, with closed-form placement and off-axis camera (§3).
+- Three eye states (out, near, in) with closed-form thresholds, allowing the user to walk into the display without discontinuity (§3.3, §7).
+- A spherical filter for depth-embedded remote content, and a closed form of the volume it keeps outside the sphere (§4).
+- A browser implementation sharing HoloCube's remote-rendering pipeline, and measurements of the gap volume and of transition smoothness (§6, §7).
+
+**Related work.** [TODO: section to write; see HoloCube's list.] Head-coupled perspective displays [CITE: Ware et al. 1993, fish tank VR]; generalized off-axis projection [CITE: Kooima 2008]; spherical perspective-corrected displays [CITE: spherical fish tank VR / Spheree, Ferreira et al.; Zhou et al., Snowglobe] [CHECK: references]; depth-image-based rendering [CITE: DIBR].
+
+## 2 Definitions
+
+We use HoloCube's definitions [HoloCube §2]: model, local and remote spaces, view and clip spaces, window depth, off-axis projection. Model space now holds the **unit sphere** (centre $`C`$ at the origin, radius 1). The **display** is the sphere placed in local space by the local transform $`T_l`$; the **viewport** is the sphere placed in remote space by the remote transform $`T_r`$. The six conversions are those of HoloCube (Figure 1): Local-to-Model $`T_l^{-1}`$, Model-to-Local $`T_l`$, Remote-to-Model $`T_r^{-1}`$, Model-to-Remote $`T_r`$, Local-to-Remote $`T_r T_l^{-1}`$, Remote-to-Local $`T_l T_r^{-1}`$.
+
+Unlike the cube, the transforms are restricted:
+
+```math
+T_l = \mathrm{T}(p_d)\,\mathrm{S}(r_d), \qquad T_r = \mathrm{T}(p_v)\,\mathrm{R}(q_v)\,\mathrm{S}(r_v). \qquad\text{(1)}
+```
+
+The display has a position $`p_d`$ and a radius $`r_d`$; a rotation of the display would not change what is seen, since the quad is placed from the eye and the sphere is symmetric. The viewport has a position, a rotation and a radius: moving, rotating and scaling it pans, tilts and zooms the view of the remote scene. Non-uniform scales are excluded, so the viewport stays a sphere. [CHECK: the author's draft only allowed rescaling with the radius; display position and viewport position / rotation were added in the rework.]
+
+We write $`e`$ for an eye position in model space and $`L = \lVert e \rVert`$ for its distance to the centre, in sphere radii. A **frame** is the colour and depth image rendered for one eye, with the camera it was rendered with.
+
+![Figure 1](../../figures/out/fig-spaces.svg)
+
+*Figure 1. The three spaces and the six conversions. The display and the viewport are the same unit sphere, placed by $`T_l`$ (position, radius) and $`T_r`$ (position, rotation, radius) (`fig-spaces`).*
+
+## 3 Geometry
+
+### 3.1 The tangent quad
+
+Seen from an eye outside the sphere ($`L > 1`$), the lines of sight that graze the sphere form a **tangent cone** with apex $`e`$ and axis $`e \to C`$. They touch the sphere along the **tangent circle**. With $`\alpha`$ the half-angle of the cone (Figure 2):
+
+```math
+\sin\alpha = \frac1L, \qquad H = \cos\alpha = \sqrt{1 - \frac1{L^2}}, \qquad \lVert C - c \rVert = \frac1L, \qquad \lVert e - c \rVert = L - \frac1L, \qquad\text{(2)}
+```
+
+where $`H`$ is the radius of the tangent circle and $`c`$ its centre. Everything the eye can see of the sphere is inside the cone.
+
+The quad is the square tangent to the sphere at the point nearest the eye, $`B = C + \hat n`$ with $`\hat n = e / L`$, perpendicular to $`\hat n`$, and just large enough to contain the cone's section. Its distance to the eye is $`L - 1`$, so its half-size is
+
+```math
+h = (L - 1)\tan\alpha = \frac{H\,(L - 1)}{L - 1/L}. \qquad\text{(3)}
+```
+
+The quad's in-plane axes are $`\hat r = \hat y \times \hat n`$ (normalized) and $`\hat u = \hat n \times \hat r`$, with $`\hat y`$ the world up axis; when the eye is above or below a pole ($`\hat y \parallel \hat n`$), $`\hat r`$ falls back to $`-\hat z \times \hat n`$. The quad is square: the sphere's outline is a circle, so a square is the smallest rectangle aligned with these axes that contains it. Only the inscribed disc carries content (§4).
+
+![Figure 2](../../figures/out/fig-tangent-quad.svg)
+
+*Figure 2. Side cross-section through the eye and the centre, $`L = 2.4`$. The quad touches the sphere at $`B`$; its edges lie on the tangent cone, so the camera through the quad sees the whole sphere and nothing wider (`fig-tangent-quad`).*
+
+### 3.2 The off-axis camera
+
+As for each face of HoloCube, the remote frame is rendered with a generalized off-axis perspective camera whose image plane is the quad [CITE: Kooima 2008; HoloCube §3.3]. Its view matrix places the eye at the origin with the quad's axes $`(\hat r, \hat u, \hat n)`$; its projection has the asymmetric frustum through the quad's corners, with the near plane on the quad. The far plane is the back of the sphere, at distance $`L + 1`$ from the eye along the quad's normal. Both are computed in remote space, from the eye and the quad corners converted by Model-to-Remote, so the near and far distances are $`(L-1)\,r_v`$ and $`(L+1)\,r_v`$.
+
+The request sent to the renderer is the same as HoloCube's: the view and projection matrices in remote space, plus identifiers (§6).
+
+### 3.3 Out, near and in
+
+The tangent quad spans the full cone, $`2\alpha`$, as seen from the eye. As the eye approaches the sphere, $`\alpha \to 90°`$ and $`h \to \infty`$ relative to the distance: the quad fills the field of view and beyond. The angle $`2\alpha`$ reaches $`90°`$ at
+
+```math
+L = \sqrt2, \qquad\text{(4)}
+```
+
+which separates three **states** (Figure 3):
+
+| State | Eye distance | Quad | Filter (§4) |
+|---|---|---|---|
+| out | $`L \ge \sqrt2`$ | tangent quad (Eq. 3) | sphere, or tangent cone in front of the tangent plane |
+| near | $`1 \le L < \sqrt2`$ | view quad at distance $`\max(L - 1, d_{\min})`$ | same, cone recomputed for the eye |
+| in | $`L < 1`$ | view quad at distance $`d_{\min}`$ | sphere only |
+
+In the near and in states, the quad is a **view quad** attached to the eye camera: its corners are those of the eye camera's view, enlarged by a margin $`k`$ k = 1.15`$, as in the author's draft) [CHECK: rationale for the margin], at a distance $`d`$ along the camera's axis. With $`P_{\text{cam}}`$ the eye camera's projection and $`M_{\text{cam}}`$ its pose, each corner is the point at depth $`d`$ on the ray through the normalized device coordinates $`(\pm k, \pm k)`$:
 
 ```math
 q_{\pm\pm} = M_{\text{cam}}\,\frac{d}{-w_z}\,w, \qquad w = P_{\text{cam}}^{-1}\,(\pm k,\, \pm k,\, -1,\, 1)^\top \ \text{(after division by } w_w\text{)}. \qquad\text{(5)}
@@ -193,7 +289,7 @@ Equations (7) and (8) use the camera and the eye stored in the frame, and the qu
 
 ## 5 Interactions
 
-Picking, pointers and annotations are HoloCube's [HoloCube §5]. The picking buffer stores the reconstructed local positions of the texels kept by Eq. (8); a ray with a beam radius selects the hit closest to its origin. In the reworked implementation, the ray comes from the mouse on desktop and from the controller in XR; the draft read the picking buffer under the mouse pixel instead. Annotations are stored in remote space and shown when their model-space position is inside the sphere ($`\lVert a_m\rVert < 1`$): unlike texels, annotations in the gap are hidden. [CHECK: whether gap annotations should be shown, to match the content they were placed on.]
+Picking, pointers and annotations are HoloCube's [HoloCube §5]. The picking buffer stores the reconstructed local positions of the texels kept by Eq. (8); a ray with a beam radius selects the hit closest to its origin. In the reworked implementation, the ray comes from the mouse on desktop and from the controller in XR; the draft read the picking buffer under the mouse pixel instead. Annotations are stored in remote space and shown when their model-space position is inside the sphere ($`\lVert a_m\rVert < 1`$): unlike texels, annotations in the gap are hidden. The gap depends on each viewer's eye (§8): an annotation shown in one user's gap would float without its content for another user whose cone does not contain it. Annotations are shared, so they follow the part of the filter that every viewer shares, the sphere.
 
 ## 6 Remote Rendering
 
@@ -204,7 +300,7 @@ The transport, the renderer and the encodings are HoloCube's [HoloCube §6]: a W
 
 Since the quad changes continuously with the eye, a video encoder never sees the image change completely, as it does when a cube face changes side; key frames come from the interval and from client requests.
 
-Measured once, on one machine with the renderer and a desktop client in the same browser, $`1024^2`$ frames, JPEG colour, linear 12-bit depth, requests capped at 30 per second, textured Venice mask: about 24–26 frames per second for the single eye, a round trip of about 80–90 ms, and about 276 kB per frame. This is not a benchmark and is not comparable with HoloCube's measurements (different content and session). [CHECK: run HoloCube's codec × resolution benchmark for the sphere, and compare bandwidth at equal visual quality.]
+Measured once, on one machine with the renderer and a desktop client in the same browser, $`1024^2`$ frames, JPEG colour, linear 12-bit depth, requests capped at 30 per second, textured Venice mask: about 24–26 frames per second for the single eye, a round trip of about 80–90 ms, and about 276 kB per frame. This is not a benchmark and is not comparable with HoloCube's measurements (different content and session). [CHECK: run HoloCube's codec × resolution benchmark for the sphere.]
 
 ## 7 Results
 
@@ -238,6 +334,7 @@ One effect is not captured at this canvas size: at $`\sqrt2`$ the quad changes f
 | | HoloCube | HoloSphere |
 |---|---|---|
 | Frames per eye | 1 to 3 (visible faces) | 1 |
+| Data per eye, equal frame rate and resolution | 1 to 3 images | 1 image |
 | Outline | depends on the viewing direction | circle from every direction |
 | Viewing from inside | no | yes (near and in states) |
 | Display transform $`T_l`$ | position, rotation, scale | position, radius |
@@ -246,7 +343,7 @@ One effect is not captured at this canvas size: at $`\sqrt2`$ the quad changes f
 | Kept region, across viewers | the same box for everyone | depends on each viewer's eye |
 | Useful texels (out state) | the faces' visible part | the disc inscribed in the tangent quad, $`\pi/4`$ of its area, at most [CHECK: measure on content] |
 
-The main trade-off is collaboration. With the cube, every collaborator sees exactly the same volume of the remote scene, whatever their position, since the filter is the box. With the sphere, each collaborator's gap depends on their own eye: content near the display's boundary can be visible to one user and not to another. We consider this acceptable for the reduction in frames, hence in data transferred and in rendering requests (one frame per eye instead of up to three). [CHECK: measure the data per stereo frame at equal visual quality.]
+The main trade-off is collaboration. With the cube, every collaborator sees exactly the same volume of the remote scene, whatever their position, since the filter is the box. With the sphere, each collaborator's gap depends on their own eye: content near the display's boundary can be visible to one user and not to another. We consider this acceptable for the reduction in data: at equal frame rate and frame resolution, one image per eye instead of up to three, so up to three times less data transferred and fewer rendering requests. Annotations, which are shared, are only shown inside the sphere, so all users see the same ones (§5).
 
 ## 9 Limitations
 
