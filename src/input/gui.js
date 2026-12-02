@@ -9,7 +9,7 @@ import { GUI } from "../../three/libs/lil-gui.module.min.js";
 const query = new URLSearchParams(location.search);
 
 export const params = {
-	display: { position: new THREE.Vector3(0, 1.2, 0), radius: 0.5 },
+	display: { position: new THREE.Vector3(0, 0.75, 0), radius: 0.5 },
 	viewport: { position: new THREE.Vector3(0, 0, 0), radius: 1, rotation: new THREE.Vector4(0, 1, 0, 0) },
 	rayRadius: 0.0015,     // picking beam radius, local units (metres in XR); 3 mm diameter
 	requestFrames: true,   // when off, the last frames are kept (simulates a stalled stream)
@@ -97,6 +97,7 @@ export function createGui(holoSphere, callbacks = {}) {
 export function addFrameSourceGui(gui, remoteSource) {
 	const connect = () => remoteSource.connect({ signalUrl: params.signalUrl, room: params.room });
 	const folder = gui.addFolder("Frame source");
+	folder.add(remoteSource.stats, "state").name("connection").listen().disable();
 	folder.add(params, "source", ["local", "remote"]).name("source").onChange((v) => {
 		if (v === "remote" && !remoteSource.connected) connect();
 	});
@@ -106,7 +107,6 @@ export function addFrameSourceGui(gui, remoteSource) {
 	const stats = folder.addFolder("Remote stats (last second)");
 	const labels = { state: "state", fps: "frames/s", Mbps: "Mbit/s", rttMs: "round trip (ms)", ageMs: "frame age (ms)", renderMs: "render (ms)", encodeMs: "encode (ms)", decodeMs: "decode (ms)", droppedVideo: "video chunks dropped (total)" };
 	for (const [key, label] of Object.entries(labels)) stats.add(remoteSource.stats, key).name(label).listen().disable();
-	stats.close();
 	if (params.source === "remote") connect();
 	return folder;
 }

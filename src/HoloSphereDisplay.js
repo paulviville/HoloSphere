@@ -30,7 +30,7 @@ export default class HoloSphereDisplay {
 	 * @param {import("./HoloSphere.js").default} holoSphere
 	 * @param {import("./frames/FaceFrame.js").default} frame  the eye's frame
 	 */
-	constructor(holoSphere, frame, { color = 0x2a78d6 } = {}) {
+	constructor(holoSphere, frame) {
 		this.#holoSphere = holoSphere;
 		this.#frame = frame;
 
@@ -38,11 +38,7 @@ export default class HoloSphereDisplay {
 			new THREE.SphereGeometry(1, 48, 32),
 			new THREE.MeshLambertMaterial({ color: 0xdddddd, transparent: true, opacity: 0.15, depthWrite: false }),
 		);
-		const equator = new THREE.LineLoop(
-			new THREE.BufferGeometry().setFromPoints(new THREE.EllipseCurve(0, 0, 1, 1).getPoints(96).map((p) => new THREE.Vector3(p.x, 0, p.y))),
-			new THREE.LineBasicMaterial({ color }),
-		);
-		this.sphere.add(this.#sphereMesh, equator);
+		this.sphere.add(this.#sphereMesh);
 
 		// The quad: a unit plane whose matrix maps it onto the frame's near-plane corners.
 		this.#quad = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), this.#materials.display);

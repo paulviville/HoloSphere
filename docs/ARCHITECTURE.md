@@ -6,7 +6,7 @@ Static web page, no build step. three.js **r169**, vendored in `three/` (with `D
 
 | File | Role |
 |---|---|
-| `main.js` | Bootstrap: renderer, local scene (grid, pedestal), camera, wiring, frame loop. Exposes `window.holoSphereApp`. |
+| `main.js` | Bootstrap: renderer, local scene (grid, decorative pedestal), camera, wiring, frame loop. Exposes `window.holoSphereApp`. |
 | `src/HoloSphere.js` | Coordinate framework: Tl (display: position, radius), Tr (viewport: position, rotation, radius), conversions, eye state (out / near / in), tangent cone, quads and their off-axis cameras (`quadCamera`, `offAxisCamera`). No rendering. |
 | `src/HoloSphereDisplay.js` | Per-eye visible objects: translucent sphere (inside-out when the viewer is in), the quad (placed from the frame's own camera), debug helpers (tangent circle, cone, quad outline, frame eye). Feeds the materials. |
 | `src/materials/reconstruct.glsl.js` | Shared GLSL: texel → model → local reconstruction, spherical filter `keepTexel`, local depth. |
@@ -47,7 +47,7 @@ XR is disabled while rendering frames and picking; the XR framebuffer is restore
 
 ```
 scene
-├─ GridHelper, HemisphereLight, pedestal
+├─ GridHelper, HemisphereLight, pedestal (fixed decor)
 ├─ displays.left.sphere   (translucent sphere, equator, helpers)
 ├─ displays.left.faces    (the quad; layer 0 on desktop, 1 in XR)
 ├─ displays.right.faces   (added on sessionstart; layer 2)

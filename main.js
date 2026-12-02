@@ -40,7 +40,7 @@ scene.add(new THREE.GridHelper(10, 20, 0xb5b4ae, 0xdedcd6));
 scene.add(new THREE.HemisphereLight(0xffffff, 0x9a9a9a, 2.0));
 
 const camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.01, 100);
-camera.position.set(1.3, 1.7, 1.9);
+camera.position.set(1.3, 1.3, 1.9);
 
 window.addEventListener("resize", () => {
 	if (renderer.xr.isPresenting) return;
@@ -62,19 +62,17 @@ const frames = Object.fromEntries(EYES.map((eye) => [eye, new FaceFrame(eye, "x"
 const displays = Object.fromEntries(EYES.map((eye) => [eye, new HoloSphereDisplay(holoSphere, frames[eye])]));
 scene.add(displays.left.sphere, displays.left.faces);
 
-// Pedestal under the display (local decor, scales with the display radius).
+// Pedestal: local decor only, fixed on the floor (independent of the display); the default display
+// (centre 0.75, radius 0.5) rests on it, as in the draft.
 const pedestal = new THREE.Group();
 const pedestalGeometry = new THREE.CylinderGeometry(0.5, 1.0, 0.5, 8, 1);
 pedestal.add(
 	new THREE.Mesh(pedestalGeometry, new THREE.MeshLambertMaterial({ color: 0x5f5e5a })),
 	new THREE.LineSegments(new THREE.EdgesGeometry(pedestalGeometry), new THREE.LineBasicMaterial({ color: 0x2a78d6 })),
 );
+pedestal.scale.setScalar(0.5);
+pedestal.position.set(0, 0.125, 0);
 scene.add(pedestal);
-const updatePedestal = () => {
-	const r = holoSphere.displayRadius;
-	pedestal.scale.setScalar(r);
-	pedestal.position.copy(holoSphere.displayPosition).add(new THREE.Vector3(0, -r * 1.3, 0));
-};
 
 /// Picking, pointer, annotations
 const picker = new Picker(renderer, { width: 1024, height: 1024 });
@@ -171,7 +169,6 @@ function animate() {
 		viewer = camera.position;
 	}
 
-	updatePedestal();
 	for (const eye of EYES) displays[eye].update(viewer);
 	annotations.update();
 
