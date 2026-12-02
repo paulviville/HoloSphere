@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 540" width="1440" height="540" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1440" height="540" fill="#fcfcfb"/>
+<defs>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eb6834" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="7" stroke="#eb6834" stroke-width="2.2"/></pattern>
+<radialGradient id="ball" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d7d2"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker>
+<marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0 L5,10" stroke="#5f5e5a" stroke-width="1.5"/></marker>
+</defs>
+<circle cx="239.4" cy="270" r="88" fill="url(#ball)" stroke="#8a8984" stroke-width="1.5"/>
+<polygon points="151.4,327.6 151.4,212.4 327.4,135.6 327.4,404.4" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="19.4" y1="270.0" x2="327.4" y2="404.4" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="19.4" y1="270.0" x2="327.4" y2="135.6" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="327.4" y1="404.4" x2="327.4" y2="135.6" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="19.4" y1="270.0" x2="204.2" y2="189.3" stroke="#eb6834" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+<line x1="19.4" y1="270.0" x2="204.2" y2="350.7" stroke="#eb6834" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+<line x1="204.2" y1="189.3" x2="204.2" y2="350.7" stroke="#eb6834" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M50.6,283.6 A34,34 0 0 0 50.6,256.4" fill="none" stroke="#eb6834" stroke-width="1.2"/>
+<text x="19.4" y="300.0" font-size="12.5" text-anchor="middle" fill="#eb6834" font-weight="600">2α</text>
+<line x1="151.4" y1="327.6" x2="151.4" y2="212.4" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<text x="151.4" y="202.4" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="600">quad</text>
+<text x="331.4" y="129.6" font-size="11.5" text-anchor="middle" fill="#7048e8" font-weight="400">far: L + 1</text>
+<circle cx="19.4" cy="270.0" r="6" fill="#1f1f1e"/>
+<circle cx="239.4" cy="270.0" r="3" fill="#5f5e5a"/>
+<text x="180.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">out · L = 2.5</text>
+<text x="180.0" y="452.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">quad tangent at the front pole,</text>
+<text x="180.0" y="470.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">framing the tangent cone</text>
+<line x1="360" y1="60" x2="360" y2="510" stroke="#e6e5e0"/>
+<circle cx="556.4028570699745" cy="270" r="88" fill="url(#ball)" stroke="#8a8984" stroke-width="1.5"/>
+<polygon points="468.4,306.5 468.4,233.5 644.4,57.5 644.4,482.5" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="432.0" y1="270.0" x2="644.4" y2="482.5" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="432.0" y1="270.0" x2="644.4" y2="57.5" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="644.4" y1="482.5" x2="644.4" y2="57.5" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="432.0" y1="270.0" x2="494.2" y2="207.8" stroke="#eb6834" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+<line x1="432.0" y1="270.0" x2="494.2" y2="332.2" stroke="#eb6834" stroke-width="1.4" stroke-opacity="1" stroke-linecap="round"/>
+<line x1="494.2" y1="207.8" x2="494.2" y2="332.2" stroke="#eb6834" stroke-width="1.4" stroke-dasharray="5 4" stroke-opacity="1" stroke-linecap="round"/>
+<path d="M456.0,294.0 A34,34 0 0 0 456.0,246.0" fill="none" stroke="#eb6834" stroke-width="1.2"/>
+<text x="432.0" y="300.0" font-size="12.5" text-anchor="middle" fill="#eb6834" font-weight="600">2α = 90°</text>
+<line x1="468.4" y1="306.5" x2="468.4" y2="233.5" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<text x="468.4" y="223.5" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="600">quad</text>
+<text x="648.4" y="51.5" font-size="11.5" text-anchor="middle" fill="#7048e8" font-weight="400">far: L + 1</text>
+<circle cx="432.0" cy="270.0" r="6" fill="#1f1f1e"/>
+<circle cx="556.4" cy="270.0" r="3" fill="#5f5e5a"/>
+<text x="540.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">threshold · L = √2</text>
+<text x="540.0" y="452.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">the tangent quad spans 2α = 90°:</text>
+<text x="540.0" y="470.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">closer, it would grow without bound</text>
+<line x1="720" y1="60" x2="720" y2="510" stroke="#e6e5e0"/>
+<circle cx="907.92" cy="270" r="88" fill="url(#ball)" stroke="#8a8984" stroke-width="1.5"/>
+<polygon points="822.0,273.5 816.1,255.6 954.4,111.4 1018.5,308.9" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="802.3" y1="270.0" x2="1018.5" y2="308.9" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="802.3" y1="270.0" x2="954.4" y2="111.4" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="1018.5" y1="308.9" x2="954.4" y2="111.4" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="802.3" y1="270.0" x2="848.4" y2="255.0" stroke="#1f1f1e" stroke-width="1.2" stroke-opacity="1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="822.0" y1="273.5" x2="816.1" y2="255.6" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<text x="816.1" y="245.6" font-size="12.5" text-anchor="middle" fill="#7048e8" font-weight="600">quad</text>
+<text x="958.4" y="105.4" font-size="11.5" text-anchor="middle" fill="#7048e8" font-weight="400">far: L + 1</text>
+<circle cx="802.3" cy="270.0" r="6" fill="#1f1f1e"/>
+<circle cx="907.9" cy="270.0" r="3" fill="#5f5e5a"/>
+<text x="900.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">near · 1 ≤ L &lt; √2</text>
+<text x="900.0" y="452.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">quad on the eye camera (1.15 × its view),</text>
+<text x="900.0" y="470.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">at L − 1 along its axis</text>
+<line x1="1080" y1="60" x2="1080" y2="510" stroke="#e6e5e0"/>
+<circle cx="1244.16" cy="270" r="88" fill="url(#ball)" stroke="#8a8984" stroke-width="1.5"/>
+<polygon points="1194.3,270.5 1193.4,267.8 1301.9,154.7 1348.6,298.3" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1191.4" y1="270.0" x2="1348.6" y2="298.3" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="1191.4" y1="270.0" x2="1301.9" y2="154.7" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="1348.6" y1="298.3" x2="1301.9" y2="154.7" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<line x1="1191.4" y1="270.0" x2="1237.4" y2="255.0" stroke="#1f1f1e" stroke-width="1.2" stroke-opacity="1" stroke-linecap="round" marker-end="url(#arrow)"/>
+<line x1="1194.3" y1="270.5" x2="1193.4" y2="267.8" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<line x1="1193.8707892030193" y1="269.18419513485014" x2="1223.8707892030193" y2="325.18419513485014" stroke="#7048e8" stroke-width="1"/>
+<text x="1227.9" y="339.2" font-size="12.5" text-anchor="start" fill="#7048e8" font-weight="600">quad</text>
+<text x="1305.9" y="148.7" font-size="11.5" text-anchor="middle" fill="#7048e8" font-weight="400">far: L + 1</text>
+<circle cx="1191.4" cy="270.0" r="6" fill="#1f1f1e"/>
+<circle cx="1244.2" cy="270.0" r="3" fill="#5f5e5a"/>
+<text x="1260.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">in · L &lt; 1</text>
+<text x="1260.0" y="452.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">quad on the eye camera, at d<tspan baseline-shift="sub" font-size="75%">min</tspan></text>
+<text x="1260.0" y="470.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">(1.5 × the camera's near plane)</text>
+<text x="720.0" y="526.0" font-size="12" text-anchor="middle" fill="#5f5e5a" font-weight="400">Side cross-sections through the eye (black) and the centre, model space (sphere radius 1). Purple: quad and the frustum of its off-axis camera, up to the far plane at L + 1. Near / in: eye camera yawed 18°.</text>
+</svg>

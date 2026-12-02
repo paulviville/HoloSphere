@@ -1,0 +1,33 @@
+{
+  "id": "fig-stage-positions",
+  "title": "Reconstructed model-space positions as colour (p_m · 0.5 + 0.5)",
+  "paper": "§4.1–4.4",
+  "size": [
+    1200,
+    1200
+  ],
+  "camera": {
+    "position": [
+      0.8,
+      1.1,
+      2
+    ],
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "fov": 45
+  },
+  "frameResolution": 2048,
+  "probe": {
+    "position": [
+      0.22,
+      0.62,
+      0.3
+    ],
+    "radius": 0.07
+  },
+  "show": {},
+  "stage": "positions"
+}

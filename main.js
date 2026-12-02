@@ -24,6 +24,7 @@ import { createGui, addFrameSourceGui, params } from "./src/input/gui.js";
 import { createXrInput } from "./src/input/xr.js";
 import { createDesktopInput } from "./src/input/desktop.js";
 import { STAGES, stageById } from "./src/render/stages.js";
+import { setupFigure } from "./src/figures/figureMode.js";
 
 /// Renderer, local scene, local camera
 const renderer = new THREE.WebGLRenderer({ antialias: true });
@@ -191,6 +192,9 @@ renderer.setAnimationLoop(animate);
 // Exposed for debugging and figure scripts.
 window.holoSphereApp = {
 	renderer, scene, camera, holoSphere, frames, displays, picker, annotations, params, remote, frameSources,
-	gui, desktop, pointer, onFrame, setStage, inset,
+	gui, desktop, pointer, pedestal, onFrame, setStage, inset,
 	step: animate, // render one frame now
 };
+
+const figureId = new URLSearchParams(location.search).get("figure");
+if (figureId) await setupFigure(window.holoSphereApp, figureId);

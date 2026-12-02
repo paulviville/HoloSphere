@@ -1,0 +1,25 @@
+{
+  "id": "fig-latency-reference",
+  "title": "Frame rendered for the current viewpoint",
+  "paper": "§4.4",
+  "size": [
+    1200,
+    1200
+  ],
+  "camera": {
+    "position": [
+      0.8,
+      1.1,
+      2
+    ],
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "fov": 45
+  },
+  "stage": "embedded",
+  "frameResolution": 2048,
+  "show": {}
+}

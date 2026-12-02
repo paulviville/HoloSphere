@@ -1,0 +1,30 @@
+{
+  "id": "fig-gap-content",
+  "title": "Content kept in the gap (orange): outside the sphere, inside the tangent cone, in front of the tangent plane. Eye at L = 3 on the axis, viewport radius 0.8",
+  "paper": "§4.2",
+  "size": [
+    1200,
+    1200
+  ],
+  "camera": {
+    "position": [
+      0,
+      0.75,
+      2.25
+    ],
+    "target": [
+      0,
+      0.75,
+      0
+    ],
+    "fov": 45
+  },
+  "viewport": {
+    "radius": 0.8
+  },
+  "stage": "gap",
+  "frameResolution": 2048,
+  "show": {
+    "pedestal": false
+  }
+}

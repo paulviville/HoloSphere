@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 560" width="1320" height="560" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1320" height="560" fill="#fcfcfb"/>
+<defs>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eb6834" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="7" stroke="#eb6834" stroke-width="2.2"/></pattern>
+<radialGradient id="ball" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d7d2"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker>
+<marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0 L5,10" stroke="#5f5e5a" stroke-width="1.5"/></marker>
+</defs>
+<polygon points="181.9,328.7 181.9,191.3 391.9,99.6 391.9,420.4" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="24.4" y1="260.0" x2="391.9" y2="420.4" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="24.4" y1="260.0" x2="391.9" y2="99.6" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="391.9" y1="420.4" x2="391.9" y2="99.6" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<polygon points="181.9,191.3 244.9,163.8 244.9,356.2 181.9,328.7" fill="url(#hatch)" fill-opacity="1" stroke="#eb6834" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="24.4" y1="260.0" x2="244.9" y2="163.8" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<line x1="24.4" y1="260.0" x2="244.9" y2="356.2" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<line x1="244.9" y1="163.8" x2="244.9" y2="356.2" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<circle cx="286.9375" cy="260" r="105" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="286.9375" cy="260" r="105" fill="#fcfcfb" fill-opacity="0.72"/>
+<circle cx="286.9375" cy="260" r="105" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<line x1="181.9" y1="328.7" x2="181.9" y2="191.3" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<circle cx="24.4" cy="260.0" r="6" fill="#1f1f1e"/>
+<circle cx="313.1875" cy="228.5" r="7" fill="#1f1f1e" stroke="#1f1f1e" stroke-width="1.4"/>
+<text x="325.2" y="232.5" font-size="11.5" text-anchor="start" fill="#5f5e5a" font-weight="400">inside: kept</text>
+<circle cx="189.2875" cy="201.2" r="7" fill="#1f1f1e" stroke="#1f1f1e" stroke-width="1.4"/>
+<text x="175.3" y="187.2" font-size="11.5" text-anchor="end" fill="#5f5e5a" font-weight="400">in the gap: kept</text>
+<circle cx="362.5375" cy="157.10000000000002" r="7" fill="none" stroke="#1f1f1e" stroke-width="1.4" stroke-dasharray="2 2"/>
+<text x="362.5" y="143.1" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">outside the sphere, behind the tangent plane: removed</text>
+<circle cx="145.1875" cy="286.25" r="7" fill="none" stroke="#1f1f1e" stroke-width="1.4" stroke-dasharray="2 2"/>
+<text x="145.2" y="312.3" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">before the quad: not rendered</text>
+<text x="220.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">out · L = 2.5</text>
+<text x="220.0" y="440.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">sphere ∪ cone in front of the tangent plane</text>
+<text x="220.0" y="458.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">gap: 6.4 % of the sphere's volume</text>
+<line x1="440" y1="60" x2="440" y2="490" stroke="#e6e5e0"/>
+<polygon points="566.4,264.2 559.4,242.8 724.3,70.8 800.9,306.4" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="542.9" y1="260.0" x2="800.9" y2="306.4" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="542.9" y1="260.0" x2="724.3" y2="70.8" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="800.9" y1="306.4" x2="724.3" y2="70.8" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<polygon points="557.7,237.7 581.4,202.0 581.4,310.5" fill="url(#hatch)" fill-opacity="1" stroke="#eb6834" stroke-width="1.2" stroke-linejoin="round"/>
+<line x1="542.9" y1="260.0" x2="581.4" y2="202.0" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<line x1="542.9" y1="260.0" x2="581.4" y2="318.0" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<line x1="581.4" y1="202.0" x2="581.4" y2="318.0" stroke="#eb6834" stroke-width="1" stroke-dasharray="3 3" stroke-opacity="0.8" stroke-linecap="round"/>
+<circle cx="668.925" cy="260" r="105" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="668.925" cy="260" r="105" fill="#fcfcfb" fill-opacity="0.72"/>
+<circle cx="668.925" cy="260" r="105" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<line x1="566.4" y1="264.2" x2="559.4" y2="242.8" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<circle cx="542.9" cy="260.0" r="6" fill="#1f1f1e"/>
+<text x="660.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">near · L = 1.2</text>
+<text x="660.0" y="440.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">same test, cone recomputed for the eye;</text>
+<text x="660.0" y="458.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">the quad (near plane) bounds the gap</text>
+<line x1="880" y1="60" x2="880" y2="490" stroke="#e6e5e0"/>
+<polygon points="1022.7,260.6 1021.6,257.4 1151.1,122.4 1206.8,293.8" fill="#7048e8" fill-opacity="0.06" stroke="none" stroke-width="1.5" stroke-linejoin="round"/>
+<line x1="1019.2" y1="260.0" x2="1206.8" y2="293.8" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="1019.2" y1="260.0" x2="1151.1" y2="122.4" stroke="#7048e8" stroke-width="1" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-linecap="round"/>
+<line x1="1206.8" y1="293.8" x2="1151.1" y2="122.4" stroke="#7048e8" stroke-width="1.2" stroke-dasharray="6 4" stroke-opacity="0.7" stroke-linecap="round"/>
+<circle cx="1082.15" cy="260" r="105" fill="#2a78d6" stroke="#2a78d6" stroke-width="1.5"/>
+<circle cx="1082.15" cy="260" r="105" fill="#fcfcfb" fill-opacity="0.72"/>
+<circle cx="1082.15" cy="260" r="105" fill="none" stroke="#2a78d6" stroke-width="1.5"/>
+<line x1="1022.7" y1="260.6" x2="1021.6" y2="257.4" stroke="#7048e8" stroke-width="3.5" stroke-opacity="1" stroke-linecap="round"/>
+<circle cx="1019.2" cy="260.0" r="6" fill="#1f1f1e"/>
+<text x="1100.0" y="52.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">in · L = 0.6</text>
+<text x="1100.0" y="440.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">sphere only</text>
+<text x="1100.0" y="458.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">(no cone: the eye is inside)</text>
+<rect x="300" y="514" width="22" height="14" fill="#2a78d6" fill-opacity="0.3" stroke="#2a78d6"/>
+<text x="330.0" y="526.0" font-size="12.5" text-anchor="start" fill="#1f1f1e" font-weight="400">kept: inside the sphere</text>
+<rect x="520" y="514" width="22" height="14" fill="url(#hatch)" stroke="#eb6834"/>
+<text x="550.0" y="526.0" font-size="12.5" text-anchor="start" fill="#1f1f1e" font-weight="400">kept although outside the sphere (gap)</text>
+<line x1="820" y1="521" x2="842" y2="521" stroke="#7048e8" stroke-width="3.5"/>
+<text x="850.0" y="526.0" font-size="12.5" text-anchor="start" fill="#1f1f1e" font-weight="400">quad and frustum</text>
+<text x="660.0" y="550.0" font-size="12" text-anchor="middle" fill="#5f5e5a" font-weight="400">Side cross-sections, model space. Everything else in the frustum is discarded.</text>
+</svg>

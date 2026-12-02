@@ -1,0 +1,43 @@
+{
+  "id": "fig-overview-3d",
+  "title": "Third-person view of one eye: tangent quad, tangent cone and circle, and the off-axis frustum of the quad camera up to the back of the sphere",
+  "paper": "§3",
+  "size": [
+    1600,
+    1000
+  ],
+  "camera": {
+    "position": [
+      1.85,
+      1.55,
+      1.75
+    ],
+    "target": [
+      0.3,
+      0.82,
+      0.45
+    ],
+    "fov": 45
+  },
+  "eye": {
+    "position": [
+      0.75,
+      1.05,
+      1.45
+    ],
+    "target": [
+      0,
+      0.75,
+      0
+    ],
+    "fov": 50
+  },
+  "stage": "embedded",
+  "frameResolution": 2048,
+  "show": {
+    "helpers": true,
+    "frustum": true,
+    "eye": false,
+    "pedestal": false
+  }
+}

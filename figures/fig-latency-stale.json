@@ -1,0 +1,38 @@
+{
+  "id": "fig-latency-stale",
+  "title": "Same viewpoint, frame rendered for an older viewpoint 35° away, placed and reprojected with its own camera",
+  "paper": "§4.4",
+  "size": [
+    1200,
+    1200
+  ],
+  "camera": {
+    "position": [
+      0.8,
+      1.1,
+      2
+    ],
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "fov": 45
+  },
+  "eye": {
+    "position": [
+      1.802,
+      1.1,
+      1.179
+    ],
+    "target": [
+      0,
+      0.8,
+      0
+    ],
+    "fov": 45
+  },
+  "stage": "embedded",
+  "frameResolution": 2048,
+  "show": {}
+}

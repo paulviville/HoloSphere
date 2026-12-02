@@ -7,7 +7,7 @@
 | Go in / out of the sphere | — | walk in | OrbitControls (zoom in) |
 | Picking ray | *picking radius* | controller ray | camera → mouse cursor |
 | Add an annotation at the picked point | — | trigger (on release) | Shift + click, or Space |
-| Pipeline stage (raw / filtered / embedded / positions) | *pipeline stage* | — | keys 1–4 |
+| Pipeline stage (raw / filtered / embedded / positions / gap) | *pipeline stage* | — | keys 1–5 |
 | Freeze the frames (simulate a stalled stream) | *request frames* off | — | — |
 | Debug: tangent circle, cone, quad outline, frame eye | *Debug › helpers* | — | — |
 | Debug: freeze the eye and move around it | *Debug › third person* | — | — |

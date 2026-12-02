@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" font-family="system-ui, -apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1200" height="640" fill="#fcfcfb"/>
+<defs>
+<pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="7" fill="#eb6834" fill-opacity="0.10"/><line x1="0" y1="0" x2="0" y2="7" stroke="#eb6834" stroke-width="2.2"/></pattern>
+<radialGradient id="ball" cx="0.38" cy="0.35" r="0.75"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d8d7d2"/></radialGradient>
+<marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="context-stroke"/></marker>
+<marker id="tick" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M5,0 L5,10" stroke="#5f5e5a" stroke-width="1.5"/></marker>
+</defs>
+<rect x="40" y="150" width="320" height="330" rx="14" fill="#eef4fc"/>
+<text x="200.0" y="182.0" font-size="19" text-anchor="middle" fill="#1f1f1e" font-weight="600">Local space</text>
+<text x="200.0" y="204.0" font-size="13.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">immersive scene, rendered on the device</text>
+<rect x="440" y="150" width="320" height="330" rx="14" fill="#f3f2ef"/>
+<text x="600.0" y="182.0" font-size="19" text-anchor="middle" fill="#1f1f1e" font-weight="600">Model space</text>
+<text x="600.0" y="204.0" font-size="13.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">the unit sphere, radius 1</text>
+<rect x="840" y="150" width="320" height="330" rx="14" fill="#fdf0ea"/>
+<text x="1000.0" y="182.0" font-size="19" text-anchor="middle" fill="#1f1f1e" font-weight="600">Remote space</text>
+<text x="1000.0" y="204.0" font-size="13.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">remote scene, rendered remotely</text>
+<g stroke="#8a8984" stroke-width="1" opacity="0.6">
+<line x1="70" y1="440" x2="110" y2="400"/>
+<line x1="114" y1="440" x2="154" y2="400"/>
+<line x1="158" y1="440" x2="198" y2="400"/>
+<line x1="202" y1="440" x2="242" y2="400"/>
+<line x1="246" y1="440" x2="286" y2="400"/>
+<line x1="290" y1="440" x2="330" y2="400"/>
+<line x1="70" y1="440" x2="290" y2="440"/><line x1="110" y1="400" x2="330" y2="400"/></g>
+<polygon points="186,424 236,424 226,396 196,396" fill="#5f5e5a" opacity="0.55"/>
+<circle cx="211" cy="340" r="52" fill="#2a78d6" fill-opacity="0.1" stroke="#2a78d6" stroke-width="2"/>
+<line x1="211" y1="340" x2="263" y2="340" stroke="#2a78d6" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="238.0" y="333.0" font-size="13" text-anchor="middle" fill="#2a78d6" font-weight="400" font-style="italic">r<tspan baseline-shift="sub" font-size="75%">d</tspan></text>
+<text x="211.0" y="262.0" font-size="14" text-anchor="middle" fill="#2a78d6" font-weight="600">display = T<tspan baseline-shift="sub" font-size="75%">l</tspan> · sphere</text>
+<text x="211.0" y="280.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">position p<tspan baseline-shift="sub" font-size="75%">d</tspan> + radius r<tspan baseline-shift="sub" font-size="75%">d</tspan></text>
+<circle cx="88" cy="300" r="9" fill="#1f1f1e"/>
+<text x="80.0" y="328.0" font-size="13.5" text-anchor="middle" fill="#1f1f1e" font-weight="400">eye e<tspan baseline-shift="sub" font-size="75%">l</tspan></text>
+<line x1="96" y1="304" x2="198" y2="290" stroke="#1f1f1e" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+<line x1="96" y1="304" x2="198" y2="390" stroke="#1f1f1e" stroke-width="1" stroke-dasharray="3 3" opacity="0.6"/>
+<text x="200.0" y="462.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">quad per eye, composited at the content's depth</text>
+<circle cx="600" cy="330" r="70" fill="#5f5e5a" fill-opacity="0.06" stroke="#5f5e5a" stroke-width="2"/>
+<g stroke="#5f5e5a" stroke-width="1.2"><line x1="600" y1="330" x2="650" y2="330"/><line x1="600" y1="330" x2="600" y2="280"/><line x1="600" y1="330" x2="574" y2="356"/></g>
+<text x="658.0" y="334.0" font-size="13" text-anchor="start" fill="#5f5e5a" font-weight="400" font-style="italic">x</text>
+<text x="602.0" y="274.0" font-size="13" text-anchor="middle" fill="#5f5e5a" font-weight="400" font-style="italic">y</text>
+<text x="566.0" y="370.0" font-size="13" text-anchor="middle" fill="#5f5e5a" font-weight="400" font-style="italic">z</text>
+<text x="600.0" y="436.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">states from L = ‖e<tspan baseline-shift="sub" font-size="75%">m</tspan>‖ · tangent quad · cone</text>
+<text x="600.0" y="456.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">filter: ‖p<tspan baseline-shift="sub" font-size="75%">m</tspan>‖ &lt; 1, or in the cone in front of the tangent plane</text>
+<circle cx="985" cy="345" r="16" fill="#eb6834" fill-opacity="0.55" stroke="#eb6834" stroke-opacity="0.9"/>
+<circle cx="1012" cy="322" r="11" fill="#eb6834" fill-opacity="0.55" stroke="#eb6834" stroke-opacity="0.9"/>
+<circle cx="968" cy="368" r="9" fill="#eb6834" fill-opacity="0.55" stroke="#eb6834" stroke-opacity="0.9"/>
+<circle cx="1100" cy="290" r="14" fill="#eb6834" fill-opacity="0.18" stroke="#eb6834" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+<circle cx="902" cy="425" r="12" fill="#eb6834" fill-opacity="0.18" stroke="#eb6834" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+<circle cx="1112" cy="398" r="15" fill="#eb6834" fill-opacity="0.18" stroke="#eb6834" stroke-opacity="0.35" stroke-dasharray="3 3"/>
+<text x="1150.0" y="438.0" font-size="11.5" text-anchor="end" fill="#5f5e5a" font-weight="400" font-style="italic">outside: clipped</text>
+<circle cx="990" cy="345" r="58" fill="#eb6834" fill-opacity="0.06" stroke="#eb6834" stroke-width="2"/>
+<line x1="990" y1="345" x2="1026.0" y2="327.6" stroke="#eb6834" stroke-width="1.2"/>
+<line x1="990" y1="345" x2="972.6" y2="309.0" stroke="#eb6834" stroke-width="1.2"/>
+<text x="990.0" y="262.0" font-size="14" text-anchor="middle" fill="#eb6834" font-weight="600">viewport = T<tspan baseline-shift="sub" font-size="75%">r</tspan> · sphere</text>
+<text x="990.0" y="280.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">position + rotation + radius</text>
+<text x="1000.0" y="456.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">quad camera (V, P) from e<tspan baseline-shift="sub" font-size="75%">r</tspan></text>
+<text x="1000.0" y="474.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">annotations stored here (a<tspan baseline-shift="sub" font-size="75%">r</tspan>)</text>
+<path d="M438,314 Q400,314 362,314" fill="none" stroke="#2a78d6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="400.0" y="296.0" font-size="17" text-anchor="middle" fill="#2a78d6" font-weight="600">T<tspan baseline-shift="sub" font-size="75%">l</tspan></text>
+<text x="400.0" y="272.0" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">Model-to-Local</text>
+<path d="M362,346 Q400,346 438,346" fill="none" stroke="#2a78d6" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="400.0" y="378.0" font-size="17" text-anchor="middle" fill="#2a78d6" font-weight="600">T<tspan baseline-shift="sub" font-size="75%">l</tspan><tspan baseline-shift="super" font-size="70%">−1</tspan></text>
+<text x="400.0" y="402.0" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">Local-to-Model</text>
+<path d="M762,314 Q800,314 838,314" fill="none" stroke="#eb6834" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="800.0" y="296.0" font-size="17" text-anchor="middle" fill="#eb6834" font-weight="600">T<tspan baseline-shift="sub" font-size="75%">r</tspan></text>
+<text x="800.0" y="272.0" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">Model-to-Remote</text>
+<path d="M838,346 Q800,346 762,346" fill="none" stroke="#eb6834" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="800.0" y="378.0" font-size="17" text-anchor="middle" fill="#eb6834" font-weight="600">T<tspan baseline-shift="sub" font-size="75%">r</tspan><tspan baseline-shift="super" font-size="70%">−1</tspan></text>
+<text x="800.0" y="402.0" font-size="11.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">Remote-to-Model</text>
+<path d="M200,146 Q600,36 1000,146" fill="none" stroke="#1f1f1e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="600.0" y="38.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">Local-to-Remote:  T<tspan baseline-shift="sub" font-size="75%">r</tspan> · T<tspan baseline-shift="sub" font-size="75%">l</tspan><tspan baseline-shift="super" font-size="70%">−1</tspan></text>
+<text x="600.0" y="58.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">eye position for the quad camera, picked points to annotations</text>
+<path d="M1000,484 Q600,594 200,484" fill="none" stroke="#1f1f1e" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="600.0" y="596.0" font-size="16" text-anchor="middle" fill="#1f1f1e" font-weight="600">Remote-to-Local:  T<tspan baseline-shift="sub" font-size="75%">l</tspan> · T<tspan baseline-shift="sub" font-size="75%">r</tspan><tspan baseline-shift="super" font-size="70%">−1</tspan></text>
+<text x="600.0" y="616.0" font-size="12.5" text-anchor="middle" fill="#5f5e5a" font-weight="400">reconstructed texels and annotations back into the local scene</text>
+</svg>

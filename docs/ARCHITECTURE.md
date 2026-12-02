@@ -21,7 +21,7 @@ Static web page, no build step. three.js **r169**, vendored in `three/` (with `D
 | `src/input/gui.js` | lil-gui panel and shared `params`. |
 | `src/input/desktop.js` *(HoloCube)* | OrbitControls, mouse ray, Shift+click / Space annotation. |
 | `src/input/xr.js` | XR controller 0: ray, trigger, thumbstick (radii), squeeze (pan). |
-| `src/render/stages.js` *(HoloCube)* | Pipeline stages for the GUI, keys 1–4 and figures. |
+| `src/render/stages.js` *(HoloCube)* | Pipeline stages for the GUI, keys 1–5 and figures. |
 
 ## Frame loop (`main.js › animate`)
 
